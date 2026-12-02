@@ -1,0 +1,347 @@
+{
+  "_note": "Source registry. Add, edit or set \"active\": false to stop checking a source. every_hours = minimum gap between checks. Only public pages; the monitor respects robots.txt and never logs in.",
+  "pages": [
+    {
+      "id": "icici-ca",
+      "bank": "ICICI",
+      "name": "Current account variants",
+      "url": "https://www.icici.bank.in/business-banking/current-account",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "icici-trade",
+      "bank": "ICICI",
+      "name": "Trade Online (import/export)",
+      "url": "https://www.icici.bank.in/business-banking/trade-service/onlinetrade",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "icici-cms",
+      "bank": "ICICI",
+      "name": "Cash management services",
+      "url": "https://www.icici.bank.in/business-banking/cms",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "icici-api",
+      "bank": "ICICI",
+      "name": "Corporate API Suite",
+      "url": "https://www.icici.bank.in/business-banking/cms/corporate-api-suite",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "icici-salary",
+      "bank": "ICICI",
+      "name": "Salary accounts",
+      "url": "https://www.icici.bank.in/personal-banking/accounts/salary-account",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "hdfc-lite",
+      "bank": "HDFC",
+      "name": "Biz Lite+ fees and charges",
+      "url": "https://www.hdfc.bank.in/current-accounts/biz-lite-account/fees-and-charges",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "hdfc-pro",
+      "bank": "HDFC",
+      "name": "Biz Pro+ fees and charges",
+      "url": "https://www.hdfc.bank.in/current-accounts/biz-pro-account/fees-and-charges",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "hdfc-ultra",
+      "bank": "HDFC",
+      "name": "Biz Ultra+ account",
+      "url": "https://hdfc.bank.in/current-accounts/biz-ultra-account",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "hdfc-elite",
+      "bank": "HDFC",
+      "name": "Biz Elite+ account",
+      "url": "https://hdfc.bank.in/current-accounts/biz-elite-account",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "hdfc-cms",
+      "bank": "HDFC",
+      "name": "MSME payments and collections",
+      "url": "https://www.hdfc.bank.in/msme-banking/payments-and-collections",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "hdfc-salary",
+      "bank": "HDFC",
+      "name": "Corporate salary account",
+      "url": "https://hdfc.bank.in/salary-account/corporate-salary-account",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "axis-ca",
+      "bank": "Axis",
+      "name": "Current account variants",
+      "url": "https://www.axis.bank.in/business-banking/current-account",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "axis-neo",
+      "bank": "Axis",
+      "name": "neo by Axis Bank (corporate digital)",
+      "url": "https://www.axis.bank.in/corporate/neo-by-axis-bank",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "axis-fx",
+      "bank": "Axis",
+      "name": "FX & Markets platform",
+      "url": "https://www.axis.bank.in/corporate/treasury-and-markets/fx-and-markets",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "sbi-ca",
+      "bank": "SBI",
+      "name": "Compare current accounts",
+      "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "sbi-iet",
+      "bank": "SBI",
+      "name": "Import Export Traders current account",
+      "url": "https://sbi.co.in/web/business/current-accounts/import-export-traders-current-account",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "sbi-yono",
+      "bank": "SBI",
+      "name": "YONO Business (CMP, SCF, eTrade, eForex)",
+      "url": "https://sbi.co.in/web/business/corporate-banking/technology-offering-yono-business",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "kotak-neo",
+      "bank": "Kotak",
+      "name": "Current account fees (all variants)",
+      "url": "https://www.kotak.bank.in/en/business/accounts/current-accounts/fees-and-charges/neo-current-account.html",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "kotak-astra5",
+      "bank": "Kotak",
+      "name": "Astra 05 current account fees",
+      "url": "https://www.kotak.bank.in/en/business/accounts/current-accounts/fees-and-charges/astra-5-current-account.html",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "kotak-fyn",
+      "bank": "Kotak",
+      "name": "fyn corporate platform",
+      "url": "https://www.kotak.bank.in/en/corporate/solutions/fyn.html",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "idfc-fees",
+      "bank": "IDFC FIRST",
+      "name": "Current account fees and charges",
+      "url": "https://www.idfcfirst.bank.in/business-banking/accounts/fees-and-charges",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "idfc-compare",
+      "bank": "IDFC FIRST",
+      "name": "Business account compare card",
+      "url": "https://www.idfcfirst.bank.in/business-banking/Business-Account-Compare-Card",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "idfc-trade",
+      "bank": "IDFC FIRST",
+      "name": "Trade and forex solutions",
+      "url": "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions",
+      "every_hours": 24,
+      "active": true
+    },
+    {
+      "id": "idfc-zfm",
+      "bank": "IDFC FIRST",
+      "name": "Zero Forex Markup current account",
+      "url": "https://www.idfcfirst.bank.in/business-banking/current-account/zero-forex-markup-account/application",
+      "every_hours": 24,
+      "active": true
+    }
+  ],
+  "news": [
+    {
+      "id": "news-ap",
+      "state": "Andhra Pradesh",
+      "query": "\"Andhra Pradesh\" (investment OR plant OR factory OR MoU OR expansion OR \"foundation stone\") crore when:7d",
+      "every_hours": 3,
+      "active": true
+    },
+    {
+      "id": "news-tg",
+      "state": "Telangana",
+      "query": "Telangana (investment OR plant OR factory OR MoU OR expansion OR \"foundation stone\") crore when:7d",
+      "every_hours": 3,
+      "active": true
+    },
+    {
+      "id": "news-tn",
+      "state": "Tamil Nadu",
+      "query": "\"Tamil Nadu\" (investment OR plant OR factory OR MoU OR expansion OR \"foundation stone\") crore when:7d",
+      "every_hours": 3,
+      "active": true
+    },
+    {
+      "id": "news-ka",
+      "state": "Karnataka",
+      "query": "Karnataka (investment OR plant OR factory OR MoU OR expansion OR \"foundation stone\") crore when:7d",
+      "every_hours": 3,
+      "active": true
+    },
+    {
+      "id": "news-kl",
+      "state": "Kerala",
+      "query": "Kerala (investment OR plant OR factory OR MoU OR expansion OR \"foundation stone\") crore when:7d",
+      "every_hours": 3,
+      "active": true
+    },
+    {
+      "id": "news-py",
+      "state": "Puducherry",
+      "query": "(Puducherry OR Pondicherry OR Karaikal) (investment OR plant OR factory OR MoU OR expansion OR \"foundation stone\") crore when:7d",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "news-tender",
+      "state": null,
+      "query": "(\"Andhra Pradesh\" OR Telangana OR \"Tamil Nadu\" OR Karnataka OR Kerala OR Puducherry) (tender OR \"bags order\" OR \"wins order\" OR \"EPC contract\") crore when:7d",
+      "every_hours": 6,
+      "active": true
+    }
+  ],
+  "fi_news": [
+    {
+      "id": "fi-icici",
+      "inst": "ICICI",
+      "query": "\"ICICI Bank\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "ICICI Bank",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-hdfc",
+      "inst": "HDFC",
+      "query": "\"HDFC Bank\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "HDFC Bank",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-sbi",
+      "inst": "SBI",
+      "query": "\"State Bank of India\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "\\bSBI\\b|State Bank of India",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-axis",
+      "inst": "Axis",
+      "query": "\"Axis Bank\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "Axis Bank",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-kotak",
+      "inst": "Kotak",
+      "query": "\"Kotak Mahindra Bank\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "Kotak",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-idfc-first",
+      "inst": "IDFC FIRST",
+      "query": "\"IDFC FIRST Bank\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "IDFC First",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-federal",
+      "inst": "Federal",
+      "query": "\"Federal Bank\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "Federal Bank",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-canara",
+      "inst": "Canara",
+      "query": "\"Canara Bank\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "Canara Bank",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-bajaj-finance",
+      "inst": "Bajaj Finance",
+      "query": "\"Bajaj Finance\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "Bajaj Finance",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-shriram",
+      "inst": "Shriram",
+      "query": "\"Shriram Finance\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "Shriram Finance",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-muthoot",
+      "inst": "Muthoot",
+      "query": "\"Muthoot Finance\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "Muthoot",
+      "every_hours": 12,
+      "active": true
+    },
+    {
+      "id": "fi-chola",
+      "inst": "Chola",
+      "query": "\"Cholamandalam Investment\" (results OR profit OR loans OR deposits OR launches OR rate OR MSME OR branches) when:7d",
+      "match": "Cholamandalam|Chola\\b",
+      "every_hours": 12,
+      "active": true
+    }
+  ],
+  "_note_fi_news": "Headlines about tracked banks and NBFCs for the Bank & NBFC radar. 'match' is a regular expression the headline must contain."
+}
