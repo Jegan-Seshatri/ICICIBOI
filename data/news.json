@@ -1,5 +1,133 @@
 [
  {
+  "id": "f11915095f6a",
+  "title": "PM Modi unveils development projects worth over Rs 2,700 crore in Puducherry",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDNCbm8tYk9UYXA4YlJlN2wyQlZ0ZGx4WFRxb281UUJ2ODBMaGZWTDZLNUV3T0Q3bTUzQkFCdkFNenV3YmpyNVlVUV9TdUpnaktuWE5jTndQR3dOY0diZklTNFdyZW9GYUpqSFZNUEJyUkUzVTN2dnpHdV9NaktJVGwtWVBkal9ZSTQtTzJYclRoUDBxWTA3Y2JWaUo2dDROd2lv?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T23:06:25Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Puducherry",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 2700,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "7e9f622b5983",
+  "title": "ED Puducherry Hotel Attach: Rs 12.64 Crore Hotel Attached in Gold Smuggling Case",
+  "publisher": "theopenpress.in",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmZEWkJObzJ3RkNkaFp1MEplY1pDTHczazJ0UjMzaVlOR0N2aTM0bWpnY0JrdnRRZzdNRWMtandEY3p1SHFyM1VBOEdVNnNCRHctSHhMRU9KeHhqWmttcjhPMTI1M2x2d096dy0zYjZxc0FxcGxoa3c3ZDBnWHRWNkxjalRYbk1RQ29XeUNOaTdVbEk?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T23:06:25Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Puducherry",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 13,
+  "usd": null,
+  "sector": "Hospitality and tourism",
+  "levers": [
+   "msme",
+   "employees",
+   "project"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "02531a79ed1e",
+  "title": "ONGC board clears three investment proposals",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdF9TYnlNQnQyaEZUbF82eExKbkxaYVFSSUhQd2hzSG4xMDRKVVRvS1BhTEVXNjczVDlnb2Z5TVJLOHhfTG9JX3AyTy1vRFNFS3JnT0xtbDluTnNZUHJtSmRQQkVody1iY3gxTmRWLUM3Sk11d1RINTd5M243amR6YUFlMnhsSXJhakE?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T23:06:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.45
+ },
+ {
+  "id": "f14a0905b8f5",
+  "title": "Cauvery Stage VI project gets Karnataka Cabinet approval",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zbFhGd1JvcjJkMHFKektEaDRJRjVVVmFhLS11S2J6WnZPTXlQS2pzZWRsVUc0WGZkc0dnZndCdktBdnB1UTA3Z1E5S21mVG1ZWjd3S2Q3TWJRZncyTjVVTHhRUzdFUVJldGJzOWRKTkpicm4wa2Vteg?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T23:06:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "5b2edfeb72d9",
+  "title": "GSPC ties up funds for expansion",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01amtkRkJJeEVOWVVzaDB0T0lYZGtQYnlwYXdOOE5EeXlVb0xiNWswNDR2dk9MTzZTVXJDdWJ0M3lRWTZkYlk1ZXk1cEJJUXg2eHJBVTYwU09VOERHNUpZRWl0bGJUVFRBRXQzMFFsWEJmeFZoS1JPa0pn?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T23:06:19Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "aef8d73a2a1a",
+  "title": "PM Modi to inaugurate major Delhi Metro corridors, launch Phase-V Expansion on March 8",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV2tVb0ZNT1ZYN1U4SzRuZGpGUmE5X3llek9hWEVPVTlUZVlqYjhxVHJPQTJ1ajg4Q1ZESUhReWxfVktUYm5oWFZWV3U2U0tSRHVwS0lDOEN3VWk1djZubGJXdFpoREE0S3lPcFJMdHhjcVhSZ3FmNTR6N3QtZ1NYQVM0VjZlZEl6ek9UUkJfOFFab3ZlRlZHX2tuUGdoMS1Qb0Z1R1FwOTVjZklHaUgwcmlMVG0wU1NEM3VucTB6Uno?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T23:06:19Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.6
+ },
+ {
   "id": "92daac2dec47",
   "title": "V-Xpress Karnataka Expansion Adds 15 New Outlets",
   "publisher": "Urban Acres",
@@ -4407,6 +4535,27 @@
    "employees"
   ],
   "confidence": 0.65
+ },
+ {
+  "id": "8f4bcbefd8a5",
+  "title": "Royal Enfield To Invest Rs 1000 Crores In Tamil Nadu: Here's Why",
+  "publisher": "Cartoq",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2RBbmFNbUtsRFZhWUp6RlN1dEpkVlo0bEFoU3h1dDVSS2FSMnc0RDE2M3AwNVZXeC1XYUNFTW5BZXktY2VEaG1WM3QzMFVaUHVPdFhNNkxRekh1c3Q0eUV2cDRNbjR1anFGZjNmemRJeE1qV0xNNkFFM3NNMmpPNEVkQXE2bHpPRDlzemxjWW5tV3hjRkdGRTVqOEVfVGZtbzNKWl9B?oc=5",
+  "published": "2026-11-26",
+  "collected": "2026-12-02T23:06:21Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 1000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
  },
  {
   "id": "89a007be1ba8",
