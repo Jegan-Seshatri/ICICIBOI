@@ -1,5 +1,261 @@
 [
  {
+  "id": "92daac2dec47",
+  "title": "V-Xpress Karnataka Expansion Adds 15 New Outlets",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpT3pNeG82SEFjZTRKZHVJUTMwa3VUeUF0X2ZrZEV5blhuYXRhNlRLOWlZTEVIQjJ3TjVoa2IxZ1JmMlhnX0Z3cG51NWFGcFJjTEQ4enRXUkJMWWxRbldDN0d2T1J3NmJ3TGp3N1kwMFlLUTNraWhWNWRB?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:34Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "aa42924de88b",
+  "title": "PM Modi unveils development projects worth Rs 5,650 crore in Tamil Nadu’s Tiruchirappalli",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUlhVFpRdWxVMXFvV0JKYXVPRlVycF9ZQVA2QlJnVmZfclNnUVdRa2NYVUcyX1N0VzV6cXhKU2t6T3JkWE5BbXVUSERCMndvcGJJRms0NjExRWhxOWxwdGJReXdFYmlVXzlBR2g2Y21pQzYxRkRTNS1ScG5na2ZIRUYzV29SSjljUDlLbjdqY3Y0Y3pmcm82cmZqczZsVGJBcW5mYXpYQ2tKNk9rRXVteDBPSQ?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:33Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Tiruchirappalli",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 5650,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "240cf44100cc",
+  "title": "Royal Enfield Investment: What It Means for Flying Flea",
+  "publisher": "www.motorcycles.news",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWFiQVJxQkZYY1JhQnNFOHR6LTY4LTgtc3NpeWsybDJSQ1RuMERtOVJpZXQ3Vnc0NjBSU2FOLU4wMEt5cWpUNXA0VjhEanJtUGFVcV9KajRiNW1WY3FRbDRGRTNYTlRMSzhBSXF4ZzV4SzZTNlN1bmd6dklYY0VnZUZWUlhYd0FtZWtxbWlKWDRZbE0?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:33Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "c9e04541687a",
+  "title": "Tamil Nadu: ED attaches 21 properties worth Rs 228 crore in investment scam",
+  "publisher": "DT Next",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU3hGXzBLTmNyVFU1MHJhZ2NLNXgxeVpNMmRPSUlBeFBDQzBCdDV3b01BYlhxdWFPeU82RXowWjgxN2V1N3ktbmJleGVjNVJUUzdXVlMtNWNIaDlwTXNLeW5jbTE3cXJYSzBiZWVBM3dORDFmRFdITm5CSXdOQlF1MzByblpYY19hMFgtZzU3eFhyUkpwcUZQWXFDYkJNckNWRFFGVUVlLTdMUlctLU95T9IBvgFBVV95cUxOaWR2ak51M1UwelZwWldtYmMycmNpdWJTUjJHTXZ0R3U4TlNZalM3ZXk2MVRQR3VuMU5QNWtmNGwtRGctMXNWZ2xESk1oWVRaZ2FweExtTzZVSUJXZ3NBbm15TlAzY1FuM25MSzk3d1ViR3RYelhqODk4U3YxVjJ1aWV1OUdNeVNVYVdIam5sUHdMRGthVktqMVo2a0VmRWFXdWt1alNYX2o5Um96cWQ0bWlMT09HeEhMZk1ZSU9B?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:33Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 228,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "192d9e6858c1",
+  "title": "Cabinet clears Rs 3,175.08 crore for widening NH-167 to four lanes in Telangana",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMWF6bFVQVlhqdnM3ZDRINDRQbm5vam9hRkVqUE1WQ2xOTklJRWpoTHV6VndkeEMtbWNSZjR0R2V1QXZYN19NVHFkWExac2V0TTVDRW1IdFZEbUM1eWJGMU9nOHNlNFpPVUVTa3hPMU85X1JseVJvWFJyYjFQVXpsQUJ1cjZFeWpvM3kxZUw3Ukd5Zmx2Qlp5ZHZSSW9lLUYzUkMyQ0dxdw?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:31Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 3175,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "4036261f62c6",
+  "title": "Govt Targets ₹6 Lakh Crore Investments Through Telangana Summit, Says Komatireddy",
+  "publisher": "Deccan Chronicle",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPb0VSd29SYlBsRjQ2SnlldHJCR1RCZG5aTldKc1BfWFhtak1iNlNseW1jS3ppRXRBMXVDVHVsZW95akxJdHRvYnRBVl9GbTAtRmE1a21xeHdhWTJ1ay1mSFVTLTIwOTNYR1dGam9qS1JXM0xJQWE2UDVsUm1HLTlUV253dW9BcjlMcDdVdVVJamgzR1RGeHo1d1lrMmZxOS1ZeWFuNHFpWkdScThNU1JyU0U3NE1jUy1jY2otejF3T3h1RHJfNDhJTjg2UUxoM0xoSDlkQ1U0MUpPNTJUVFZlS2NVWdIB4wFBVV95cUxPb0VSd29SYlBsRjQ2SnlldHJCR1RCZG5aTldKc1BfWFhtak1iNlNseW1jS3ppRXRBMXVDVHVsZW95akxJdHRvYnRBVl9GbTAtRmE1a21xeHdhWTJ1ay1mSFVTLTIwOTNYR1dGam9qS1JXM0xJQWE2UDVsUm1HLTlUV253dW9BcjlMcDdVdVVJamgzR1RGeHo1d1lrMmZxOS1ZeWFuNHFpWkdScThNU1JyU0U3NE1jUy1jY2otejF3T3h1RHJfNDhJTjg2UUxoM0xoSDlkQ1U0MUpPNTJUVFZlS2NVWQ?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:31Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 600000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "54905a04da4b",
+  "title": "Lotte setting up confectionery plant near Chennai",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSnpxYW1TTlk5bndHTU9VVHJUS3RKeklRS3pPNThSQ2RsMGlmNkdoUzlHVW5qUVdZUDJJUTh4NHdob1U0NnVkSzRVdVA4WWpWc0hNYzVnbVZPeHNTTUk5enJ2QWFUMWZrWjhWdmp3djlvQUtJYkJqVm1VR0ZhNVJ0UDNWbDVnNVZJam84c1hWOHk?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:31Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chennai",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "446bb7e33b6f",
+  "title": "Brigade Group, IFC to invest up to ₹840 crore in mid-segment housing across South India",
+  "publisher": "ET Realty",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMmRfal9kcFJHT0ZRVmVvWVZFZ0hCUXVQNllfQW5Nc25sSndXOEVEbG53cTlMTWd1SzJpVFFCUXloTmdYejIwa3FkRlhZOXJhSEFTRndPc3pKY3NLbGs2SGxINmxBLWV1MU8tUmMyZm94YnpHQVhIMFdsQmliMmdJRGVTYzZhcjBBYWdQdkg2QzVVbHpYRVdUY1RBTk1SUzByUW1qTncxcHVTV2JPb3pYUVBKTTh4YkhSZGx5WGZoUUVRamNLVEFoWk9UUEZwUjBxNThRbmVwUFlTN21pR2lBendtWkxHeHpZNGFFcTBB0gHuAUFVX3lxTE0yZF9qX2RwUkdPRlFWZW9ZVkVnSEJRdVA2WV9Bbk1zbmxKd1c4RURsbndxOUxNZ3VLMmlUUUJReWhOZ1h6MjBrcWRGWFk5cmFIQVNGd09zekpjc0tsazZIbEg2bEEtZXUxTy1SYzJmb3hiekdBWEgwV2xCaWIyZ0lEZVNjNmFyMEFhZ1B2SDZDNVVselhFV1RjVEFOTVJTMHJRbWpOdzFwdVNXYk9velhRUEpNOHhiSFJkbHlYZmhRRVFqY0tUQWhaT1RQRnBSMHE1OFFuZXBQWVM3bWlHaUF6d21aTEd4elk0YUVxMEE?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:31Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 840,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "4b77d6d50c1f",
+  "title": "Enforcement directorate attaches ₹70-crore assets in Unitech case",
+  "publisher": "ET Realty",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORUdaZ0xsZXpnXzhFb2xNRWs4Skk2a3lxTndZWnJJS0k5UDlLM2QwaUFiS3JPRVdBd1E4cFBSUl9QVFY4Q1pLZkZ6ZzlaOVBJTGRvUXE0azV1Z0U0YUJiOUpfRVVmS1FBNndaU3YzVklCOVM0bEo4RWJjUzZqQTdEVEpxcEdQSXgxbllHNnJRQzA0eC15VzVwM0psVWJhaXNGNFpOa25RQzVOdEIwMDZLazRVMmZpZncwYUl2ZjVkZTZ1WnNuemU2OFRHTFp3em_SAdQBQVVfeXFMTkZ6UXpKSDFxRW1sVDN6QXlQTGg5aWFqRVdkOTE5TlJVWEcydGJmeWhGNWgxOW9NNUY4cG5rTFUxT3NMNFQ2RWZDTHBoLU5LRTdlbVpITFdmMW1kN0Y0Tk9Zblp2Y0FYUEJFQV9tTkgtTGtoMkhjUU1hSHJlMmhCMkhGU0xORVAzYk5URXJLY2VvaWJnTmFqbDZqMEVfTndUSTRHV1o1LVB6bFlXZThFdUVYXzdueE5vWldkTTZObG1EcTZ1WUh0Z19qU3VlRjJacW5rRTg?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:31Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "e77265ac69af",
+  "title": "Invest Telangana Global Summit Targets ₹6 Lakh Crore",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UMWVtYk1MZTFqcU5BbVR3Yzc5Nkoxc1BvSkhEQVNiM3hDT2NGLWgwblFaV25ZZkNOWS13UzFLSkVHazBOQVJTVkl1MW0tVDhCSXJIdkt5Snlmc3dfVlFic044bFR4Y21vZFlicG03dFgtU21oRVE5NGh3?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:31Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 600000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "9927fe00a038",
+  "title": "Triphos Power Signs ₹500 Crore MoU with Andhra Pradesh for Behind-the-Meter Battery Storage Projects",
+  "publisher": "T&D India",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUzB1QnFwZHZtNDc4aXN6a3ktcnlkNWlnVmRZc3BzSHVuU0gtMUh2QkF5b2ZFa0s5RVhCUXFoN0JPeWhxd25vY3ZWNVNfdFpXelVTMTZhQWEwSkR0VmRkQ0puX2ptTzd4aHJvaWE2ZWNDRmVsVy1WT1lYZXYzRUV1a25Qa055UlJnRE9rWDMwRV9abXNkMUVBa09VMzJQc2FGNEd3ZEo1dTZmd2FrMnhvRHZsRVhfX1RTVDR5aTZNMHVvcTNNQmNGQWtSUXpoNFXSAdQBQVVfeXFMTkkwODd5U082bFRYQWxLU01BUjgzR3dKc01udUg5M2tLa0V5blJMZ2Ixcks0dGtxT00wWWVDUjY1aWJlVUVraVN5YTROMzJXeUZnUFNzdkNLQVJtS19mUEVkTFpXRkMwdkdNZlBiT2kwYlQ1VE5jZGdJWktEUTFhenJ6MDZfOVR4VmVSbC1kVEtTaVNZMkhZS1BERWhxUTFjTmRKakdBc1h6RmhYeFJMUFlPYUt2cHl0bWM3N0tRaURSQ1d4akRfdDJ1dW1EdW85RWxNeE4?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:30Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 500,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "fa282f64f8ac",
+  "title": "RJ Corp to invest ₹1,400 crore in solar manufacturing, plans $1.5-billion Africa expansion",
+  "publisher": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR1gzMzhpUmNhWGhBTzMtdG9mTDIxNnVITWRQNE9XMHBFYXRSeUFSajZzdFRjMXg4RWpPQl9HX01fT3ZkalNVNGljVjBOWE9USXc4QUlYQ1ZpRDd0TWFNMjI5TGkzcWVlX2hFVTcxWGZ5NW5WLUdvQXZpQ1NUWk55UzFrQ0FyOXJ3cTVkSHdIREZBZ3BaZHlaaS02cVhPZ0hUeGM0aV9IemUzdWRoMmlKeTluV2RmSm5lWlhKSnhIelB3VUprcnB0blMtWF85ODRBSVYxN0daLXp4YUR0QllaT1BWc1hubHU3NXRrc0pyd3MtZw?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T20:21:30Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 1400,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.8
+ },
+ {
   "id": "87edb32be305",
   "title": "Gujarat signs 21 MoUs for ₹27,600 crore investment ahead of Vibrant Summit 2027",
   "publisher": "ET Government",
@@ -647,7 +903,10 @@
    "vendors",
    "project"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "LinkedIn"
+  ]
  },
  {
   "id": "c075f78485f2",
@@ -2468,6 +2727,27 @@
    "Business Today",
    "Indian PSU"
   ]
+ },
+ {
+  "id": "db0ebf30c81d",
+  "title": "Uttar Pradesh RERA facilitates ₹2,342 crore payment to homebuyers in 8,921 cases",
+  "publisher": "ET Realty",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcDM5Y0JRVVQwemVxRkx6N01talZqR1hWRG5odTlMdWotNGNLTVd3QXVhZ1BRY2Yybjh1VkRabmhOLXZQZkhQX01hYkl3UFFoMTA5RHF6eXlyWTZ0Ql93WWdXRjhob1hERjhUMmltRU8ycU5NRmZQZEhKUUNIMWZOV3B4aDBaVTFIZFRGSVVyWDRDNEZRVGFFTS1VQktiRV9YSWc3WXBFazdnbzhwTnBzd2hlVlpMQVF2MXhRS0JNSFl4ejRRaUdWY0tBM2c4NHQ5cmlyZ0JtY1HSAd4BQVVfeXFMTmh2T2o5bThnNnhUaFJ1SjVBbEg0UXBWQXdxeHc1NmxndEt4VlA0YnZEeVRDWXY2VTNrUllpZGc0R3NoZW9tVFQtTkkxck1Kbkd1Ukk2X05zZzU5RDFrdHZtWVJGZkdJek9yMDg2NXhia3NPWFh3bUpJS3lEV2RDRkJiQklIdzVabDJXblB4ank4SGFsT05kV19UMnkxeV9jNFlidmFwZlNRbnVkRXJabE0yVU42MHB2YVNSRzBjRE1GcExUTVN0dVVINVdWQWVaRmpLUEd2NFNwRTI1aDJB?oc=5",
+  "published": "2026-11-29",
+  "collected": "2026-12-02T20:21:31Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 2342,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "a7037768c6f5",
