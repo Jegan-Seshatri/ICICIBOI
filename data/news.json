@@ -1,5 +1,225 @@
 [
  {
+  "id": "87edb32be305",
+  "title": "Gujarat signs 21 MoUs for ₹27,600 crore investment ahead of Vibrant Summit 2027",
+  "publisher": "ET Government",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObW85NFNpb2QtQzQ2Rkl5M285emdPSnVKaHdvclAyOEJhMkdYV1FLQV9NMndqbUdRR0FMZFpOWGM5djlERGltX3VyVjdoRUExTXl0aS12SzZPUEs0NTN1Qm90eTJ3bFpLOWNabkdtWDYydXZURHdUNVFYYlVaeDl3WjA1eDgzdFk2NlJkUFpoN2VrdzVxUVRRNlFiM2oybVlCT3JUUEJHNjFEYlY0UnYxLTNDdm9VMXlxZVJ6ejBMczNlbGJUWUxySXppdWx6aktmT0JWUDVfMndqRmhYVndLdExmaURGQdIB6wFBVV95cUxPWFIwZG1pYmltSFo4SzBoRnQ2Tk1zU1NyRk9DVlc0UkhxRTJnWUZOWXJieFR5RGM2cmhwM1BPZ0NpeERCc0lpUGJXY096c2VlRWwxUXBxeDBsdG51VXBCLW1CbnhxZExHWUhzOUt4NFJnU3pYSThSc1VTWVJUZ1g2TmYyS1o1TXdXcDFURGlQTmc1RHVkSDA1Y21oTEdjRHY0VTRzMWNJdnMxVTZiSmR4d19pdjlBSDR6OFQzREhzV3NRZGdsallxbEZVc25fY05XWklmeVlMem1kcDhhNVdrLWdSb1pid19MemNF?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:43:02Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 27600,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "248ea0261e65",
+  "title": "Investment proposals of Rs 21,773 crore signed with British companies, says Haryana CM",
+  "publisher": "The Hawk",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM3FTZVNhUGJaMHFqVmVqZWx6MnAxSzZ6eG9pVTZ0dHBtTDJadTZVU0ZEYnZXLU54TTJhVGpYZjBZMnhjY3NETWhQUXdMRmJUMFNrMmtfaTJqZWZJaUJTdTNPNkxfY3VqdW9PNE5UVl9LZkVKdmJoX2laR2JxWlBqZ3FmNTc1bnNxalVfaE9XM3BnMFN1aXpIY3ZJWm1FYy10NWk4RTZoTzNFSFRnM2N1UmFqOEVITXpzc0ZRTzNITEdOUFItNEZTSURXR0NjNUVM?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:43:02Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 21773,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "611b93d48744",
+  "title": "iPC signs MoU with Karnataka for Rs 91,000 crore investment in data centres, green hydrogen",
+  "publisher": "ThePrint",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3dsN1dTajQ0UW9XenprRHpIbWJ6YmFSTlZMOEdEN2cwQmVQaDZrSjB5bElaNGM5UHEybU9fS3N6emZWT2NKV0JFakhoY2xQWnMxMi1GYmtmMnY2QldmbmZQMXJabzBFVEVGdFZaSnJ2bWhVenY5UmU4a181eHdrekJoTHF4SGlDNjIyZzA5dmpZd0twNWlMRm55YzlMbGtMcmsxMTQwaEVIV1REenFlM2NaSG1XVi1ZT3l0Q1NDUjc1ZjREM2s40gHHAUFVX3lxTE1vd2w3V1NqNDRRb1d6emtEekhtYnpiYVJOVkw4R0Q3ZzBCZVBoNmtKMHlsSVo0YzlQcTJtT19Lc3p6ZlZPY0pXQkVqSGhjbFBaczEyLUZia2YydjZCV2ZuZlAxclpvMEVURUZ0VlpKcnZtaFV6djlSZThrXzV4d2t6QmhMcXhIaUM2MjJnMDl2all3S3A1aUxGbnljOUxsa0xyazExNDBoRUhXVER6cWUzY1pIbVdWLVlPeXRDU0NSNzVmNEQzazg?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:43:00Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 91000,
+  "usd": null,
+  "sector": "Data centres and IT",
+  "levers": [
+   "employees",
+   "project",
+   "contractors",
+   "vendors"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "ea468e9aa8c0",
+  "title": "Arvind Mills draws out expansion plan",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVlyQ2Y4S3FiZDJDUWdMYVlYYXJiU29BSUJWZGwwTl92ZWFwMUJmNy0zcFhBUUozOXdoRl9rY1c0SjhTX2RYQ2cxclJLbGx2N0ozWW4xcXhvNUR3bExaMG9ZeXBERXAwWnI0ZEVBLTBEd3ptUExoTHd2WVBnWWQyZg?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:43:00Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "222be146861f",
+  "title": "Larsen & Toubro bags Bengaluru airport's Terminal 2 expansion order",
+  "publisher": "Deccan Herald",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb1BpYlZJbGY4dEdMQjdUNEtUZFQzYXRlNFgtcUF2UHNRazFFNENwMTRRS0tZdzdQWHVvaUlYRVJUcTF3em11X21OamRPNDNNOEdWTXZYSW1QNElUX2lpamI4aGhZV3lPZVJvTi10dUkwbkI5M3hFWEhkZVNmVnNQQnVNeEFNVldrd3prLWtXMWI5ZWxmaDQxVjBtcGFIX3VnQWNnZVN0RG01a0oyVVFpRVVGYndzZWFSZ2w2UGYyaWRVNFl0Z0E?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:43:00Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "b642a9f7203c",
+  "title": "Piramal Pharma Invests $50M for API Capacity Expansion in Telangana",
+  "publisher": "Rediff Money",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVJTQnFWNm0xZEpoMkdLcnVsQVI1Nlg5aVd5ZFRvdnZxeVVPa3A1Qm43MHlyYk01SUtWb2RvYThIdTF1djZGRG9ETHFqeV9lUkNrLTZoWndRMVBoX2NXUjc0WllibWNZQjBSTkpqREJidHBsdzFMMDNiazMxSHBVY3JSZHBGekIwOWRVODVKeC1rbGR3U1VsN1UyMGt3dmxwb0tMNU5qTzRacFdKYlV6QnNRZFFaQ2dpY1HSAb8BQVVfeXFMTXozSm9waXliYjlJaWQwU056UGszTFBoMFVyYWdGUmVVM280MmRTQy13SlMwUllaTWwzZ1VGNkhUc1BrQzZjY0JWanVXQjFXS1dUUVdsTGFMUFpuY3Z4QXBQOWNFenE4Sm0tUE85TUxRZFhIRFloZEpTdFB3SkpRbUZHYzk0ckhSUldZSjk4X3pSbW9RUmM0Y29RLTFTbW9UcjJFRjF4TDB1QlhicXcyNXBSeUtidjdvQmNnSXMtYVE?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:42:57Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Pharma and life sciences",
+  "levers": [
+   "trade",
+   "employees",
+   "vendors",
+   "project"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "023eaa692c8a",
+  "title": "Toopran Dairy Project Places Telangana at the Centre of India's Next Cooperative Dairy Expansion",
+  "publisher": "Hindusthan Samachar English",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3J3R2xIUGlEbFJSZEkyTXh1U2haM0ZQX2VrNDBvVEUyNXd3Xzg5dWdCM3hfYU1oS1VPT0NXX2FqRm1wX3E2OGtkV05CSlJVNTNfdTNBUlhCcTNlV2RmdjZlelVDU29XSEVGcUlCcGlzYWZvOEx2bVdhUG9wSkNVRGVobFBieDB6cUV3LTVhRkIzM00?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:42:57Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Food processing",
+  "levers": [
+   "msme",
+   "trade",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "f5d815843ae7",
+  "title": "Naidu announces 303 MoUs worth Rs 9.89 lakh cr at CII Summit",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmZmR3ZNYmhvREJHMTdTb0l1SEpMWkVoWU5DT2RoejF6bk95dzlBVHFkVkE1YldNQk9qTFAzTFhSS3lOb2l2d0FzcXNWeXZDVDlTMVpkNzZUSlY0ai1YN1h2U1d4Q1RTVnRRYXloVUktbjZOdGh2elRGcWIxalo4OUxxXzBXT0JTNEozajhMVQ?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:42:56Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.45
+ },
+ {
+  "id": "081731917fb6",
+  "title": "RJ Corp Solar Manufacturing Facility Plan in Andhra Pradesh",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUE5nVHRfc3VBTlo5NmZTM2lITUwxbDFGWUk1Q2ZFN2lvODNTRmg5em5wNGRhdktoMHg1UFQzRzE0TjB5WkpMVi1kTlpLV2FvdUdibnY4RzY3WDJaVjMzT2dBcWNMQndDWDV4aHFSbkNfQndZVktrNjBwWDI4U25rUkxiMEU?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:42:56Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "4fc51c580365",
+  "title": "Andhra solar facility planned in Rs 1,400 crore expansion",
+  "publisher": "urbanacres.in",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yMDlxYmo2MGFESkRKNklnUzMwcGpXc2ZtcTlxZklFNFVoR0xyeHREQ3U5TTZGTS1oZ1NQRUloMHNZREFvV0RLZVdYQXNYRkVKMktMWFlpMjV2OTdFQ3NIN1FMTUl3ZFhSVnRyMzYtMXJUbU5IQjNydg?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-02T14:42:56Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1400,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "1cf0db03fd7a",
   "title": "Wedding services order bookings cross INR 250 crore as The Wedding Company expands into Kerala",
   "publisher": "ET TravelWorld",
@@ -219,7 +439,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 1.0
+  "confidence": 1.0,
+  "also": [
+   "ETV Bharat"
+  ]
  },
  {
   "id": "d52f6a321d2f",
@@ -263,7 +486,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.7
+  "confidence": 0.7,
+  "also": [
+   "Munsif News 24x7"
+  ]
  },
  {
   "id": "d3fb2f446558",
@@ -443,6 +669,27 @@
    "employees"
   ],
   "confidence": 0.85
+ },
+ {
+  "id": "ccbc74326085",
+  "title": "L&T wins up to ₹15,000 crore order from GRSE for two Indian Navy corvettes",
+  "publisher": "ET Infra",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMVVpRENEc1JacEludTJYSXJqY3FNekJXUms0TDI1RmNCMzBLQUE4WHllajJUcXpLYVR6aHlyZFhqZ2t1TjRIYXk5a2g1RVh4bFFjRTRJM0xpWE1QT21kOEl2WXFiMjdEOHhfSnZXSUkyNkpnY1hlSGJGcmxKQjVGQm5nQUNqX1ZMV1cxVGVFbldjNmItWC1QNjhLR2Y2Mk9ud09fbmNHdjkyaWdhYi1RUWJMRDRBcU9vekpjQmdSNTRzby1sbk5FVENzZ2ZaQ3BsVVhsUTlnUWJDRzlr0gHiAUFVX3lxTE03czZpblpvWGZEUG1QRHM4cmZHbmhTX3ZWdkhheTVlRXYyM24zTnhmZ2ZPaUZ1TG42c2JNeXlWUVJuc1RCNG02Q1lsTnBIbnlXeGJ0UXNMOHFkaHdPeTRKdEhuM0FRRXdBNlN3dU5jUnNoc3hMNGpWNklwdUJxTmNYSzAwdUpoUjFLM1ZCbzZvcVgyRGF0d1RQRjc4OU15bDhkR1hsbmFCMDhYSTdGVmRrb1EweGdhem5GUVprZ3hDTmZKN1hiMFg2M2cxNUNXUkFnbFhTeTdsUnJYbWJrSzF6cVE?oc=5",
+  "published": "2026-12-01",
+  "collected": "2026-12-02T14:43:00Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 15000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "e07241a83cfe",
@@ -988,7 +1235,8 @@
   "also": [
    "Adgully",
    "Mid-Day",
-   "Urban Acres"
+   "Urban Acres",
+   "BioEnergy Times"
   ]
  },
  {
@@ -1282,6 +1530,27 @@
    "trade"
   ],
   "confidence": 0.65
+ },
+ {
+  "id": "65719c19742e",
+  "title": "TVS ILP Signed Rs2 Bn MoU In Karnataka",
+  "publisher": "https://www.fintechbiznews.com/",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmdKeVB1WU5nbkxxVUhIQjNRdnNRcGJMSm11VE9QX3d6aHhtamNkYm0tMDFlMnhvMHNVcU1xdHdjX28zQ3l5VklONTZST1ZNYWJfSzdaZWxlMHFBSU9SVTctenljazZiWWt1MWFoZThDazYyZmMzbTR2MTN1YUc5UFd2c2dJVWg5TDdxU052Tkt5VmNWdUZFcGx6WlpTMjhVemc?oc=5",
+  "published": "2026-11-30",
+  "collected": "2026-12-02T14:43:00Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 200,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
  },
  {
   "id": "2cf048b1b410",
@@ -2482,7 +2751,8 @@
   ],
   "confidence": 1.0,
   "also": [
-   "Multibagg AI"
+   "Multibagg AI",
+   "scanx.trade"
   ]
  },
  {
@@ -2603,6 +2873,28 @@
    "employees"
   ],
   "confidence": 0.7
+ },
+ {
+  "id": "235045494b7f",
+  "title": "Flood-Data Lapse Had Stalled It, Now JICA Clears Revised Plan For Chennai Ring Road's Rs 3,000 Crore Phase 5",
+  "publisher": "Swarajya",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNThrclJsa1plSWNRVWVoWGRZdkdCWTZ1VW1hYUNURGlCNUZmZnVvZmhoNFFmQkpOUkNVNVRjR19DZlktQnFkcmVvWkZ2S0lRVkZMbjVLWGZ3RnhqY1dPZFN1aU9GUGNsdFBqZWVKMzBFNjR0OWEwWTVlWk4tOTFQREFNRUZURXFodng1azROeXFHbUtXNUU5aFFSSEt4TzVqUlRfUHVwUllJWjdvSjVIbFB1M3F4bmFEZDloakpUYnRzTDkwQlpzUjdWWDVMOF9vODR1elF1ONIB5wFBVV95cUxNZzlwTExMSnI0Zzlfdzh4anA4amN2Q0JTd0M5LWlGb2ktaXpZTzlEWE13NXlSdFRRdm9VaGRMZC00QTlCRWUzTUpldDVVM1lNd01OLVhnOS03ZTJkMGh2Smd2LXkzSy1Dalo0OFM3QTNHYTllY29lcXBFTnNYRFgwT2pERXdKMFJzVmxjVUFlNTRhdFg0QUV6Y2t0aVdDcVptb0cxREEyX0x5RXg3UVpVX2ROZnFPN01SQldwc3RmV1dmMHRyb245V1VmcnVaVHRpeENicVVqaGFBZ2pEeDN4V0gwcTd0YWc?oc=5",
+  "published": "2026-11-28",
+  "collected": "2026-12-02T14:43:05Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chennai",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 3000,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 1.0
  },
  {
   "id": "fa4bdbbf960f",
@@ -3286,6 +3578,29 @@
    "trade"
   ],
   "confidence": 1.0
+ },
+ {
+  "id": "763ad0f7bb59",
+  "title": "Tamil Nadu attracts ₹58,214 crore in fresh investments, positions state as a major manufacturing destination",
+  "publisher": "India Shipping News",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUttV29IaVVPWGVnZEVydFlSdlgybDV0ZWpVQ2o3NTBqWHVmQzZHdkZORDhVQndWekdubnhlRW5IZlJ0WTFfdHBGTDZqaGZsRmZNc01QZWNqTktaclZmejR5aUU4ZFpYV2RkUno4MFRJUkJhaHIwbnA1cXdEdkNqRmtTM1FtMDFEMkZaeC05R3d4UHQyVXZ0cEVMU2pPSS1Xb0wzaGo4NHRVUjhOZW1BMEZIekh3MUt1amhra2p1aWpyNmtoeDJoTmtDajByeml2c1dqMUYwbDcxcE9sY1FZSmhLOFQ3Zw?oc=5",
+  "published": "2026-11-27",
+  "collected": "2026-12-02T14:42:58Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 58214,
+  "usd": null,
+  "sector": "Ports and logistics",
+  "levers": [
+   "project",
+   "trade",
+   "vendors",
+   "msme"
+  ],
+  "confidence": 0.85
  },
  {
   "id": "08293e467700",
@@ -4542,7 +4857,8 @@
   ],
   "confidence": 0.85,
   "also": [
-   "Autocar Professional"
+   "Autocar Professional",
+   "ET Auto"
   ]
  },
  {

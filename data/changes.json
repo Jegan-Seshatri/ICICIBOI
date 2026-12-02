@@ -1,5 +1,27 @@
 [
  {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-02T14:42:50Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "879 Views"
+  ],
+  "removed": [
+   "878 Views"
+  ],
+  "fig_new": [
+   "879"
+  ],
+  "fig_old": [
+   "878"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "idfc-zfm",
   "bank": "IDFC FIRST",
   "name": "Zero Forex Markup current account",
