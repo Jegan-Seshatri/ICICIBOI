@@ -1,0 +1,260 @@
+FX & Markets – Trade & Treasury Platform for Corporates | Axis Bank
+FX & Markets : Simplifying treasury operations with smart digital solutions
+In the ever-evolving world of cross border remittances, Axis Bank's treasury solution –
+FX & Markets
+is designed to meet the evolving needs of modern trade and foreign exchange transactions. Going beyond standard treasury features, our integrated solution emphasizes an intuitive user-friendly interface, comprehensive transaction capabilities, and value-added research —delivering a seamless and holistic experience for all users.
+Key features of FX & Markets:
+Integrated trade & treasury solution
+A unified digital solution for executing FX transactions with just a click.
+Comprehensive foreign exchange transaction suite
+Book Cash, Tom, Spot, Forwards and Time Options deals with real-time FX rates streaming. Bank clients can also book FX Swaps.
+Real-time deal confirmation
+Receive instant deal numbers and notifcations on the platform and via email.
+Easy navigation & advanced security
+Access via
+neo for corporates
+with secure, seamless navigation.
+Intuitive dashboard & economic research reports
+View transaction history, MTM reports, and curated market research.
+Available on web & mobile
+– available on both web and mobile app with full functionality.
+View More
+Frequently Asked Questions
+Web
+Mobile
+Overview
+Access & Setup
+Transactions
+Support
+Post Deal Utilization
+1. What is FX & Markets?
+is a state-of-the-art digital platform that offers instant access to live Forex rates. Use it and manage your forex exposure and currency risks with unprecedented ease. With
+, you no longer need to spend time on phone calls or branch visits. Instead, enjoy seamless rate booking at competitive, transparent pricing. Embrace the transformation with
+and stay ahead in the fast-paced world of finance.
+2. What are the features of FX & Markets?
+The features are:
+Enhanced digital experience
+Ease of use
+Live and competitive prices
+Single sign-on via our
+platform
+Daily updates, FX Reports, Forex updates
+FX rate booking for Cash, TOM, SPOT, Forwards & Time Options
+One-stop treasury solution with MTM, Limits, Exposure & Economic research reports
+FX SWAP booking for Bank clients
+3. Who can avail FX & Markets services?
+Any corporate or bank client with a relationship with Axis Bank, access to
+and foreign currency exposure can avail
+services.
+4. Does FX & Markets replace forex dealing with Axis Bank through other modes like dealing through Branch or Bank's dealing room directly?
+is aimed at providing an additional means of dealing which is efficient and convenient. Once a deal is covered on
+, you only need to submit the requisite documents to the branch or through Trade Digital. However, in case
+is not available due to some technical failure, the customer can contact bank's officials at Branch or dealing room to undertake the transaction.
+5. What are the transactions that can be covered through FX & Markets?
+Customers can use
+for covering all their trade and remittance flows. Cash, Tom, Spot, Forwards & Time Options contract can be booked through
+. Bank clients can additionally cover FX Swaps.
+1. How can I avail FX & Markets services?
+Please contact your Treasury Relationship Manager or fill out the form below:
+Apply Now Form
+2. How can I set up FX & Markets?
+Login to your
+banking account:
+After login, click on:
+> View & Book Forex
+3. How will I know if I have FX & Markets access available?
+If the 'View & Book Forex' button is enabled / clickable, then you have access to
+4. Can multiple users from the same corporate book deals on FX & Markets?
+Yes, multiple users from the same corporate can book deals on
+5. How do I register if I have more than one Customer ID?
+Currently, we allow registration with only one Customer ID having Treasury relationship
+6. How can I opt out of FX & Markets?
+Kindly contact your Treasury Relationship Manager for further details
+7. What are the charges for availing FX & Markets?
+Customers can access
+at no additional cost.
+1. Can I change FX & Derivatives limit?
+2. How can I transact on FX & Markets?
+Step 1- Select the 'Tenor/Value Date' on the currency pair rate tile.
+Step 2 - Enter the amount in the desired currency
+Step 3 - Select the 'Transaction Type' from the drop-down on the side of transaction (Buy/Sell)
+Step 4- Click on the Buy/Sell rate to be transacted.
+Step 5- Click on 'Confirm' button on the pop- up display within 5 seconds
+3. Which are the permissible currency pairs on the system?
+Currency pairs in which transaction can be undertaken over
+is decided by Axis Bank basis client’s foreign currency exposure. Allowed currency pairs may change from time to time depending on the Bank's discretion. Generally, all currency pairs in which the Bank publishes card rates including G7 currency pairs are available on the platform.
+4. What are the restrictions applicable for undertaking forex transactions through FX & Markets?
+A deal size limit is set for the Client/User in the system as per the Client’s requirement and FX exposure. These limits can be changed from time to time as per Bank's discretion. There is no restriction on the number of transactions that can be booked during a day within the customer’s available limit.
+5. Can I cancel a booked deal?
+Deal cancellation is not allowed on the platform. Deal must be booked against an underlying transaction. If a deal has been booked erroneously, kindly inform the branch / treasury teams immediately so that necessary corrective actions can be taken. Avoid booking a deal in the opposite direction on the platform as a means of reversal.
+6. How can I view Forex Transaction Details/ FX Blotter?
+To view your FX transaction details / FX blotter:
+Step 1 - Log in to your
+account.
+Step 2 - Navigate to the
+Step 3 - Under Transaction History, you’ll see the last 5 transactions listed.
+Step 4 - To view detailed information or access older transactions, click on ‘View All Transaction History’.
+7. How safe is FX & Markets?
+is accessible through
+, which has multiple layers of protection to secure your online banking experience:
+256-bit encryption to keep your transaction safe. Security features like two-factor authentication (soft/hard token) and Captcha are integrated for added security.
+1. I have booked a deal but not received any confirmation. What should I do?
+In the event that a deal is booked but the success notification is not received on the platform or through email, refrain from rebooking the same deal on the
+platform. Contact the respective branch or corporate digital service desk for resolution.
+2. How can I delete an existing user in FX & Markets?
+Please contact your treasury relationship manager for further details.
+3. What should I do if LEI is about to expire?
+You will be notified at least a month prior to expiry. Request to contact your Treasury Relationship Manager for further steps
+4. Can I get a demo on how to use the FX & Markets platform?
+Yes, please contact your Treasury Relationship Manager for further steps.
+5. How can I view Research?
+account: After login, click on:
+> Economic Research You can have access to Axis Bank’s knowledge base such as research publications, podcasts, daily chart, market talks.
+6. How can I view Forex Holiday & Economic Events?
+> Your Reports > FX Calendar
+7. How can I view FX & Derivative Limit?
+> Your Reports > FX & Derivatives Limits
+8. What action is to be taken in case of encountering any errors?
+For any queries related to
+, please contact the corporate digital service desk at
+digitaltrade.forex@axis.bank.in
+📞 1800 419 0097 (Toll-Free) / 1860 500 4971 (Charges Applicable)
+Select IVR Option 4 for Trade & Forex services
+9. What shall I do if I am unable to log in to FX & Markets?
+10. I am unable to click the 'View & Book Forex' button, or it appears disabled. What should I do?
+11. I am unable to view rates on FX & Markets/ View & Book Forex. What should I do?
+12. I am able to view the rate tiles, but the rate is not streaming OR rate tile is blank. What should I do?
+Check if FX Market is open (Mon-Fri, 9 a.m. to 3.30 p.m.) or if there is any holiday. Check FX Calendar to view holidays. After logging in to the
+platform, click on
+> Your Reports> FX Calendar.
+We recommend using Google Chrome or Microsoft Edge for the best experience.
+If you face any issues while accessing the platform, try the following steps:
+Clear your browser cache
+Reset browser settings to default
+Use Incognito/Private browsing mode
+These steps often resolve common access or display issues.
+14. I am getting incorrect data on Your Summary/Your Reports page or FX & Markets/ Rate booking platform. What should I do?
+1. Where do we need to submit the documents once the deal is undertaken on FX & Markets?
+Customer onboarded on
+is linked to the particular branch which takes care of client servicing like processing of documents and resolving client queries. Once a transaction is undertaken on
+, you only need to submit the requisite documents to the branch or through Trade Digital (accessible through
+2. How do I get the deal confirmation?
+Once a deal is booked on the
+platform, a soft pop-up confirmation along with the deal booking notification will appear under the bell icon on the interface and email notification will be sent to you. Deal details will also appear in the blotter section of the interface.
+3. How do I utilize the deal booked?
+You can share the external deal ID with the branch or use the same from pre-booked section of OIRM /Trade Digital to utilize the deal against remittance
+4. Where and when do I submit the documents & underlying for verification for booking a deal on FX & Markets?
+is aimed at providing an additional means of dealing which is efficient and convenient. Once a deal is undertaken over
+, you only need to submit the requisite documents to the branch or through Trade Digital. However, in case the
+platform is not available due to some technical failure, you can contact the bank's officials at the branch or dealing room to undertake the transaction.
+1. Can I update mobile number or email ID in
+Yes, mobile number and email ID linked to the current account can be updated in the Service Requests section.
+2. Do I require the current (registered) mobile number for updating the contact number in
+Yes. You will require both the current (registered mobile number) as well as the new mobile number for updating the contact number as both numbers will have to be verified through an OTP verification process. If you do not have access to the currently registered contact number kindly contact your Relationship Manager or visit the nearest Axis Bank branch.
+3. Do I require the current email address for updating email address in
+No. You will require only new email address which has to be updated. New email address will be verified through OTP verification process.
+4. Can I modify ‘Authorizer’ information in
+No, you can neither create nor modify users with ‘Authorizer’ rights. You will have to visit an Axis Bank branch or contact your Relationship Manager for the same.
+1. What is the FX & Markets mobile application feature?
+is a digital treasury feature embedded within the
+mobile app, designed to help corporates manage their foreign exchange transactions seamlessly. It enables booking of Cash, TOM, Spot, Forwards, and Time Options deals directly from mobile devices.
+In addition to rate booking, the mobile app provides access to:
+1) Live streaming FX rates
+2) Customizable currency pairs and tenors
+3) A one-stop treasury solution with MTM, Limits, Exposure & Economic research reports
+4) Transaction history and deal tickets
+This feature offers a secure, efficient, and user-friendly alternative to offline FX deal booking.
+To learn more about the complete
+platform, visit:
+https://www.axis.bank.in/corporate/neo-by-axis-bank/neo-for-corporates
+2. Can I use different Corporate Internet Banking Credentials for neo for corporates mobile app?
+The
+feature is available within the
+mobile app, which supports both Android and iOS platforms. However, device compatibility and operating system requirements may change over time.
+For the most accurate and up-to-date information, we recommend checking the official
+webpage:
+1. What kind of phone do you need to access the FX & Markets mobile application?
+1. Do I need to download the mobile application if I change my mobile phone number or handset?
+Yes, you will need to download the app again in case there is a change in the handset.
+2. What types of booking can be made using FX & Markets?
+offers Cash, Tom, Spot, Forward & Time Options deal booking.
+3. Can multiple users from the same corporate book deals on FX & Markets?
+from their respective mobile devices and credentials.
+4. How can I transact on FX & Markets mobile application?
+1) Login to the
+mobile app. You will be directed to the dashboard.
+2) To access
+Option A: Tap on Quick Links >
+> View & Book Forex. If not visible, tap Edit to add it.
+Option B: Tap on Menu > More >
+> View & Book Forex.
+3) Select the currency pair and tenure.
+4) Tap on the streaming rate to proceed.
+5) Enter transaction details such as Notional Amount, Transaction Type, and Maturity Dates (only for Forwards & Time Options).
+6) Swipe the confirmation bar to the right.
+7) A timer screen will appear with Accept/Reject options (only for 2-click booking).
+8) Tap Accept to confirm and successfully book the deal.
+5. While booking a deal, there was a network loss. How can I confirm whether the deal was booked?
+Please check whether an email notification has been received. Additionally, cross-check with your branch or corporate digital service desk to confirm whether the deal was successfully booked. Do not attempt to cover multiple deals at once.
+6. Can I take a screenshot of the deal ticket?
+Screenshot cannot be taken on
+app.
+7. Can I download the booked deals from blotter?
+The download feature is currently not available on the app. However, email facility is provided.
+1. In case of any query regarding the mobile application, who should I contact?
+, please contact our corporate digital service desk.
+Write to us:
+Call us on: 1800 419 0097 (Toll-Free) / 1860 500 4971 (Charges Applicable)
+2. How can I access the FX & Markets feature in the mobile application?
+To access
+, you need to log into the
+mobile app using your Corporate Internet Banking credentials — Corporate ID, Login ID, and Password. For first-time login, an OTP will be sent to your registered mobile number. Subsequent logins will only require your password.
+Once logged in:
+You will see the
+dashboard.
+Option A (Quick Access): Tap on Quick Links and select
+. If not visible, tap Edit to add it.
+Option B (Menu Navigation): Go to Menu > More >
+3. What should I do if my phone is misplaced, lost, or stolen?
+Your account details are not stored within the mobile application, so there is minimal risk to your data unless your login credentials are compromised. For safety, we recommend reviewing your transaction history and reporting any suspicious activity immediately.
+For further guidance and support, please refer to the official
+4. How secure is Mobile Banking?
+mobile application ensures the highest level of security for your sensitive financial data through robust measures like 2-factor authentication, combining both password and OTP / Hard Token. This dual-layered approach safeguards your accounts from unauthorized access and potential breaches.
+5. Where and when do I submit the documents & underlying for verification for booking a deal on FX & Markets?
+is designed to provide an additional, efficient, and convenient means of dealing. Once a deal is undertaken through
+, you only need to submit the requisite documents to the branch or Trade Digital platform. However, if the
+platform is unavailable due to technical issues, you can contact the bank’s officials at the branch or dealing room to complete the transaction.
+> Your Summary. If not visible, tap Edit to add it.
+> Your Summary.
+7. How can I view Research Reports?
+> Axis Economic & Market Research. If not visible, tap Edit to add it.
+> Axis Economic & Market Research.
+You can have access to our knowledge base such as research publications, podcasts, daily chart, Market Talks & Leadership Talks.
+8. How can I view Forex Holiday & Economic Events?
+Login to
+mobile app.
+Option A: Quick Links >
+> Your Reports. If not visible, tap Edit to add.
+Option B: Menu > More >
+> Your Reports.
+9. How can I view FX & Derivative Limit?
+Check network connection.
+If issue persists, contact Corporate Digital Service Desk for support.
+11. How can I delete an existing user who has the FX & Markets mobile feature?
+12. I booked a deal but did not receive any confirmation. What should I do?
+platform. Contact the respective branch or Corporate Digital Service Desk for resolution.
+1. Can I cancel a booked deal?
+Deal cancellation is not allowed on the platform. Deal must be booked against an underlying transaction. If a deal has been booked erroneously, kindly inform the branch / treasury teams immediately so that necessary corrective actions can be taken.
+Avoid booking a deal in the opposite direction on the platform as a means of reversal.
+2. Where should the documents be submitted once a deal is undertaken on FX & Markets?
+, the customer must submit the documents to the branch he/she is linked to or in the Trade Digital systems (accessible through
+3. How do I get the deal confirmation?
+4. How do I utilize the deal booked?
+Kindly share the deal ID with the branch or use the same from pre-booked section of OIRM /Trade Digital to utilize the deal against remittances
+This account comes with a host of unique features:
+Zero Monthly Average balance Requirement
+Extended benefits in cash deposits, withdrawal, chequebook, NEFT and RTGS
+Nil Monthly Service charge
+Classic , Supreme and Platinum options available for debit card.
+Click here
+Scroll To Top

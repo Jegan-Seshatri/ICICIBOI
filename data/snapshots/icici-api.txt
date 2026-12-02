@@ -1,0 +1,73 @@
+API
+Business Banking
+Cash Management Services
+APIs That
+Power Business
+Enable smart banking from within your ERP. Make payments, validate beneficiaries, reconcile easily and get transaction updates instantly with ICICI Bank’s powerful Corporate API Suite.
+Read less
+Initiate transactions directly from ERP
+Real-time transaction status
+Know more
+Save
+Best for
+Seamless ERP Banking integration
+Real-time status
+Secure transactions
+Easy reconciliation
+Multiple payment modes
+API driven transactions
+Why choose Corporate API Suite?
+Plug and play APIs
+Easily integrate banking services into your ERP for seamless, automated transactions and operations.
+Real-time visibility
+Get instant updates on account balances, transaction status and payment reconciliation no manual checks needed.
+Initiate payments directly from your ERP via various modes namely NEFT, RTGS, IMPS, UPI and Fund Transfer.
+Smart collections suite
+Collect payments faster with virtual accounts, UPI requests, QR codes and auto-reconciliation for clear, accurate books.
+Types of solutions
+Account Services
+Payments
+Collections
+Trade
+Tax
+Bharat Bill Payment System
+Other Services
+goto previous card
+goto next card
+Why get it from us?
+Extensive API portfolio
+Get access to diverse APIs covering payments, collections, trade, tax and account services all in one place.
+Real-time integration
+Enjoy instant data exchange with your ERP for faster transactions and up-to-date status tracking.
+Secure and compliant
+Benefit from bank-grade security, encrypted channels and regulatory compliance for all your API Banking needs.
+Flexible customisation
+Use APIs for your business workflows from user registration to transactions and reconciliation.
+How it works?
+Sign up on developer portal
+Select required API
+Test, integrate, go live
+About
+Simple developer onboarding
+Get started easily by signing up on the ICICI developer portal. Choose from 250+ APIs, carry out UAT testing, provide documents for UAT and production and go live seamlessly.
+Who can apply
+Designed for corporates, fintechs, ERPs and large businesses seeking automated banking. Existing ICICI Bank corporate customers can integrate faster with minimal additional paperwork.
+Secure ERP integration
+Embed payments, collections, tax payments, trade transactions and account services directly in your ERP system. Benefit from secure, encrypted connections and real-time status updates for all transactions.
+Complete transaction suite
+Access APIs for account services, payments, collections, trade, tax, BBPS and more. Automate reconciliation, reduce manual errors and customise workflows for your business needs.
+FAQs
+What is the ICICI Bank Corporate API Suite?
+The Corporate API Suite is a collection of secure APIs that let businesses embed banking services directly into their ERP or systems for real-time payments, collections, trade, tax and account management.
+Who can use these APIs?
+Any ICICI Bank corporate customer including large businesses, fintechs, payment aggregators and ERP providers can use the Corporate API Suite to automate banking operations and reduce manual work.
+How do I integrate these APIs into my system?
+Sign up on the ICICI Developer Portal, choose and test the required APIs, provide the documents for UAT and production, then integrate with support from our technical team.
+What are the benefits of using these APIs?
+Enjoy seamless ERP integration, real-time transaction status, multiple payment modes, secure data exchange and automated reconciliation all without visiting separate banking portals.
+Is there any support available during onboarding?
+Yes. ICICI Bank’s teams guide you through testing, security checks, UAT, and go-live support to ensure a smooth and secure integration journey.
+close disclaimer modal
+Disclaimer
+STAY ON THIS SITE
+PROCEED
