@@ -5,6 +5,8 @@ Outputs (in data/):
   changes.json  detected changes to bank pages (newest first), with added/removed lines
   news.json     candidate business developments from news feeds (unverified)
   fi_news.json  headlines about tracked banks and NBFCs: results, rates, launches (unverified)
+  rbi.json      RBI press releases, notifications and publications, routine items filtered out, tagged by topic
+  research.json ICICI Bank Economic Research Desk reports (titles, summaries, PDF links)
   snapshots/    the latest cleaned text of each bank page (git history keeps every version)
 
 Run:  python monitor/run.py [--force] [--sources path] [--data path]
@@ -85,6 +87,17 @@ def allowed(url):
             rp.parse([])
         _robots[base] = rp
     return _robots[base].can_fetch(UA, url)
+
+
+def get_feed(url, tries=2):
+    """GET with one polite retry when a server says 'too many requests' or is briefly unavailable."""
+    for i in range(tries):
+        r = requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT)
+        if r.status_code not in (429, 503) or i == tries - 1:
+            return r
+        wait = r.headers.get("Retry-After", "")
+        time.sleep(min(int(wait), 60) if wait.isdigit() else 20)
+    return r
 
 
 def clean_text(html):
@@ -244,7 +257,7 @@ def check_news(cfg, status, news, force):
         print("news", src["id"])
         rec["last_checked"] = iso(now())
         try:
-            r = requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT)
+            r = get_feed(url)
             rec["http"] = r.status_code
             r.raise_for_status()
             root = ET.fromstring(r.content)
@@ -282,7 +295,7 @@ def check_news(cfg, status, news, force):
                     "items_matched": found, "items_new": new})
         if new:
             rec["last_changed"] = rec["last_checked"]
-        time.sleep(1)
+        time.sleep(3)
     news.sort(key=lambda n: (n["published"], n["collected"]), reverse=True)
     del news[600:]
     status["sources"] = list(recs.values())
@@ -307,7 +320,7 @@ def check_fi_news(cfg, status, fi_news, force):
         rec["last_checked"] = iso(now())
         must = re.compile(src.get("match", re.escape(src.get("inst", ""))), re.I)
         try:
-            r = requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT)
+            r = get_feed(url)
             rec["http"] = r.status_code
             r.raise_for_status()
             root = ET.fromstring(r.content)
@@ -341,9 +354,193 @@ def check_fi_news(cfg, status, fi_news, force):
                     "items_matched": found, "items_new": new})
         if new:
             rec["last_changed"] = rec["last_checked"]
-        time.sleep(1)
+        time.sleep(3)
     fi_news.sort(key=lambda n: (n["published"], n["collected"]), reverse=True)
     del fi_news[300:]
+    status["sources"] = list(recs.values())
+
+
+# ---------- RBI watch ----------
+RBI_ROUTINE = re.compile(
+    r"money market operations|auction|treasury bill|t-bill|government stock|state government securities|"
+    r"\bsdl\b|variable rate (reverse )?repo|\bvrrr?\b|\bomo\b|open market operation|underwriting|"
+    r"extension of period|certificate of registration|directions under section 35a|"
+    r"reserve money|money supply|weekly statistical supplement|lending and deposit rates of scheduled|"
+    r"sovereign gold bond|premature redemption|cut-off|full auction result|tender|"
+    r"ecb / fccb|ecb/fccb|\bfccb\b|issue of duplicate|withdrawal of", re.I)
+RBI_PENALTY = re.compile(r"monetary penalty|imposes penalty|penalty on", re.I)
+RBI_TAGS = [
+    ("Rates and policy", r"monetary policy|policy repo|repo rate|\bmpc\b|statement on developmental|liquidity adjustment"),
+    ("Selling and conduct", r"mis-?sell|responsible business conduct|consent|customer service|grievance|ombudsman|"
+                            r"fair practice|\bkyc\b|know your customer|digital lending|dark pattern|recovery agent|"
+                            r"charges|consumer protection|complaint"),
+    ("Deposits and accounts", r"deposit|savings|current account|inoperative|unclaimed|nominat|cash reserve|\bcrr\b"),
+    ("Lending", r"priority sector|\bmsme\b|micro, small|loan|credit|lending|collateral|gold|housing|agricultur|kisan|lead bank"),
+    ("NBFCs and competitors", r"\bnbfc\b|non-banking|small finance bank|payments bank"),
+    ("Payments and digital", r"\bupi\b|payment|card|neft|rtgs|electronic banking|fraud|cyber|digital"),
+    ("Forex and trade", r"\bfema\b|foreign exchange|export|import|remittance|\blrs\b|external commercial|forex|rupee"),
+    ("Data and reports", r"trend and progress|financial stability|annual report|bulletin|sectoral deployment|survey|"
+                         r"handbook|report on|statistics|data on"),
+]
+RBI_KEEP_PENALTY = re.compile(r"hdfc|axis|kotak|state bank|\bsbi\b|indusind|yes bank|idfc|federal|karur|city union|"
+                              r"tamilnad mercantile|south indian bank|csb|canara|indian bank|union bank|bank of baroda|"
+                              r"punjab national|bank of india|idbi|bajaj finance|shriram|muthoot|manappuram|cholamandalam|"
+                              r"tata capital|icici", re.I)
+RBI_KEEP_DAYS = 120
+
+
+def rbi_classify(title, text):
+    """Return (keep, tags, why). Routine market operations and small penalties are dropped."""
+    t = title + " " + text[:600]
+    if RBI_PENALTY.search(title):
+        return (bool(RBI_KEEP_PENALTY.search(title)), ["Penalty on a tracked institution"], "penalty")
+    if RBI_ROUTINE.search(title):
+        return (False, [], "routine")
+    tags = [name for name, rx in RBI_TAGS if re.search(rx, t, re.I)]
+    return (True, tags or ["Other"], "kept")
+
+
+def check_rbi(cfg, status, rbi, force):
+    recs = {r["id"]: r for r in status.get("sources", [])}
+    cutoff = iso(now() - dt.timedelta(days=RBI_KEEP_DAYS))[:10]
+    rbi[:] = [n for n in rbi if n.get("published", "") >= cutoff]
+    for src in cfg.get("rbi", []):
+        if not src.get("active", True):
+            continue
+        rec = recs.setdefault(src["id"], {"id": src["id"]})
+        rec.update({"kind": "rbi", "bank": "RBI", "state": None, "name": "RBI: " + src["name"],
+                    "url": src["url"], "every_hours": src["every_hours"]})
+        if not due(rec, src["every_hours"], force):
+            continue
+        print("rbi", src["id"])
+        rec["last_checked"] = iso(now())
+        if not allowed(src["url"]):
+            rec.update({"ok": False, "error": "robots.txt disallows"})
+            continue
+        try:
+            r = get_feed(src["url"])
+            rec["http"] = r.status_code
+            r.raise_for_status()
+            root = ET.fromstring(r.content)
+        except (requests.RequestException, ET.ParseError) as e:
+            rec["ok"], rec["error"] = False, type(e).__name__
+            rec["consecutive_failures"] = rec.get("consecutive_failures", 0) + 1
+            continue
+        seen = kept = routine = new = 0
+        for item in root.iter("item"):
+            title = re.sub(r"\s+", " ", (item.findtext("title") or "")).strip()
+            link = (item.findtext("link") or "").strip()
+            if not title or not link:
+                continue
+            seen += 1
+            text = re.sub(r"\s+", " ", BeautifulSoup(item.findtext("description") or "", "html.parser").get_text(" ")).strip()
+            pub = (item.findtext("pubDate") or "").strip()
+            try:
+                pdate = dt.datetime.strptime(pub[:25].strip(), "%a, %d %b %Y %H:%M:%S").date().isoformat()
+            except ValueError:
+                pdate = rec["last_checked"][:10]
+            if pdate < cutoff:
+                continue
+            keep, tags, why = rbi_classify(title, text)
+            if not keep:
+                routine += 1
+                continue
+            kept += 1
+            if any(n["url"] == link for n in rbi):
+                continue
+            new += 1
+            rbi.append({"id": hashlib.sha1(link.encode()).hexdigest()[:12], "feed": src["name"], "title": title,
+                        "url": link, "published": pdate, "collected": rec["last_checked"],
+                        "summary": text[:320], "tags": tags,
+                        "draft": bool(re.search(r"\bdraft\b|comments", title, re.I)),
+                        "source_tier": 1})
+        rec.update({"ok": True, "error": None, "consecutive_failures": 0, "last_ok": rec["last_checked"],
+                    "items_matched": kept, "items_new": new, "items_routine": routine, "items_seen": seen})
+        if new:
+            rec["last_changed"] = rec["last_checked"]
+        time.sleep(PAUSE)
+    rbi.sort(key=lambda n: (n["published"], n["collected"]), reverse=True)
+    del rbi[300:]
+    status["sources"] = list(recs.values())
+
+
+# ---------- ICICI Bank Economic Research Desk ----------
+def parse_research(html, base):
+    """The reports page embeds a JSON array of report objects ({"title", "description", "pdfLink", "datetime", ...})."""
+    dec = json.JSONDecoder()
+    out, pos = [], 0
+    while True:
+        i = html.find('{"title":', pos)
+        if i < 0:
+            break
+        try:
+            obj, end = dec.raw_decode(html, i)
+        except ValueError:
+            pos = i + 9
+            continue
+        pos = end
+        if not isinstance(obj, dict) or "datetime" not in obj:
+            continue
+        try:
+            when = dt.datetime.strptime(obj["datetime"].strip(), "%d %b %y %I:%M %p")
+        except (ValueError, AttributeError):
+            continue
+        link = obj.get("pdfLink") or ""
+        if not link:
+            link = next((v for v in obj.values() if isinstance(v, str) and v.lower().endswith(".pdf")), "")
+        if not link:
+            continue
+        cat = (obj.get("tagTitle") or ["Report"])
+        cat = cat[0] if isinstance(cat, list) and cat else "Report"
+        desc = re.sub(r"\s+", " ", BeautifulSoup(obj.get("description") or "", "html.parser").get_text(" ")).strip()
+        out.append({"id": hashlib.sha1(link.encode()).hexdigest()[:12], "title": (obj.get("title") or "").strip(),
+                    "category": cat, "published": when.strftime("%Y-%m-%dT%H:%M"),
+                    "summary": desc[:400], "url": urllib.parse.urljoin(base, link), "source_tier": 1})
+    return out
+
+
+def check_research(cfg, status, research, force):
+    recs = {r["id"]: r for r in status.get("sources", [])}
+    for src in cfg.get("research", []):
+        if not src.get("active", True):
+            continue
+        rec = recs.setdefault(src["id"], {"id": src["id"]})
+        rec.update({"kind": "research", "bank": "ICICI", "state": None, "name": src["name"],
+                    "url": src["url"], "every_hours": src["every_hours"]})
+        if not due(rec, src["every_hours"], force):
+            continue
+        print("research", src["id"])
+        rec["last_checked"] = iso(now())
+        if not allowed(src["url"]):
+            rec.update({"ok": False, "error": "robots.txt disallows"})
+            continue
+        try:
+            r = requests.get(src["url"], headers={"User-Agent": UA}, timeout=60)
+            rec["http"] = r.status_code
+            r.raise_for_status()
+            items = parse_research(r.text, src["url"])
+        except requests.RequestException as e:
+            rec["ok"], rec["error"] = False, type(e).__name__
+            rec["consecutive_failures"] = rec.get("consecutive_failures", 0) + 1
+            continue
+        if not items:
+            rec.update({"ok": False, "error": "no reports found (page layout may have changed)"})
+            rec["consecutive_failures"] = rec.get("consecutive_failures", 0) + 1
+            continue
+        known = {x["id"] for x in research}
+        new = 0
+        for it in items:
+            if it["id"] not in known:
+                it["collected"] = rec["last_checked"]
+                research.append(it)
+                known.add(it["id"])
+                new += 1
+        rec.update({"ok": True, "error": None, "consecutive_failures": 0, "last_ok": rec["last_checked"],
+                    "items_matched": len(items), "items_new": new})
+        if new:
+            rec["last_changed"] = rec["last_checked"]
+    research.sort(key=lambda n: n["published"], reverse=True)
+    del research[250:]
     status["sources"] = list(recs.values())
 
 
@@ -361,14 +558,19 @@ def main():
     changes = load(os.path.join(a.data, "changes.json"), [])
     news = load(os.path.join(a.data, "news.json"), [])
     fi_news = load(os.path.join(a.data, "fi_news.json"), [])
+    rbi = load(os.path.join(a.data, "rbi.json"), [])
+    research = load(os.path.join(a.data, "research.json"), [])
     started = now()
-    active_ids = {s["id"] for s in cfg.get("pages", []) + cfg.get("news", []) + cfg.get("fi_news", []) if s.get("active", True)}
+    active_ids = {s["id"] for s in cfg.get("pages", []) + cfg.get("news", []) + cfg.get("fi_news", [])
+                  + cfg.get("rbi", []) + cfg.get("research", []) if s.get("active", True)}
     status["sources"] = [s for s in status.get("sources", []) if s["id"] in active_ids]
     if a.only != "news":
         check_pages(cfg, status, changes, a.data, a.force)
     if a.only != "pages":
         check_news(cfg, status, news, a.force)
         check_fi_news(cfg, status, fi_news, a.force)
+        check_rbi(cfg, status, rbi, a.force)
+        check_research(cfg, status, research, a.force)
     del changes[MAX_CHANGES:]
     srcs = status["sources"]
     status["run"] = {
@@ -385,9 +587,12 @@ def main():
     save(os.path.join(a.data, "changes.json"), changes)
     save(os.path.join(a.data, "news.json"), news)
     save(os.path.join(a.data, "fi_news.json"), fi_news)
+    save(os.path.join(a.data, "rbi.json"), rbi)
+    save(os.path.join(a.data, "research.json"), research)
     r = status["run"]
     print(f"done in {r['seconds']}s: {r['sources_ok']}/{r['sources_total']} sources ok; "
-          f"{len(changes)} change records; {len(news)} news items; {len(fi_news)} institution headlines")
+          f"{len(changes)} change records; {len(news)} news items; {len(fi_news)} institution headlines; "
+          f"{len(rbi)} RBI items; {len(research)} research reports")
 
 
 if __name__ == "__main__":

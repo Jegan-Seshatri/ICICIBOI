@@ -343,5 +343,39 @@
       "active": true
     }
   ],
-  "_note_fi_news": "Headlines about tracked banks and NBFCs for the Bank & NBFC radar. 'match' is a regular expression the headline must contain."
+  "_note_fi_news": "Headlines about tracked banks and NBFCs for the Bank & NBFC radar. 'match' is a regular expression the headline must contain.",
+  "_note_rbi": "RBI's own RSS feeds. Routine market operations (auctions, T-bills, money-market data) and penalties on institutions we don't track are filtered out; everything kept is tagged by topic.",
+  "rbi": [
+    {
+      "id": "rbi-press",
+      "name": "Press releases",
+      "url": "https://rbi.org.in/pressreleases_rss.xml",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "rbi-notifications",
+      "name": "Notifications and circulars",
+      "url": "https://rbi.org.in/notifications_rss.xml",
+      "every_hours": 6,
+      "active": true
+    },
+    {
+      "id": "rbi-publications",
+      "name": "Publications",
+      "url": "https://www.rbi.org.in/Publication_rss.xml",
+      "every_hours": 12,
+      "active": true
+    }
+  ],
+  "_note_research": "ICICI Bank's in-house Economic Research Desk. The monitor reads the public report listing and keeps titles, one-line summaries and PDF links.",
+  "research": [
+    {
+      "id": "icici-research",
+      "name": "ICICI Bank Economic Research",
+      "url": "https://www.icici.bank.in/corporate/globaltradeservice/research-reports",
+      "every_hours": 12,
+      "active": true
+    }
+  ]
 }
