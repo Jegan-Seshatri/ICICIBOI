@@ -1,5 +1,68 @@
 [
  {
+  "id": "452c075e42f6",
+  "title": "PM Modi launches development projects worth Rs 11,000 crore in Kerala’s Kochi to boost infrastructure and industry",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT2dKNFJGY2pzeUNZMmF1VzZ1b25MbENIWjAzTUk4UVlIZjJ3ek1nNFN4cjJvcGc2cmN4elVyd2hNNDZzZGNJb0IxeWd4QXpXdldMajdPSFN5b0JNTmdrRHNjMmN5aFdlbHZwTy1xVTFMQWRMMFRLQl9nUXFKTllUWHlGTmYxdHJ1Ql9pREVKcWNPVkFJOUhMZEpRMm5TSGtUd1JjWW04a3V1LUFZV01VNWtxdXZVVDBIb192amhvUld2SER4Z0dURmItbE9ZcmRvQl9NZw?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T20:20:20Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Ernakulam",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 11000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "47bef12a0636",
+  "title": "MSME Technology Centre inaugurated in Bengaluru with Rs 156 crore investment",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2NIN0FiLU1vc3RsXy1DRzRkLTN5NGc1MGJMQ1JkRjFZb0g1SXFDampGMHpURWl6bkszaXlNekFZcnFlSjdMWk1KQ1FHQUx5enFwOU4tZWRkZmhVTHlvLUJuZ1c1b1doX2I2MWl1VWNNdXh1cWdCWmNRb3RNUXh2UnZHZlhJYjAza2o5dlUwX3ozdWxabGtRb3BTZnB4SjJyTnlLTg?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T20:20:17Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": 156,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "bed7de21df6c",
+  "title": "HyVision keen to expand Doddaballapura plant, says Karnataka minister",
+  "publisher": "PropNewsTime",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVJIWXJDdjlWVS1SaHNkOWw2VWZQaGpiMkxiX1F0cml3Nm5QbjVyelA4UXpPbkVJZi10TWZUYjc5SEZfV3ROd2daQ2xDWUJRa0JHT3NybHdPd0U4VEFWZDVJazRBVmVzTm51UG1rNFNPVkZnN3MwdkRxN1NhZFlXcWpYclNhenN2eUNzbjI4VTlEV24zZFZZNXhFTDBveFp0NGtfc1M1Mnk4Nkc0MFlxQlFIZXJGTXh5NU01WQ?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T20:20:17Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "1110337a8fe1",
   "title": "PM Modi To Visit Karnataka, Gujarat; Unveil Projects Worth Over Rs 15,600 Crore In Bengaluru",
   "publisher": "DD News",
@@ -3775,7 +3838,8 @@
   ],
   "confidence": 0.85,
   "also": [
-   "Big News Network.com"
+   "Big News Network.com",
+   "ANI News"
   ]
  },
  {
