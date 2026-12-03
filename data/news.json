@@ -1,5 +1,69 @@
 [
  {
+  "id": "1110337a8fe1",
+  "title": "PM Modi To Visit Karnataka, Gujarat; Unveil Projects Worth Over Rs 15,600 Crore In Bengaluru",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnRHcEN1U0JYZ3YzdzdKYVlFV1laUmRtTWpPdmNZNXVIeFJ4Q0t3QzNaVzBaUXNvU0pqcmozZk9NRFVJeW85akZvbEh2azM3YW9UdHpKdDQtSmFhNUhwandjRC1TeWRISEJjeXM1YWpuZG1fcEZsQjl1blV6U2JBb1VOVGJrWmtweGFnUlduS2tsOE9OM0lnUE40WDhTS19CN3pJbHFtOE9JV05BTFl1T011eEZwNlFSTUNBZFRB?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T17:24:24Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 15600,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "0c9b9a151058",
+  "title": "Hyderabad commuters face uncertainty over metro expansion amid PRTS plans",
+  "publisher": "Telangana Today",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkRMYTRFb2w3dm1vN25nWFpnLWFEYjBlWlhEUkRFcjNlQmlmVEZsVFNpR3dyT0VLT05BcEVoNHc5a3cybHBJY09ka2FRUHlMUmd2NmF4SGh0amVDWDk1Ymllay1fSXlJREl1aE4tQ2k4OHBob2FDR3E0dVd1aEI0NVl0MGVjOFBGUFNBNXRtSXBvNzkyUjgzdnN3NDJoYzFDdXc?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T17:24:17Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "455a79b1cd3b",
+  "title": "Ahead Of Invest Telangana Summit, Alcobev Industry Calls For Resolution Of Rs 4,851 Crore In Unpaid Dues",
+  "publisher": "شبكة تواصل الإخبارية",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByLTVlOTFrZmtla0I4eEpjeWpwejR2T1hzeklrYTdsOWdueEtWdFZRUTk0WFc1Y21VYWRPdnNacEREVm5GbzlxakpsTjdPYzFKdHZz?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T17:24:17Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 4851,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
   "id": "eb62b9bb045b",
   "title": "Vigilance finds ₹3.20-crore oxygen plant at Chattanchal in Keralam’s Kasaragod still not fully operational",
   "publisher": "The Hindu",
@@ -191,7 +255,8 @@
   ],
   "confidence": 0.7,
   "also": [
-   "ET Government"
+   "ET Government",
+   "ET Infra"
   ]
  },
  {
@@ -1873,7 +1938,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "www.biltraxmedia.com"
+  ]
  },
  {
   "id": "8e3c5095636e",
@@ -4729,7 +4797,10 @@
    "employees",
    "vendors"
   ],
-  "confidence": 1.0
+  "confidence": 1.0,
+  "also": [
+   "The Week"
+  ]
  },
  {
   "id": "0de954851b68",
@@ -5480,7 +5551,8 @@
   ],
   "confidence": 0.65,
   "also": [
-   "www.thesamaja.com"
+   "www.thesamaja.com",
+   "ThePrint"
   ]
  },
  {
