@@ -1,5 +1,181 @@
 [
  {
+  "id": "a1e5dfc08b8a",
+  "title": "Karnataka to establish dedicated AI university with Rs 200 crore investment",
+  "publisher": "ET Education",
+  "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPR1lWX21HRmxTZnZoNjdleTRCUFc3aHpYTlpLT3piYUluc21WSGZmdnowbUhFMUFmbUpxVjl1aG9sTm00dVJhcHZ6VjJMRDhWbEJMSVlKQ3pQaEVlN2w4QTBkek1UU0ZUUzFDazB2VzU3RmRMVjcybUdiMDZ1Q3pyTFJkMmhISmlvMHY0cGo3R2dKZFczZGJRcE1uM2wtY3NxQ2xOSEVxbW9Xc3JqRW1Jd0w2VUpxd0NZNVI0dzdvREE3dlhjNTBzeE5aMnJFSHZJeTFJQ21kWmxuQ2p6a19SY1RsVHEtTnpBcmtma2FoOUo4ZF9qN0dYVy1KaEVnbVpmbFE0dWFOZC15OHRiUnJ5YVBoUktEUmtuVlc40gHkAUFVX3lxTE5LUS00bXpnZHd2T295WUVFWjI0Yjl4empieUk0TWVLYTlacWh5NDZ0VDVTdXl0N1NpdF9TX1hjc1RzMWV2M2dSczJGT3JnbU9GQTl2STYwR0tjX2dfZlpMZGU4NjFVNVE4UFVWNDY2VHEyNVhkM1hycmh2TVdYMVdyVDMwVkVMaE5sT1VQREFJSGEzNlFiaWI4NHZoQnhLbXg0OXdRZEY2ZUFiMzlPT0lLcHozZ29vRUhPT1h3dWtWUlhMWFkwMTU2eUp6c2wxc2NfdWdrWjU1Y0szWlVlZ1hHM1hydQ?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T11:43:54Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 200,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "0a70d2c47ee6",
+  "title": "Suzuki Motorcycles plans Rs.150 crore capacity expansion",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWEh1dTh4NndsWk04WTJ5NDREV09COTZvUm1TYkptU2xXNGRCTXRrVlRJNnpFdXRxNHhpemJwVUg3Tmx0VnYxTm9ObzRLbVJVaEE2X3JBMndHVnNOUTJ5ZThXV05qS3NCd183MEw5X2FFcWZrLXJ0ZDQzTGNyZTM1cDhjVlhXWVBqaks2NzhfT3FnTmJTN0tMNA?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T11:43:54Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 150,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "762b00e78ec7",
+  "title": "Sowparnika plans 15 million sq ft expansion beyond Karnataka",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VZG9CQXlyVWZaY1hTWGFVc0hZeVN6bHE3aklSVm9rME9aWkc2OVp1NUZrejN1NXNVZVducGZHcjNGZHh5UzRVWlV5YlBJTmhGNHRnUGhJem56bF9zZFRpNjFBek40NGM2VUN3RUpoQzNYMGJSdzJlTg?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T11:43:54Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "8ab3e5e4aeb4",
+  "title": "Telangana liquor industry seeks Rs 4,851 crore dues clearance ahead of Global Summit 2026",
+  "publisher": "Hyderabad Mail",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjR4c04xTnJ2T2Zfalk0enpCUktoVWxMVjdjWTRjdTNvbm9xeDRvVk9KS0ZEX09OWjI0emVYRXBWa3JzLWdYVFptOER3Z1J0Rm4xUmlKbDNfNm5qX1VHTjhwdGxnZ00wM05CWWthME1xNURKYmFCUzFWUkVnUjh1ZnB3?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T11:43:51Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 4851,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "38612fdc339e",
+  "title": "India: Shree Cement plans INR 7,100 crore integrated plant in Andhra Pradesh",
+  "publisher": "BigMint",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0d6TVdBY2V1V0t4YVRFeC1aYWVIOWR1X25sSW1ZMl9BRzZTZDlhR3lEUTJhMDV1M2FOc3dQV25sQ1VnY3BKVVBRYnpIaGs4aEU5eHRaSWpwZzFHN2ZuSDV1dkVWWVRscGdwaU01RHh3c3BPTFZKY1dMem1nVDVvS2FiVXhqZE02VHZ6NGI1eDUyV2o0dTY0ZUlzV1ktM1NQU2hzTXFjaFZ5eWZSeWh1MUhJSWxhTDVUWnA0ejRR?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T11:43:50Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 7100,
+  "usd": null,
+  "sector": "Building materials",
+  "levers": [
+   "project",
+   "trade",
+   "vendors",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "dfef8b2bb903",
+  "title": "RJ Corp invests ₹1,400 crore in solar manufacturing and plans 2,500 MW projects in Africa",
+  "publisher": "ET EnergyWorld",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVmZJZzh1UkVoV1J2OWFfSUd0TVI5WXRzSTd0YmRLUk9HSUpDSGRTdkVpZUFDZEEtQmM5QktyenJUSDRLX1hxNnFBR1gxZ29TaDFIYk1Cd3laZjd2a3NqczFNWmtYNHJWWnhKNEN5a0dMOGI5cS1pOUZjUy1fVzB0ZU1ZajNRT0UxaVd0VGJONHpVTWhocjlSdTVlRVh3VzRxYldqQ01vOS1qMEwtSVBZTGptNzZPTHU4N2NySW5aT2xWdFZLa0diSmpIZU5yN0FheE1PUzlpUG1NSE5INTVCYXIweFpXdnN6Vkgw0gHwAUFVX3lxTE5rWVhUdi1hczQ0N25TS1NQOXpqQkx3VDF1S2VEM3czS0p2cEFCNU9GSVpKaUdyNVd3azNXMTcxbnkxSFBHODk1Zy1WazZuV2FSaFdtZVlhR29NbzN1MjYxTTFOcmRvUzJqX0dRa1RzcGMtU3BNcGZtV0lfR2JfeXpkaXhLak05anp4UjhnVndXZFBRNHY2eFFvRGl4ZWtTZ1gwQjRhTkJqVGNZWXpyR19OUlFGOUZ1NTExOWdTTWpjUzBuMzljRlYzUWhpY3NGdDNMSV8yb0F4eHdHWDBYTHRfcU5LWUhDSTJnVnh4ajBGUQ?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T11:43:50Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1400,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "4a18b60cd35f",
+  "title": "NIELIT Opens Guntur Campus With INR 47 Crore Investment In Chip Design And VLSI Labs",
+  "publisher": "Electronics For You BUSINESS",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlRd3hFWEppZkplYzNWVkMyOVFsS3JaanhISVA1bTE0enpDQ29PU0Q4Rmd5SVZxNzZCR0YyMjBQRFR6anpOMDhzQXZfRVI3eXNfWWNjLVktZFViQTJkb2VyRFVBT25hbkRLclVYc2hIeWFjZ2lveTc1WnJ1Q280TjBFVVJFUTNIUjZnLXlLY3AxT21pVVF6TU9xSHN4UVFCbld3QzhoZm5OcFNTOGRCRXNiYVRtNGR4dkozQ2EtSTdacXR0UWszVUdxSVBHZw?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T11:43:50Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Guntur",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": 47,
+  "usd": null,
+  "sector": "Electronics and semiconductors",
+  "levers": [
+   "project",
+   "trade",
+   "employees",
+   "vendors"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "8d9b2b3765e2",
+  "title": "Saint-Gobain Signs Agreement With Andhra Pradesh Government For Float Glass Plant In Atchutapuram",
+  "publisher": "Sahi",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3lLY3k4UENpYlNRakJlNEYyQmJFbWRTcnJXRDBDNDJWbzhzcUhyS0szcEcwV3IyaE83Q09VRjk4d05JUmNUVEtVWnJjSXBlRUFmQ1RuV3I0U0hJOWhRQ20wOWc5OGFEVXBXWk1vLUNnbFBWRVpDWHA5Y1l0X3gyV1NOVGtoRGFacUxyUldZTFVLdXNwaVktQmJuV0VLdjNkX1Z4cVdJX1pOcWUzNjJuMmxzeE5LdTc1Y0U1dmFDTVI?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T11:43:50Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Building materials",
+  "levers": [
+   "project",
+   "trade",
+   "vendors",
+   "employees"
+  ],
+  "confidence": 0.8
+ },
+ {
   "id": "737980539c83",
   "title": "CIAL IT Park Plan Targets Airport-Linked Growth in Kerala",
   "publisher": "Urban Acres",
@@ -214,6 +390,71 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "121f10fe1ac0",
+  "title": "Charlapalli station to be upgraded as satellite railway terminal",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelo5czZ3RE9Hb3oySmJrQnpoNk9wbjg2c3d5RWpzZkFrR0JRd0EwRTBzOW5BQXRlTWVRUmRhWnY2eGJUd0UwZ1NUaFEzS0xmcVdrN2VWcFg5T1hxcFVKMF8wSnBzT3llY05lVk0ycXJoVTQ4N2JvdEN2U1Q4S3BxTVppSTN2VFltOUpWYUtiVnloVm5NS2RONUlDNDdDajAzdzBaRg?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-03T11:43:57Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.45
+ },
+ {
+  "id": "79ad914d5b37",
+  "title": "Smart City concept master plan gets a go-ahead",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUmRSRGE0TEFhdy04Y01mbU9KN1BuNWhTWkZ6dGl5eEl5Qm9EdnhMS2FTZnhiNEtKUlljZXg0ZkdHWHpXbFN0NDctMFdRZjFtWk11YjhkWWtKVTRBc1ZmUGtiSDIxdWVRNE02VXpka3dxcXZDUWxzcnpxQXQ2Q05zNGI2bVhPNWRLTDM4YQ?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-03T11:43:57Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.45
+ },
+ {
+  "id": "cc99b12b6ca3",
+  "title": "Coromandel's Kakinada plant expansion to complete during FY13",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjVYenNCUjhHcnBjYUZYaEppY25mXzBvcjhTaFhaaUtGRElQcXR3RDNRYTh3YjQ4R1VKWUxnRV9VQ1JWZDZKVmdadFlJczlLMTRZVGtUM3JEbjZrMVJrbm9RQVJ6dXl3ZWVDenJiRkZGVUZaazU4cGtnQlVUcnRPbkFfbmZfZmE5R3h3MTVfX0N3LUN6TWJ0TWRBZ2xZN28?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-03T11:43:51Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Kakinada",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "b307720d60e7",
@@ -1441,7 +1682,8 @@
   ],
   "confidence": 1.0,
   "also": [
-   "ETV Bharat"
+   "ETV Bharat",
+   "Bold News"
   ]
  },
  {
@@ -1535,7 +1777,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 1.0
+  "confidence": 1.0,
+  "also": [
+   "https://www.mvapulse.com/"
+  ]
  },
  {
   "id": "91af380c6653",
@@ -2106,7 +2351,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "urbanacres.in"
+  ]
  },
  {
   "id": "ec16a898dcf1",
@@ -2624,6 +2872,27 @@
    "trade"
   ],
   "confidence": 0.65
+ },
+ {
+  "id": "16adba072b7e",
+  "title": "Chennai civic body floats INR 31.21 crore tender for pedestrian-friendly street upgrades",
+  "publisher": "PropNewsTime",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNHlQYThrV0pLSkJFX2lTcG96ZEQwZkozcGJCbGE2Y3MzVXk3NkJtYjl3NW04TnJEUGFBTUJRaXIxSlJ3djdNYlBDZW5xX0FpVThiVnRlU1ZzNVo5UnRrS2xRckV3RHlRRFYzOUF6QmpJNXhPQklpUzNGc3UtWmhNMWV1ZWU4NFR0YXV1UXl1cGc1YVh0clJZOXUxMkYzNUxya0pRNzhDU256UkxKRDZBSHBDRklscFBUR1FiRDlNc2c1Vl9wZDFZbFdsbmQ4VEdHdUZxaEtBZw?oc=5",
+  "published": "2026-11-30",
+  "collected": "2026-12-03T11:43:58Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chennai",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": 31,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
  },
  {
   "id": "8e84e9e25b7d",
@@ -4105,6 +4374,52 @@
   "confidence": 0.7
  },
  {
+  "id": "566fe4dfc77e",
+  "title": "BPCL Ramayapatnam Refinery: Rs 1.27 Lakh Crore Plan",
+  "publisher": "theopenpress.in",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHc0SXpMZi1MYVJRZmtYNjQ1bzcxOEVOQjdxQ0dhZnNqM2Z1MFAxR194bWRTMFdldW1BTEk0bjhfaTNyS1dFb1gtS29ReXNDQ09MdFJibUNxX3hMdDJZc0ZCcUhtcUJMZkV1MjNqOGVxNXJyYUljM3VhOVl0blA1U1RYYnp4SEV3QlBvQTJuMUoxRTlBLUgyd2pEcVZURWFW?oc=5",
+  "published": "2026-11-28",
+  "collected": "2026-12-03T11:43:50Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Nellore",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 127000,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "78df04073f5f",
+  "title": "AP Lands Rs 1.27 Lakh Crore BPCL Refinery Investment",
+  "publisher": "M9.news",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOajlTaWFFR1VYTGlCNDgwN2lrdWVGXzk0ZXNUR0VGLW9UZFFmS21rZzJkSzlQeWdDNkpPdzZJZHVLMy03d08yMDAwbkVWSTlnZ2dmTEw4RXRPM3RmNk1IdlMzSmMyWE45TmUzU0ZhdUxXYTg0RGlPR2F3bnNZa1lPekdmQ3p1UWFSMXfSAY8BQVVfeXFMUG1DMzhNdGp0MHdMdXRobWstWVprMTdHQ0ZjUC0wdFFoLTM1XzFhN1VmNkViVVk1NW50SnNSbzJZd09USU9ya2xZa2pERXNMT1hNUDRqRkFrU2tfTV9YQlhvV0lCU3FTN0ozaGtiMTRRQkhYRlIyeGdjWndiWFJmTUxUcElBMTYwM01tWjdhd28?oc=5",
+  "published": "2026-11-28",
+  "collected": "2026-12-03T11:43:50Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 127000,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "235045494b7f",
   "title": "Flood-Data Lapse Had Stalled It, Now JICA Clears Revised Plan For Chennai Ring Road's Rs 3,000 Crore Phase 5",
   "publisher": "Swarajya",
@@ -4808,6 +5123,27 @@
    "trade"
   ],
   "confidence": 1.0
+ },
+ {
+  "id": "e7fce31f7f02",
+  "title": "AP Cabinet clears Rs 36,000-crore investments plans",
+  "publisher": "The Hans India",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMU9xdnRZZE8tVFZ0a01HclE2UTdCLVF0VnlHZHVuMnlJZmxaSFNnVExkeGxIbk9iRXBBemtSMmVMRFRLcldaSVRWSV9ncmRQd3NfS3lsbG5PQWRpbVNSWU5YZFJBM3ktT3dra1ZsVTZwaXZPM19oZ0dTa0Z5Zk5fSFV2dXNCZnRhQWk3bjMxb1NiYV9BVER2NEhIR25qbFhrUlNVZGZYQ0M5ZVBzOEHSAbMBQVVfeXFMT1pnMGRhQXVERUhaRzgzcm84cWNCemlTM2Q5N3pDT3Q2UmJwVjhKSDR2RlpKRVFDQU5FaVVHSF9PR0tSazBmUWNURmQwaVN0bzQ5cnNGREtneUFOdl95UFNseVpyS3FvVGxVdGtMMmpDNkM1NnFGU29rdnRIZDQ5bTlaZVQyQXcxWWEtcDNNSkYwYzY1dnpQWHdhckxCNjV3SDB6NlByT3BfT3pSWHVUSGRwY1U?oc=5",
+  "published": "2026-11-27",
+  "collected": "2026-12-03T11:43:50Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.45
  },
  {
   "id": "e7fa593a73f0",
