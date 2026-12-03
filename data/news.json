@@ -1,5 +1,137 @@
 [
  {
+  "id": "737980539c83",
+  "title": "CIAL IT Park Plan Targets Airport-Linked Growth in Kerala",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRnBNTmU3QjJWTU9sRVFLd1FKSmVtM3V3VWdaSWxpNDVCN1YwQ2VlUDEyYkNTTUZBVktUdm9GRGhSWGRzM3lkajl3RG1rN09qLWYyU1hVOW9RS3oyUmZrTEMwc2dYaHJHZ0R5eVRwZFV4YndPZ1J1ZTh3?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T09:01:28Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Data centres and IT",
+  "levers": [
+   "employees",
+   "project",
+   "contractors",
+   "vendors"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "8c4bf2c1e33a",
+  "title": "Intuitive Surgical Plans Rs 820 Crore Medical-Device Plant in Tamil Nadu",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SVTJSQndDTUlldjBTUzZlelZfbHhUb2M0SW04SHY4aXZtWU5zenZYeEg3ZFd6aVFkVkJpT0JMWGZNdXNwSHdYVnpHTnNiWk5ubzljTjZkMzVkMzA3OWVvcF9tRC0wMTVyYXRUMWl3WlN3S3Vzc0FnYQ?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T09:01:27Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 820,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "a5a8ea79f79b",
+  "title": "Intuitive manufacturing facility planned in Tamil Nadu",
+  "publisher": "urbanacres.in",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzeWUtbVpXS3p1bUNrZDlnTzVDNHo0ckR4UUI5bXNOT2ZCSFI0SU5aOGdUblEwcmhDMlQ0SlZfdjdHQzhJLU9IdWlaVUF2bWJJU01iUUxrbHhMMzc4RFM1VjRqbVh2U1pqSXVjVkJoUThYY1E2OTBsVEVn?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T09:01:27Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "269aa0627e71",
+  "title": "Piramal Pharma to invest Rs 465.5 crore in Telangana API manufacturing expansion",
+  "publisher": "ProjectsMonitor",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMUJKWHRKdnVXVDdweHRhQVJqV3E0TThkN21oT3JmdnNIeVA3NUdIUlpIdDZ5QkhwZFdlekdLRW11dFJxRFYtdWJVRTFtaVVwSDZKQ0M3NVg4N2cwcjdWWHlQdlJGcEtyclRvMEtwZkx0VHJaMEFPWVpfYWxkbzhNZmNjbS1YRG1tNXFQVWZfbWlnbWNxT05WWWFEdlZGVnNhaGkyWEhrenJJZWZncmpYNXhUUWV1WUdaTGUtd2NLNzFjZw?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T09:01:25Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 466,
+  "usd": null,
+  "sector": "Pharma and life sciences",
+  "levers": [
+   "trade",
+   "employees",
+   "vendors",
+   "project"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "1c549b4e85ed",
+  "title": "₹4,851 Crore Unpaid: BAI, CIABC and ISWAI Press Telangana Before Invest Summit 2026",
+  "publisher": "Aabkari Times",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV1JqZFZnZ1l1blU2NlktZkJOR3NtSzlhTjF1dFBwenR6dFZoNDBNNnlaYmNfZlNwOUVNU1c1REc2TGJCR3V4YWpveV9sLUcteDdWV0RkMklxYzNuMWVTWm9zUndocFRSVjBJX0N4NjZONTdlNGJZQjQ2Nm5iMmFSNlVoaXpFNUFKN3ZwUDVKN0ROM1pqb05iS2g1bHZTSnZXR2tsMUNPQQ?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T09:01:25Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 4851,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "42ab0a93c9cf",
+  "title": "Piramal Pharma Plans Rs 460 Crore Digwal API Expansion",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fV0pLUzBCLWFZOE03SndVNkFid3dsS0IwT2VGYjdza01qMngyakRibkYxMlJ3RkVjY3ZFbVU2YnkxOVZ2N2JQNnJhTW5La2xGZ0FCSWFSMDRmNlFZV3QzTVZkNkRiT3NFYTdpODNSeXpHTjJnZjlGZw?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T09:01:25Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 460,
+  "usd": null,
+  "sector": "Pharma and life sciences",
+  "levers": [
+   "trade",
+   "employees",
+   "vendors",
+   "project"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "50dd8bc08d84",
   "title": "Karnataka AI University gets Cabinet nod; Rs 200 crore investment, UG to PhD courses planned",
   "publisher": "Careers360",
@@ -82,6 +214,71 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "b307720d60e7",
+  "title": "Emami plans to invest 2,000 INR-Crore in Compress Biogas (CBG) sector",
+  "publisher": "www.biltraxmedia.com",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmlSN2M4R0NZRGY2dUhXdVh1bzhETzJ5TkFKQmQ5VkxzUzBMcWxLbDkxTy1pWUZha0ZOdWZMVnYzV1hBc2k3dFVPNi13YWJIcFUtZFdGdHJEWk5oVVdnT3lHVER2WXRURFNXQU9BNFNHR09SMm9DUEZGTlJNb0Q0OXlmS2EzV1o3cldjUXZmdUJhNGVoa3huR2dHRFc?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-03T09:01:27Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.45
+ },
+ {
+  "id": "4e1b2b834d82",
+  "title": "Sintex Industries plans Rs.410 crore capacity expansion",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMHNNSVVNeExWZ1BNT1FxWnFyS1U0dFJaa3laOTBxOWZCejJ2c0hJYi04a0FKU09GVFhxMUVIRng4YW9lZ2xTaHJ0d3htSkVSdUVDTGRhTjBKOWxFY05ZM1BGZWZILUM2R1lDMmJSUWV6ZnVEZWphZWFVa05VWFA3QWlxX1JRRjM2RFVfdW5fZWpBNDJXRHhr?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-03T09:01:25Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 410,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "cc5cf72a940c",
+  "title": "RAC to convert coal-fired plant into clean energy park",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2dxR1NFQkRLdFViUldlc1VrazFxU2ptY0EydldXSGdSaUVCdHZKZnFiZXVYYlVTaUd1M1gyaEVWOGlFdklkZnc5dURmZmZCQVFlcnR4NWZfTkdHY2VLUEVBVUQwMHJPV24zOHNnRUFCUGtBRG40YzFsMjY2LUNMNENMSTlkVTYxTWlmcm9DaUpwNjR1aHRJ?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-03T09:01:25Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.45
  },
  {
   "id": "1d4bce8f4960",
@@ -1107,7 +1304,10 @@
    "trade",
    "ancillary"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "ACKO Drive"
+  ]
  },
  {
   "id": "f90aba10d41c",
@@ -2931,7 +3131,8 @@
    "ET HealthWorld",
    "Indian Startup News",
    "LiveChennai",
-   "The Sentinel - of this Land, for its People"
+   "The Sentinel - of this Land, for its People",
+   "The Indian Practitioner"
   ]
  },
  {
@@ -3105,7 +3306,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "Urban Acres"
+  ]
  },
  {
   "id": "9d3ae029e5a7",
@@ -3427,6 +3631,27 @@
    "Business Today",
    "Indian PSU"
   ]
+ },
+ {
+  "id": "184ce735371d",
+  "title": "Taurian MPS Strengthens Southern India Presence with Expansion into Coimbatore",
+  "publisher": "EquityBulls",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWHQxUnJmbHB1UEg4S29KTGw5b2F1c0JVN0NFSFpsS01VaFRGdk9HV0VEcjI5MGI0RUl6ZEYzVkMtdUNCdFQzOFdxM1gxVXFoRmRNMldpMW95R3Z6QmNMcUtiaHNaT0loVmtPR3dCSE5rT0h1UG45NlV4NWhqTnl2bDlwbExYUTNPci04TVQ2YnBvdWQ4MTExZlBOMHF2QQ?oc=5",
+  "published": "2026-11-29",
+  "collected": "2026-12-03T09:01:27Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Coimbatore",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "1f941eabf8c1",
@@ -4671,7 +4896,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "www.thesamaja.com"
+  ]
  },
  {
   "id": "c0f6bbf1aec9",
