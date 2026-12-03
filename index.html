@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ICICI Bank – Business & Market Dashboard</title>
+<title>ICICIBOI: independent RM prototype on public data</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
@@ -3999,6 +3999,56 @@ p.calc{font-size:15px;margin:10px 0}
 .mi-out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.mi-out div{background:var(--panel-2);border-radius:var(--r-md);padding:14px}
 .mi-out b{display:block;font-family:var(--display);font-stretch:90%;font-size:28px;color:var(--maroon);line-height:1.1}.mi-out span{font-size:13.5px;color:var(--ink-2)}
 @media (prefers-reduced-motion:no-preference){.mi-grid>.mi-card{animation:v-rise .5s cubic-bezier(.2,.7,.2,1) both}.mi-grid>.mi-card:nth-child(2){animation-delay:.06s}.mi-grid>.mi-card:nth-child(3){animation-delay:.12s}.mi-grid>.mi-card:nth-child(4){animation-delay:.18s}.mi-grid>.mi-card:nth-child(n+5){animation-delay:.24s}.mi-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgb(20 20 40/.09)}.mi-card{transition:transform .2s,box-shadow .2s}}
+/* ---------- Today ---------- */
+.disc{font-size:12.5px;color:var(--ink-2);background:var(--panel-2);border-bottom:1px solid var(--line);padding:6px 22px;line-height:1.45}
+.disc b{color:var(--ink)}
+.td-setup{max-width:980px}
+.td-roles,.td-states{border:0;padding:0;margin:14px 0 6px;min-width:0}
+.td-roles legend,.td-states legend{font-weight:650;font-size:14px;margin-bottom:8px;padding:0}
+.td-roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}
+.td-roles legend{grid-column:1/-1}
+.td-role{display:flex;flex-direction:column;gap:3px;border:1px solid var(--line);border-radius:var(--r-md);padding:11px 12px 11px 36px;position:relative;cursor:pointer;background:var(--panel)}
+.td-role input{position:absolute;left:12px;top:13px;accent-color:var(--maroon)}
+.td-role span{font-size:13px;color:var(--ink-3);line-height:1.4}
+.td-role:has(input:checked){border-color:var(--maroon);box-shadow:inset 0 0 0 1px var(--maroon)}
+.td-states{display:flex;flex-wrap:wrap;gap:8px}.td-states legend{width:100%}
+.td-states .chip input{accent-color:var(--maroon);margin:0}
+.td-row label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--ink-2)}
+.td-row input,.td-row select{min-width:180px}
+.td-row input:not([type]),.td-row input[type=text],.td-row input[type=date],.td-goal-c input{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:var(--r-sm);padding:6px 9px;background:var(--panel);color:var(--ink)}
+.td-top{margin-bottom:0}
+.td-p h3{margin-bottom:2px}
+.td-do{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column}
+.td-do li{display:grid;grid-template-columns:104px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line-2)}
+.td-do li .pill{justify-self:start;margin-top:2px}
+.td-do li div{display:flex;flex-direction:column;gap:3px;font-size:14px;line-height:1.45}
+.td-do li small{color:var(--ink-3);font-size:12.5px}
+.td-goals{list-style:none;padding:0;margin:8px 0 0}
+.td-goal{padding:10px 0 4px;border-top:1px solid var(--line-2)}
+.td-goal-h{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:14.5px}
+.td-bar{position:relative;height:10px;border-radius:999px;background:var(--panel-2);border:1px solid var(--line-2);margin:8px 0 6px;overflow:visible}
+.td-bar i{position:absolute;inset:0 auto 0 0;border-radius:999px;background:var(--maroon)}
+.td-bar s{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink-2);border-radius:2px;transform:translateX(-1px)}
+.td-goal-f{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;align-items:baseline}
+.td-goal-c{margin:6px 0 4px}.td-goal-c label{font-size:12.5px;color:var(--ink-3);display:flex;gap:6px;align-items:center}.td-goal-c input{width:110px}.td-goal-c .btn{font-size:12px;padding:3px 8px}
+.td-add{margin-top:10px;border-top:1px solid var(--line-2);padding-top:8px}
+.td-add summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--maroon)}
+.td-add .ctrl{margin-top:10px}
+.td-lead{border-left:3px solid var(--saffron);padding:4px 0 4px 12px;margin:10px 0 6px;display:flex;flex-direction:column;gap:3px}
+.td-lead small{color:var(--ink-3);font-size:12.5px}.td-lead b{font-size:15.5px}.td-lead p{margin:2px 0 0;font-size:14px;line-height:1.5;color:var(--ink-2)}
+.td-list{list-style:none;padding:0;margin:8px 0 0}
+.td-list li{display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid var(--line-2);font-size:14px;line-height:1.45}
+.td-list li>span{color:var(--ink-3);font-size:13px}
+.td-r-h{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.td-p a b{color:var(--ink)}.td-p a:hover b{color:var(--maroon)}
+.td-h4{font-size:13.5px;margin:14px 0 4px;color:var(--ink-2);font-weight:650}
+.td-bul{margin:0;padding-left:18px;font-size:14px;line-height:1.55}
+.td-prods{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0}
+.td-flag{margin:14px 0 6px;font-size:13.5px}
+#mi-research{margin-bottom:6px}
+@media (max-width:620px){.td-do li{grid-template-columns:1fr}.td-row input,.td-row select{min-width:0;width:100%}.td-row label{flex:1 1 100%}.disc{padding:6px 14px}}
+@media print{.td-setup,.td-add,.td-goal-c,#td-edit{display:none!important}}
+
 /* ---------- responsive & print ---------- */
 @media (max-width:980px){.tape{grid-template-columns:1fr}}
 @media (max-width:860px){
@@ -4171,8 +4221,9 @@ nav a.on .ni,nav a:hover .ni{opacity:1}
 <body>
 <div class="app">
 <aside>
-  <div class="brand"><b>ICICI Bank</b><span>Business & market dashboard</span></div>
+  <div class="brand"><b>ICICIBOI</b><span>Independent RM prototype on public data</span></div>
   <nav id="nav" aria-label="Dashboard pages">
+    <a href="#today">Today</a>
     <a href="#overview">Overview</a>
     <a href="#mi">Market insights</a>
     <div class="grp">The bank</div>
@@ -4202,7 +4253,7 @@ nav a.on .ni,nav a:hover .ni{opacity:1}
     <a href="#emi">Loan EMI calculator</a>
     <a href="#data">Data & sources</a>
   </nav>
-  <div class="sidefoot">Results to <b id="sideQ"></b>.<br>Market data from RBI, MoSPI and banks' results.<br>For study, not investment advice.</div>
+  <div class="sidefoot">Results to <b id="sideQ"></b>.<br>Market data from RBI, MoSPI and banks' results.<br>For study, not investment advice.<br>Not affiliated with ICICI Bank.</div>
 </aside>
 
 <main>
@@ -4213,7 +4264,14 @@ nav a.on .ni,nav a:hover .ni{opacity:1}
     <button class="btn" id="themeBtn" aria-label="Switch colour theme">Dark mode</button>
     <button class="btn" onclick="window.print()">Print or save PDF</button>
   </div>
+  <div class="disc" role="note"><b>Independent learning prototype.</b> Built only on public information. Not affiliated with or endorsed by ICICI Bank. Anything you type stays in this browser.</div>
   <div class="content">
+
+  <!-- ===== TODAY ===== -->
+  <section class="page" id="p-today">
+    <div class="ph"><h1 id="td-h">Today</h1><p id="td-sub"></p></div>
+    <div id="td-body"></div>
+  </section>
 
   <!-- ===== OVERVIEW ===== -->
   <section class="page" id="p-overview">
@@ -4233,6 +4291,7 @@ nav a.on .ni,nav a:hover .ni{opacity:1}
   <!-- ===== MARKET ===== -->
   <section class="page" id="p-mi">
     <div class="ph"><h1>Market insights</h1><p>What the economy, interest rates, credit demand and funding are telling ICICI Bank right now, what it means for the business, and scenarios you can test.</p></div>
+    <div id="mi-research"></div>
     <div class="flag">Latest published data, checked on 1 December 2026. "What it means for ICICI" is interpretation, and the scenario lab shows what follows from your assumptions; neither is an official forecast.</div>
     <div class="strip c3" id="mi-strip"></div>
     <h2 class="sub">Six things ICICI should know</h2>
@@ -7830,6 +7889,7 @@ Object.assign(PAGES,{icici(){ if(!RM_DEV.length) rmLoad(); icRender(); }});
 
 /* ---------- visual layer: nav icons, illustrated page headers, how-to steps, entrance motion, jargon guide ---------- */
 const V_ICON = {
+ today:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
  mi:'<path d="M3 20h18"/><path d="M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/>',
  icici:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
  overview:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
@@ -8262,6 +8322,198 @@ function miCalc(){
 }
 Object.assign(PAGES,{mi(){ miRender(); }});
 
+/* ---------- Today: role and territory set-up, personal targets, ICICI research, RBI watch, competitor moves ---------- */
+const TD_DIST = {"Andhra Pradesh":["Anakapalli","Anantapur","Chittoor","Guntur","Kadapa","Kakinada","Kurnool","NTR (Vijayawada)","Nellore","Prakasam","Srikakulam","Tirupati","Visakhapatnam","Vizianagaram"],"Telangana":["Hyderabad","Karimnagar","Khammam","Mahabubnagar","Medak","Medchal-Malkajgiri","Nalgonda","Nizamabad","Rangareddy","Sangareddy","Siddipet","Warangal"],"Tamil Nadu":["Chengalpattu","Chennai","Coimbatore","Dharmapuri","Erode","Kancheepuram","Krishnagiri","Madurai","Ranipet","Salem","Thoothukudi","Tiruchirappalli","Tirunelveli","Tiruppur","Vellore"],"Karnataka":["Ballari","Belagavi","Bengaluru","Chikkaballapura","Dakshina Kannada","Davanagere","Dharwad","Hassan","Kalaburagi","Kolar","Mysuru","Shivamogga","Tumakuru","Vijayapura"],"Kerala":["Alappuzha","Ernakulam","Kannur","Kasaragod","Kollam","Kozhikode","Malappuram","Palakkad","Thiruvananthapuram","Thrissur"],"Puducherry":["Karaikal","Puducherry","Yanam"]};
+
+// What each role sells, which RBI topics matter most to it and where in the dashboard it works.
+const TD_ROLES = {
+  retail:{n:"Retail and branch banking",d:"Savings and salary accounts, deposits, cards and retail loans",
+    prod:[["r","salary"],["r","savings"],["r","fd"],["r","cc"],["r","home"],["r","car"],["r","personal"],["r","mf"]],
+    tags:["Deposits and accounts","Selling and conduct","Lending","Payments and digital","Rates and policy"],
+    seg:["Employees of offices, hospitals and colleges near your branch","Families moving into new housing societies","Senior citizens with deposits about to mature"],
+    pages:[["cust","Customer advisor"],["advisor","Product advisor"],["emi","Loan EMI calculator"]]},
+  business:{n:"Business banking and MSME",d:"Current accounts, collections and payments, working capital, trade and payroll",
+    prod:[["b","ca"],["b","cms"],["b","ecoll"],["b","wc"],["b","trade"],["b","merchant"],["b","salary"],["b","bg"]],
+    tags:["Lending","Forex and trade","Selling and conduct","Payments and digital","Rates and policy"],
+    seg:["Manufacturers and suppliers in industrial estates","Traders and distributors in wholesale markets","Contractors winning government and private tenders"],
+    pages:[["arch","Solution architect"],["rm","RM opportunity workbench"],["bank","Competitor intelligence"]]},
+  wealth:{n:"Wealth and privilege banking",d:"Deposits, investments, insurance and private banking for affluent customers",
+    prod:[["r","fd"],["r","mf"],["r","pb"],["r","term"],["r","las"],["r","scss"]],
+    tags:["Rates and policy","Deposits and accounts","Selling and conduct","Forex and trade"],
+    seg:["Business owners with surplus cash in current accounts","Doctors and senior professionals","Families with large deposits about to mature"],
+    pages:[["cust","Customer advisor"],["advisor","Product advisor"],["mi","Market insights"]]},
+  nri:{n:"NRI banking",d:"NRE/NRO accounts, FCNR deposits, remittances and loans for property back home",
+    prod:[["r","nre"],["r","fcnr"],["r","m2i"],["r","fd"],["r","home"]],
+    tags:["Forex and trade","Deposits and accounts","Rates and policy","Selling and conduct"],
+    seg:["Families receiving remittances from the Gulf and abroad","NRIs returning to India","NRIs buying a home in India"],
+    pages:[["cust","Customer advisor"],["advisor","Product advisor"],["fi","Bank & NBFC radar"]]},
+  agri:{n:"Rural and agri banking",d:"Farm and rural lending, gold loans, rural deposits and priority-sector credit",
+    prod:[["t","Kisan Credit Card"],["t","Gold loans"],["t","Tractor and farm equipment loans"],["r","savings"],["r","rd"]],
+    tags:["Lending","Deposits and accounts","Selling and conduct","Data and reports"],
+    seg:["Farmer producer organisations and dairy or poultry clusters","Rural traders and agri-input dealers","Self-help groups linked to your branch"],
+    pages:[["rm","RM opportunity workbench"],["fi","Bank & NBFC radar"],["mi","Market insights"]],
+    note:"Confirm the current ICICI rural product range with your branch before naming a product to a customer."}
+};
+const TD_METRICS = [["New current accounts","count"],["New savings or salary accounts","count"],["CASA balances added","₹ lakh"],["Salary relationships (employers)","count"],
+  ["Credit cards issued","count"],["Loans disbursed","₹ lakh"],["Fee income","₹ lakh"],["Business meetings held","count"],["Investments booked","₹ lakh"]];
+const tdStore = { get:(k,d)=>rmStore.get("td-"+k,d), set:(k,v)=>rmStore.set("td-"+k,v) };
+let TD = {research:{loaded:false,ok:false,items:[],why:""}, rbi:{loaded:false,ok:false,items:[],why:""}};
+
+async function tdLoadJson(name){ const base=bkFeedBase(); if(!base) return {loaded:true,ok:false,items:[],why:"none"};
+  try{ const r=await fetch(base+name+"?t="+Date.now(),{cache:"no-store"}); if(!r.ok) throw new Error("HTTP "+r.status); const j=await r.json();
+    return {loaded:true,ok:true,items:Array.isArray(j)?j:[],why:""}; }catch(e){ return {loaded:true,ok:false,items:[],why:String(e.message||e)}; } }
+async function tdLoad(){ const [a,b]=await Promise.all([tdLoadJson("research.json"),tdLoadJson("rbi.json")]); TD.research=a; TD.rbi=b; }
+
+const tdProd = ([k,v]) => k==="r"?(IC_RETAIL[v]?IC_RETAIL[v][0]:v):k==="b"?(IC_BIZ[v]||v).split(/:| \(/)[0]:v;
+const tdAge = d => Math.floor((Date.now()-new Date(d))/864e5);
+function tdFresh(d,staleDays){ if(!d) return ""; const a=tdAge(d); return `<span class="pill ${a>staleDays?"fl-late":""}">${a<=0?"Today":a===1?"Yesterday":a+" days ago"}</span>`; }
+function tdConsentLine(){ const start=new Date("2027-01-01T00:00:00+05:30"), live=Date.now()>=start;
+  return `<b>Fair to Customer, Fair to Bank.</b> Recommend only what fits the customer's need and record their explicit consent. RBI's rules on consent, bundling and mis-selling ${live?"have applied since":"apply from"} 1 January 2027.`; }
+
+/* --- set-up --- */
+function tdSetup(p){ p=p||{};
+  const states=Object.keys(TD_DIST), chosen=new Set(p.states||[]);
+  return `<div class="panel td-setup"><h3>${p.role?"Change your set-up":"Set up your Today screen"}</h3>
+    <p class="note" style="margin-top:0">Pick your role and territory. Today then shows the actions, research, RBI updates and competitor moves that matter to you. This stays in this browser only.</p>
+    <fieldset class="td-roles"><legend>Your role</legend>${Object.entries(TD_ROLES).map(([k,r])=>`<label class="td-role"><input type="radio" name="td-role" value="${k}" ${p.role===k?"checked":""}><b>${r.n}</b><span>${r.d}</span></label>`).join("")}</fieldset>
+    <fieldset class="td-states"><legend>States you cover</legend>${states.map(s=>`<label class="chip"><input type="checkbox" value="${s}" ${chosen.has(s)?"checked":""}>${s}</label>`).join("")}</fieldset>
+    <div class="ctrl td-row"><label>Districts or cities <input id="td-dist" list="td-dl" placeholder="e.g. Coimbatore, Tiruppur" value="${esc((p.districts||[]).join(", "))}"></label>
+      <datalist id="td-dl">${states.flatMap(s=>TD_DIST[s]).map(d=>`<option value="${esc(d)}">`).join("")}</datalist>
+      <label>Branch or area (optional) <input id="td-branch" value="${esc(p.branch||"")}" placeholder="e.g. Peelamedu"></label>
+      <label>Your name (optional) <input id="td-name" value="${esc(p.name||"")}" placeholder="Shown in the greeting"></label></div>
+    <div class="ctrl"><button class="btn on" type="button" id="td-save">Save set-up</button>${p.role?'<button class="btn" type="button" id="td-cancel">Cancel</button>':""}<span class="note" id="td-msg" style="margin:0"></span></div></div>`;
+}
+function tdBindSetup(){
+  const save=document.getElementById("td-save"); if(!save) return;
+  save.onclick=()=>{ const role=(document.querySelector('input[name="td-role"]:checked')||{}).value;
+    const states=[...document.querySelectorAll(".td-states input:checked")].map(x=>x.value);
+    if(!role){ fill("td-msg","Pick a role first."); return; } if(!states.length){ fill("td-msg","Pick at least one state."); return; }
+    const districts=document.getElementById("td-dist").value.split(",").map(x=>x.trim()).filter(Boolean);
+    const p={role,states,districts,branch:document.getElementById("td-branch").value.trim(),name:document.getElementById("td-name").value.trim(),saved:new Date().toISOString()};
+    rmStore.set("profile",p); rmStore.set("terr",{states,districts}); tdStore.set("editing",false); tdRender(); };
+  const c=document.getElementById("td-cancel"); if(c) c.onclick=()=>{ tdStore.set("editing",false); tdRender(); };
+}
+
+/* --- targets for any period --- */
+function tdGoalRow(g){ const today=new Date(new Date().toDateString()), s=new Date(g.start+"T00:00"), e=new Date(g.end+"T00:00");
+  const span=Math.max(1,(e-s)/864e5+1), gone=Math.min(span,Math.max(0,(today-s)/864e5+1)), tFrac=gone/span, done=+g.done||0, frac=g.target>0?done/g.target:0;
+  const left=Math.max(0,g.target-done), daysLeft=Math.max(0,Math.round((e-today)/864e5));
+  const state=today<s?["Not started","pill"]:frac>=1?["Target met","pill ev-off"]:gone<2?["Just started","pill"]:frac>=1?["Target met","pill ev-off"]:frac>=tFrac*1.1?["Ahead of pace","pill ev-off"]:frac>=tFrac*0.95?["On pace","pill ev-off"]:["Behind pace","pill fl-late"];
+  const unit=g.unit==="count"?"":" "+g.unit, nf=v=>(+v).toLocaleString("en-IN",{maximumFractionDigits:1});
+  // Compare like with like: the target and the pace-based finish against the baseline period, never a part-finished period against a whole one.
+  const proj=tFrac>=0.15&&today<=e?done/tFrac:null;
+  const vsBase=g.base>0?`<span class="note" style="margin:0">Baseline ${nf(g.base)}${unit}: the target is ${sg((g.target/g.base-1)*100,0)}${proj!=null&&frac<1?`; at this pace you'd finish near ${nf(proj)}${unit} (${sg((proj/g.base-1)*100,0)})`:""}.</span>`:"";
+  return `<li class="td-goal"><div class="td-goal-h"><b>${esc(g.metric)}</b><span class="${state[1]}">${state[0]}</span></div>
+    <div class="td-bar" role="img" aria-label="${Math.round(frac*100)}% of target, ${Math.round(tFrac*100)}% of the period gone"><i style="width:${Math.min(100,frac*100).toFixed(1)}%"></i><s style="left:${Math.min(100,tFrac*100).toFixed(1)}%"></s></div>
+    <div class="td-goal-f"><span>${nf(done)} of ${nf(g.target)}${unit}</span><span class="note" style="margin:0">${fmtDate(g.start)} to ${fmtDate(g.end)}${daysLeft&&left?`: ${nf(left)}${unit} to go in ${daysLeft} day${daysLeft===1?"":"s"}`:""}</span>${vsBase}</div>
+    <div class="ctrl td-goal-c"><label>Achieved so far <input type="number" min="0" step="any" value="${done}" data-tdgoal="${g.id}"></label><button class="btn" type="button" data-tddel="${g.id}">Remove</button></div></li>`;
+}
+function tdGoals(){ const G=tdStore.get("goals",[]), d0=new Date(), iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`, end=new Date(d0.getFullYear(),d0.getMonth()+1,0);
+  return `<div class="panel td-p"><h3>Your targets</h3><p class="cap">Any measure, any period. The marker on each bar shows how much of the period has gone.</p>
+    ${G.length?`<ul class="td-goals">${G.map(tdGoalRow).join("")}</ul>`:'<p class="note">No targets yet. Add the ones your manager agreed with you, such as new current accounts this month or CASA added this quarter.</p>'}
+    <details class="td-add"${G.length?"":" open"}><summary>Add a target</summary>
+      <div class="ctrl td-row"><label>Measure <select id="td-g-m">${TD_METRICS.map(([m,u])=>`<option data-u="${u}">${m}</option>`).join("")}<option data-u="count" value="__custom">Something else…</option></select></label>
+        <label id="td-g-cw" hidden>Name <input id="td-g-c" placeholder="e.g. Merchant QR activations"></label>
+        <label>Unit <select id="td-g-u"><option>count</option><option>₹ lakh</option><option>₹ crore</option></select></label></div>
+      <div class="ctrl td-row"><label>Target <input id="td-g-t" type="number" min="0" step="any"></label><label>Baseline (optional) <input id="td-g-b" type="number" min="0" step="any" placeholder="Same-length period before"></label>
+        <label>From <input id="td-g-s" type="date" value="${iso(d0)}"></label><label>To <input id="td-g-e" type="date" value="${iso(end)}"></label></div>
+      <div class="ctrl"><button class="btn on" type="button" id="td-g-add">Add target</button><span class="note" id="td-g-msg" style="margin:0"></span></div>
+      <p class="note">Keep different measures separate: deposits, loans, cards and fee income can't be added into one number. Agree the measure, baseline and period with your manager first.</p></details></div>`;
+}
+function tdBindGoals(){
+  const m=document.getElementById("td-g-m"); if(!m) return;
+  const sync=()=>{ const o=m.selectedOptions[0]; document.getElementById("td-g-cw").hidden=o.value!=="__custom"; document.getElementById("td-g-u").value=o.dataset.u; }; m.onchange=sync; sync();
+  document.getElementById("td-g-add").onclick=()=>{ const o=m.selectedOptions[0], metric=o.value==="__custom"?document.getElementById("td-g-c").value.trim():o.textContent;
+    const target=+document.getElementById("td-g-t").value, base=+document.getElementById("td-g-b").value||0, start=document.getElementById("td-g-s").value, end=document.getElementById("td-g-e").value;
+    if(!metric) return fill("td-g-msg","Name the measure."); if(!(target>0)) return fill("td-g-msg","Enter a target above zero."); if(!start||!end||end<start) return fill("td-g-msg","Check the dates.");
+    const G=tdStore.get("goals",[]); G.push({id:"g"+Date.now().toString(36),metric,unit:document.getElementById("td-g-u").value,target,base,start,end,done:0}); tdStore.set("goals",G); tdPanel("td-goals-w",tdGoals,tdBindGoals); };
+  document.querySelectorAll("[data-tdgoal]").forEach(x=>x.onchange=()=>{ const G=tdStore.get("goals",[]), g=G.find(y=>y.id===x.dataset.tdgoal); if(g){ g.done=Math.max(0,+x.value||0); tdStore.set("goals",G); tdPanel("td-goals-w",tdGoals,tdBindGoals); } });
+  document.querySelectorAll("[data-tddel]").forEach(x=>x.onclick=()=>{ tdStore.set("goals",tdStore.get("goals",[]).filter(y=>y.id!==x.dataset.tddel)); tdPanel("td-goals-w",tdGoals,tdBindGoals); });
+}
+
+/* --- do today --- */
+function tdDo(){ const L=cuStore.all();
+  if(!RM_DEV.length) rmLoad();
+  const Q=trQueue(L).slice(0,6);
+  if(!Q.length) return `<div class="panel td-p"><h3>Do today</h3><p class="note">Nothing due. Add the customers and prospects you're working on in the <a href="#cust">Customer advisor</a>, or open <a href="#terr">Territory command</a> and try the demo team to see how this fills up.</p></div>`;
+  return `<div class="panel td-p"><h3>Do today</h3><p class="cap">Overdue follow-ups first, then proposals, new prospects in your territory and competitor moves.</p>
+    <ol class="td-do">${Q.map(q=>`<li><span class="pill ${TR_CAT[q.cat][1]}">${TR_CAT[q.cat][0]}</span><div><b>${q.h}</b><span>${q.act}</span><small>${q.why}</small></div></li>`).join("")}</ol>
+    <p class="note"><a href="#terr">Open Territory command</a> for the full queue, month forecast and coverage map.</p></div>`;
+}
+
+/* --- ICICI Economic Research --- */
+const TD_RCAT = ["Daily Reports","Weekly Reports","Monthly Reports","Economic Reports","Central Bank","Thematic Reports","Chart Book"];
+function tdResearch(full){ const R=TD.research;
+  const head=`<h3>ICICI Bank Economic Research</h3><p class="cap">The bank's in-house view on the economy, rates, inflation and markets. Summaries are the desk's own; open the report before quoting it.</p>`;
+  if(!R.loaded) return `<div class="panel td-p">${head}<p class="note">Loading…</p></div>`;
+  if(!R.ok||!R.items.length) return `<div class="panel td-p">${head}<p class="note">${R.why==="none"?"The monitor isn't connected, so research can't load here. Open the dashboard from its GitHub Pages address, or set the feed address under Competitor intelligence → Live monitor.":"No research reports yet. They appear after the next monitor run (it checks twice a day)."} You can always read the reports on <a href="https://www.icici.bank.in/corporate/globaltradeservice/research-overview" target="_blank" rel="noopener">ICICI Bank's research page</a>.</p></div>`;
+  const items=[...R.items].sort((a,b)=>b.published.localeCompare(a.published)), byCat={};
+  items.forEach(x=>{ (byCat[x.category]=byCat[x.category]||[]).push(x); });
+  const lead=(byCat["Daily Reports"]||items)[0], others=TD_RCAT.filter(c=>c!=="Daily Reports"&&byCat[c]).map(c=>byCat[c][0]).slice(0,full?6:3);
+  const row=x=>`<li><div class="td-r-h"><span class="pill">${esc(x.category.replace(/ Reports$/,""))}</span>${tdFresh(x.published,x.category==="Daily Reports"?3:21)}</div><a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b></a>${x.summary?`<span>${esc(x.summary.length>220?x.summary.slice(0,217)+"…":x.summary)}</span>`:""}</li>`;
+  return `<div class="panel td-p">${head}<div class="td-lead"><small>Latest ${esc(lead.category==="Daily Reports"?"morning note":lead.category.toLowerCase())}, ${fmtDate(lead.published)}</small><a href="${esc(lead.url)}" target="_blank" rel="noopener"><b>${esc(lead.title)}</b></a><p>${esc(lead.summary||"")}</p></div>
+    <ul class="td-list">${others.map(row).join("")}</ul>${full?`<p class="note">${items.length} reports collected. Source: ICICI Bank Economic Research Desk, public reports page.</p>`:""}</div>`;
+}
+
+/* --- RBI watch --- */
+function tdRbi(role){ const R=TD.rbi, pri=(TD_ROLES[role]||TD_ROLES.retail).tags;
+  const head=`<h3>RBI watch</h3><p class="cap">New circulars, releases and reports from RBI, with routine market operations filtered out. Sorted by what matters to your role.</p>`;
+  if(!R.loaded) return `<div class="panel td-p">${head}<p class="note">Loading…</p></div>`;
+  if(!R.ok) return `<div class="panel td-p">${head}<p class="note">${R.why==="none"?"The monitor isn't connected, so RBI updates can't load here.":"No RBI updates yet. They appear after the next monitor run."} RBI's own lists: <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx" target="_blank" rel="noopener">press releases</a>, <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx" target="_blank" rel="noopener">notifications</a>.</p></div>`;
+  const recent=R.items.filter(x=>tdAge(x.published)<=30);
+  const score=x=>Math.min(...(x.tags||["Other"]).map(t=>{ const i=pri.indexOf(t); return i<0?9:i; }))-(x.draft?0.5:0)-(tdAge(x.published)<=3?0.4:0);
+  const L=[...recent].sort((a,b)=>score(a)-score(b)||b.published.localeCompare(a.published)).slice(0,6);
+  if(!L.length) return `<div class="panel td-p">${head}<p class="note">Nothing relevant from RBI in the last 30 days.</p></div>`;
+  return `<div class="panel td-p">${head}<ul class="td-list">${L.map(x=>`<li><div class="td-r-h">${(x.tags||[]).slice(0,2).map(t=>`<span class="pill ${pri.indexOf(t)===0?"ev-sec":""}">${esc(t)}</span>`).join("")}${x.draft?'<span class="pill fl-late">Draft: comments invited</span>':""}${tdFresh(x.published,14)}</div>
+      <a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b></a></li>`).join("")}</ul>
+    <p class="note">${recent.length} relevant item${recent.length===1?"":"s"} in the last 30 days. Read the circular itself before acting on it.</p></div>`;
+}
+
+/* --- competitor moves --- */
+function tdComp(){ const out=[];
+  const seenSrc=new Set();
+  if(FEED.ok&&!FEED.sample) (FEED.changes||[]).filter(c=>c.kind==="changed"&&c.bank&&!/icici/i.test(c.bank)&&tdAge(c.detected)<=14&&!seenSrc.has(c.source)&&seenSrc.add(c.source)).slice(0,4)
+    .forEach(c=>out.push(`<li><div class="td-r-h"><span class="pill ev-sec">Page changed</span>${tdFresh(c.detected,14)}</div><a href="#bank"><b>${esc(c.bank)}: ${esc(c.name)}</b></a><span>${esc(c.severity||"Content changed")}. Check what changed before quoting it.</span></li>`));
+  if(typeof FI_NEWS!=="undefined"&&FI_NEWS.ok) FI_NEWS.items.filter(n=>n.inst&&!/icici/i.test(n.inst)&&tdAge(n.published)<=7).slice(0,6-out.length)
+    .forEach(n=>out.push(`<li><div class="td-r-h"><span class="pill">${esc(n.inst)}</span>${tdFresh(n.published,7)}</div><a href="${esc(n.url)}" target="_blank" rel="noopener"><b>${esc(n.title)}</b></a><span>${esc(n.publisher||"News")}. Headline only, not verified.</span></li>`));
+  return `<div class="panel td-p"><h3>Competitor moves</h3><p class="cap">Fee and product-page changes the monitor caught in the last two weeks, and this week's headlines about other banks and NBFCs.</p>
+    ${out.length?`<ul class="td-list">${out.join("")}</ul>`:`<p class="note">${FEED.ok?"No competitor changes or headlines in this window.":"Connect the monitor to see competitor changes here."}</p>`}
+    <p class="note">Compete on published facts and never run a competitor down. <a href="#bank">Competitor intelligence</a> · <a href="#fi">Bank &amp; NBFC radar</a></p></div>`;
+}
+
+/* --- role focus --- */
+function tdFocus(p){ const r=TD_ROLES[p.role]||TD_ROLES.retail;
+  return `<div class="panel td-p"><h3>Your focus: ${esc(r.n)}</h3><p class="cap">Who to look for and what usually opens the conversation. Match the product to the need, not the other way round.</p>
+    <h4 class="td-h4">Where to look</h4><ul class="td-bul">${r.seg.map(s=>`<li>${s}</li>`).join("")}</ul>
+    <h4 class="td-h4">ICICI products this role leads with</h4><p class="td-prods">${r.prod.map(x=>`<span class="pill">${esc(tdProd(x))}</span>`).join("")}</p>${r.note?`<p class="note">${r.note}</p>`:""}
+    <div class="flag td-flag">${tdConsentLine()}</div>
+    <p class="note">Work in: ${r.pages.map(([h,n])=>`<a href="#${h}">${n}</a>`).join(" · ")}</p></div>`;
+}
+
+/* --- page --- */
+function tdPanel(id,fn,bind){ const el=document.getElementById(id); if(!el) return; el.innerHTML=fn(); if(bind) bind(); }
+function tdRender(){
+  const p=rmStore.get("profile",null), editing=tdStore.get("editing",false);
+  const d=new Date(), hr=d.getHours(), greet=hr<12?"Good morning":hr<17?"Good afternoon":"Good evening";
+  fill("td-h",p&&p.name?`${greet}, ${esc(p.name)}`:greet);
+  fill("td-sub",d.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"})+(p?`. ${esc((TD_ROLES[p.role]||{}).n||"")} in ${esc([...(p.districts||[]),...(p.districts&&p.districts.length?[]:p.states)].join(", "))}${p.branch?" ("+esc(p.branch)+")":""}.`:"."));
+  if(!p||editing){ fill("td-body",tdSetup(p||{})); tdBindSetup(); return; }
+  if(!rmStore.get("terr",null)) rmStore.set("terr",{states:p.states,districts:p.districts||[]});
+  fill("td-body",`<div class="ctrl td-top"><button class="btn" type="button" id="td-edit">Change role or territory</button><span class="note" style="margin:0" id="td-feedmsg"></span></div>
+    <div class="grid2"><div id="td-do-w"></div><div id="td-goals-w"></div></div>
+    <div class="grid2"><div id="td-res-w"></div><div id="td-rbi-w"></div></div>
+    <div class="grid2"><div id="td-comp-w"></div><div id="td-focus-w"></div></div>`);
+  document.getElementById("td-edit").onclick=()=>{ tdStore.set("editing",true); tdRender(); };
+  tdPanel("td-do-w",tdDo); tdPanel("td-goals-w",tdGoals,tdBindGoals);
+  tdPanel("td-res-w",()=>tdResearch(false)); tdPanel("td-rbi-w",()=>tdRbi(p.role)); tdPanel("td-comp-w",tdComp); tdPanel("td-focus-w",()=>tdFocus(p));
+  if(!TD.research.loaded||!TD.rbi.loaded) tdLoad().then(()=>{ tdPanel("td-res-w",()=>tdResearch(false)); tdPanel("td-rbi-w",()=>tdRbi(p.role)); });
+  if(!FEED.loaded) bkLoadFeed().then(()=>{ tdPanel("td-comp-w",tdComp); tdPanel("td-do-w",tdDo); });
+  if(typeof FI_NEWS!=="undefined"&&!FI_NEWS.loaded&&typeof fiLoadNews==="function") fiLoadNews().then(()=>tdPanel("td-comp-w",tdComp));
+}
+Object.assign(PAGES,{today(){ tdRender(); }});
+// Market insights: ICICI's own research desk first
+(function(){ const base=PAGES.mi; PAGES.mi=function(){ base(); tdPanel("mi-research",()=>tdResearch(true)); if(!TD.research.loaded) tdLoad().then(()=>tdPanel("mi-research",()=>tdResearch(true))); }; })();
+
 /* ---------- peers ---------- */
 const PM=[["patYoy","Net profit growth",1,"pct"],["niiYoy","Net interest income growth",1,"pct"],["nim","Net interest margin",1,"pct2"],["gnpa","Gross bad loans (lower is better)",-1,"pct2"],
   ["nnpa","Net bad loans (lower is better)",-1,"pct2"],["advYoy","Loan growth",1,"pct"],["depYoy","Deposit growth",1,"pct"],["pat","Net profit, ₹ crore",1,"inr"],["nii","Net interest income, ₹ crore",1,"inr"]];
@@ -8306,10 +8558,10 @@ themeBtn.onclick=()=>{ document.documentElement.dataset.theme=isDark()?"light":"
 setBtn();
 
 /* ---------- router ---------- */
-const TITLES={overview:"Overview",mi:"Market insights",performance:"Earnings",balance:"Deposits & loans",profitability:"Margins & costs",
+const TITLES={today:"Today",overview:"Overview",mi:"Market insights",performance:"Earnings",balance:"Deposits & loans",profitability:"Margins & costs",
   risk:"Risk & capital",peers:"Against peers",valuation:"Group & valuation",strategy:"Strategy & what-if",terr:"Territory command",icici:"ICICI solutions",rm:"RM opportunity workbench",arch:"Solution architect",fi:"Bank & NBFC radar",bank:"Competitor intelligence",play:"Sales playbook",kb:"Market knowledge",cust:"Customer advisor",mgr:"Sales manager view",advisor:"Product advisor",sector:"Indian banks 2020–24",safety:"Bank safety score",emi:"Loan EMI calculator",data:"Data & sources"};
 function show(){
-  let id=(location.hash||"#overview").slice(1); if(id==="market"){ id="mi"; history.replaceState(null,"","#mi"); } if(!TITLES[id]) id="overview";
+  let id=(location.hash||"#today").slice(1); if(id==="market"){ id="mi"; history.replaceState(null,"","#mi"); } if(!TITLES[id]) id="today";
   document.querySelectorAll("section.page").forEach(s=>s.classList.toggle("on",s.id==="p-"+id));
   document.querySelectorAll("#nav a").forEach(a=>{const on=a.getAttribute("href")==="#"+id; a.classList.toggle("on",on); on?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current");});
   document.getElementById("where").textContent=TITLES[id];
