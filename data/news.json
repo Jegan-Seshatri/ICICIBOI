@@ -1,5 +1,176 @@
 [
  {
+  "id": "eb62b9bb045b",
+  "title": "Vigilance finds ₹3.20-crore oxygen plant at Chattanchal in Keralam’s Kasaragod still not fully operational",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObEJaNHFxNXpZX3BDRVpGRW1nWUJ6bzFKZy1IeS1maHluMDh5eGI0Tzh5SVlvYVJxbzFyX3ptaXdVTFp6WXNuQTVnS2t3a1JxcmFzY0ctTjJGckxwazBreDNTNnpsaXhib2l0bTc3MWg3NldoZ01LQlNINlgwM0ZRZGdNT1FzZFN0ZmJXdnZlNm9qaE1NU2Y5RDNQcUhFQXJaWjA3VHpsazltQWJ2cngzd3VHX0Y5Y3k0eE4yVDJPY2E2QTA4VnlROWloMW5sa3RYaFVWeVdVVFA2QUx6el9TOG1reHhZWGk5QVBJeVJ4UDFWZkg1MDFGTUNNbkhjd9IBhAJBVV95cUxPandtYnh6cHdYdUFvbGRweWJIRjJBSGZ0c2M1dXAzU1VxTXVmcFk2aHM5a3ZmWVlGX19ZeXpQNTBCbkVuZVdEd0FJX0tFY0hZbWZ6b1BKMTZMSlZDZE5FRzJQcko5OEstZEhPclIwMGRrWXJ5MEY2NWdWb3lSaEFZWnh1b0k1VTZQSVZfNUxSSkJuSlpHazNNUXcyM2tZQTRBa0RJRktOYWFLbjFqeXpIRVpPVlc1YTFiQVcwcnZpZVJ5bVdNMS1tUlNHcUtYV2psY256ZHFZbjdsalBCbDdxZFdPeGIxOXhHUl9iX1pKNWM3bnVGcUEtQU1NN1NGQk4zeXpIZA?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T14:43:36Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Kasaragod",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "48e51d77581c",
+  "title": "State to seek early vacation of HC stay on Cherukolpuzha-Ranni-Maniyar road project",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdUMtcGp0MnRkanppOUIxRFo1MU9NcU12aDF4UUItdzk5TlBqOUtHMmxrVWNsMjVJaksxbnUtRkpDTGgtWDE5dzExcTNObGkwYnp1Z0ZwZmVjdllzNGxxM3JVVGx6akYwQTZqUkwyb3JpQlBaZXFKenJ0M2JhbmszbXNXTW1pTjFBbmZ2SzRCLVdDRnEwQnRWNnJJZUFIVnc5cVZSbV81aG9EQlRETk5sUkx4NVFoQlNVTXZmeEpPNnZLcWdCMU5ZWnE1QnVUSHZFRXdhbS1lZjU2WHVTYThvV19LRdIB6gFBVV95cUxOclNxWlljMmJwREtZODBES0R0Wnc3OTdDSm54NmdISGdQUXJ3S3FCTXcwWWtjXzllbDlHOUtsenRrcWVTU19EVGtCYjFYZl9SeEVLOUJYTlp0dUJ3UGhxNWRJOUpSNnFhNTJMSzhrdlVMekh2X2J1YzJsVklPdVNKTllxaV96ZjlSZWdHZXdzSm42ci1nRjJWRHBKN0ZHaVZvZm1fLUg1c1BqWVpqOHFhS0NJTHQxNDNDTG1GblJkV2ZXNjljZnI5LUlPT1pMdldEcmNiWlBmSnlCY0ZjY3BZMVZjZnJ6LWVuM1E?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T14:43:36Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.45
+ },
+ {
+  "id": "9c314b217ede",
+  "title": "Kerala Records ₹2,288 Crore in Cyber Fraud Losses Since 2022, Recovery Remains Low",
+  "publisher": "The 420.in",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12a2FxRzBfTWszc1gtZVo4ZWNyYl9JOGxuQVVUQWVZNFdsSTloWGh2dFAwb1F2aVlsOFlyOFNGSzU2TzdRSHVxbkZXRjdLNEViWXo4eG1yck40Si1ManFlZndjMUkxZjQ2elE?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T14:43:36Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 2288,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "f8b6122a064e",
+  "title": "Karnataka AI University 2026: State approves Rs 200 crore investment, check courses and expansion plan",
+  "publisher": "Education Times",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNekRJUGV6amZ6eEp1WGZQWEw2OTNNNHRtbkhJUWg5by1oZU5ERl9XZDliWG9kUGlVY19JODRrMllnV0JKUHBuSFlZWFhuVEJKTFlTNzhvZVo0TUYxWTVQTDZiUmxCZl9xZzNUZFBrVVFKX3lRdl9najIzMzF4UXRrcjcxbF9hUEhSVjJ1d2JLdkZTR1hUcHRkRndEVzh2bzFXUDl4LTFNZ2FrYlFRUUpfNjZGRkVJanZESDJlcGZWU21wUktnMXhUODVKYmptT3J4VUl3bmdLRXZpRU5mZ3N6alBXWVJwX21FeWpjQ2xZRXZvTE81?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T14:43:33Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 200,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "852d61dbdc35",
+  "title": "PM Modi launches projects worth over Rs 13,000 crore in Chennai, highlights jobs and connectivity",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3hSa2hNcTc0UVNmTi1ZR2R5NVUtNUw5T0ltUWxQOFRGRUlfR1NGSlBvd0dvbzFsTHkwQ1pGY2xwOWp4MndZYUxrU0V1MUJsOTlEek9nY09HLVRwa3lUTlNud2NTRk9kWjVrUDAzS004QVJKZ29pVFgycFBmYUpJVGFnTV9qcjVvTDhabE1QWnpGNHFGNXFYS2tTVURBdnU0SXo3SnRrX1F6OFhpZm1tNTZiaDNRRG96dGFZN2xB?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T14:43:29Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chennai",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 13000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "591e1c35cb48",
+  "title": "Telangana’s Rs 4,851 cr alcobev dues raise concerns over investor confidence",
+  "publisher": "Telangana Today",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZUFNZM2tHcUNvQXFQZE9Db3Z6ZEp6WnItQV93bWEzUThLa0FCTi1IZ0RNR0NxNFFBSUJYbFVHYlhhVHR4ZjJNeTc0S0k2dDhyVkVuTUlhWGg5SWlHMWFmTUpqd3cyeGlKNVNyejFtRHo1LVBx?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T14:43:26Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 4851,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "11b938f95171",
+  "title": "Three alcobev bodies urge Telangana govt to clear ₹4,851 crore in dues",
+  "publisher": "Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORFQ0SmY4U2ZaMXZTdGIxNkFOM0lLdl9iOVQ4OTVXQnBGbmRwVVFid0tzNVVzZ3k1ckgwSDdpbFB5WXlsNnJqWml0SUd3NTh3Y1hiUlRzWGFQeWRNdi0zei1jTkEwZk52N0h4R1pmZUNLZG5uUkc1LXA4ak40cEQ3ZFd6aU5rRGRzWXRYV0phcXVNcHdZZkpfSkZ6UjNpQ05wTC1JWG5tZ3lYdWVKekFqMFU1dVhGVGtkbEctMV82MFpzakVyaW1EM2xmS0pXTGlYZkdN0gHYAUFVX3lxTE15ZW5yWTdGTGNRYm5ER2JLWnB4aFRkRktIUFYwUHVpTGNBNDZJM0ZOUHRNbG5EOFNzRURzYVlUQnhLOG5KSmE5ZFRTRW1wZzFHbGxoQTQ2QXhsYlU3SkFOcThQVzJpQ1dnTUIzTFQ0VGhRaWhDVUpwYkJVb2VsR2VPWFlTMmlXdlBFNXpGbFljZ0Z4dEVpY3R3bnJBRTVlWmdoYXo2Mm9saEtpeHBaUHNRRDNFbjYxZlIxQTRpOUtfcEJlaGM4LTA2V0JrdWxiMk0tQ3ZVcnBtRQ?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T14:43:26Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 4851,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "52c1761148c4",
+  "title": "RJ Corp to Invest ₹1,400 Crore in Solar Cell and Module Manufacturing Facility in Andhra Pradesh",
+  "publisher": "Chemical Industry Digest",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEktYi1IMjdNdjdFN3I4N2pxWEF4M1JFV05iaGJCT3BTT3NsMWVONTA2cnQwbzhXcklCQkxQcUJsN0NzRmZlZUhKbm11SE5SeXNVNXJRR0g4WEdVNVY5UGw0d3Z0T3NrQURkUlpsZHJIaVFSc0RyMG1qVlFvb3R3eXE0YjkxZm1ZbXhIdnRuVnFCbHdyM3gycWFGS25INkpNYjhtel9uajhFUHk1WlNaZDNvdFVhbmJ1ZVJnNmVnbw?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-03T14:43:22Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 1400,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 1.0
+ },
+ {
   "id": "a1e5dfc08b8a",
   "title": "Karnataka to establish dedicated AI university with Rs 200 crore investment",
   "publisher": "ET Education",
@@ -18,7 +189,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.7
+  "confidence": 0.7,
+  "also": [
+   "ET Government"
+  ]
  },
  {
   "id": "0a70d2c47ee6",
@@ -390,6 +564,48 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "8d6f6a7e31ff",
+  "title": "Haryana secures MoUs worth ₹21,773 crore during CM's UK visit",
+  "publisher": "ET Government",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE53aGNfclNBSk1zMEFlc0psbnQ2RkdTWEh4SDRIeVprRWdLb2E4dnc0VjlZYUtZbFFqOTNzT2tQNFl2Tk9wTFJocEloX3FOTkxPMml3VHhrWXJtdTY5SzNVSy0zUGs0Mm4tQjNjLWdNcHNXajA0X1NnUDBEa1h0SDdOTlhnbHpNRUhwSVNUNHhtS21iTENSbzFLWG8ybWFfLWU4d25ka0ZXbmNkaG4zSVU4S0gwVXZINEk2enVKeWhXMFMzWlhJd9IBzgFBVV95cUxPbVotdm1wRGNDOW1RODR5NEY4VGgzRDYyYUhGOEUtNGVwRTFMQTFHbzhKcTdERVNQSmZKVlFfZmVuem4wcmxuSTMyV09hZ0pZSEI3d0NNN0xfdEtDZWJSM0pCbVZURjlCeEdfTko5UjJlT2Ewa2FxY2pOMzZFUEdSaTBQU2VPMEwwR2FqYlIxYk00aEJFZXZqQWE4NEttTVRUVGtoSl9aMlBabzdCMF9zVnM4amhJS1ZNRzRyZnVWa00zS21uaTNJOVpKTlY2dw?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-03T14:43:36Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 21773,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "48e697b5f851",
+  "title": "J&K CM inaugurates, lays foundation for 29 projects worth ₹138 crore in Rajouri",
+  "publisher": "ET Government",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWGRSOWRuNHVaQk5IOGU5cFVJS1pfbGdjaDY0RjFoelJDOEt4WlF4UnhCUHJDYlB0SlBWanlvUl9RNkd1TXlyQml2T1lQVl9qZ01Qc29fYTdKYnFPeWJpeXNwR2dxLTJnZ3RwV1hjWW52NWpXRndRRzVvTzlZTXFlQjB6cjFuWENSV1RRdzJRTWxTSnoycFJUcloxN0I3V295TDRSZ01TS0FlS29lWjRDRlNmejVwSGtHNWw5ZHFMV05ub0pGdEJKNHpkRUxtX0pTNlB6dGpzcEczcWU1MWh5Q0FYQmpwZ9IB6wFBVV95cUxNdnR1dkxtR2x0OEdKTmtDcTM2TVNzVy14TEItRUxXOTJpS1E0T1BUdmhITmptVmh2czlFTUpxdEZwcWdZMHJTa1ZPVk5ITnhVczdCT25SbTl0NkJITm5FTUx4enplaU13RWxmV0hkUzZ1bmJNUk16aHlCWXRCN191WkRGdWxhXzZQOVpHWUZFUk5OTjFDam9JU0V0dGZMbjBoeFdma2xRdklqUmRfNEMwNTZLeGFSa1ZkOHQzRmV2aG12S2tGOUJwRmxLZWR5Z3NSaXlKV0RER0RyRThnRTE4MWhLay1sZDdTR2k0?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-03T14:43:36Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": 138,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "121f10fe1ac0",
@@ -2874,6 +3090,27 @@
   "confidence": 0.65
  },
  {
+  "id": "f8f93b7f1f94",
+  "title": "Royal Enfield commits ₹1,000 crore to electric motorcycle development – and that is a lot of money",
+  "publisher": "Tarmac Life",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNa2g4b0Njd0ozY0RyVVpxVE1nTDdfb0FVM3RCcVJUTkd5cVN5c3g0NkxPQnBuZU1qWER5QnVyZU9nVGRUS010MDhfS2NzTGpmb0x4am5EOFNRMjgtSmhGZzBUeGJHTHc5UDk3djgtRUt5NmUwMGxXcERNd0trbFlpTVJIS2RfRnZIaDcxZG45ZXdVOGVEMW91N2R0MWhFbUlXY2FGRHBpTjJJY3NhZTk2V3pxdTFBWU40d3p5eFRTOGROS3RlNlBaV3VPTVcwQW1mcU1MOVc5SEV2blU0LWdNczJib3Nvek50OElVU3ZITDR1Zw?oc=5",
+  "published": "2026-11-30",
+  "collected": "2026-12-03T14:43:29Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "16adba072b7e",
   "title": "Chennai civic body floats INR 31.21 crore tender for pedestrian-friendly street upgrades",
   "publisher": "PropNewsTime",
@@ -3113,7 +3350,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "GK Today"
+  ]
  },
  {
   "id": "a2875b8684f6",
@@ -3465,7 +3705,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "Big News Network.com"
+  ]
  },
  {
   "id": "35c3be4d363d",
@@ -4028,7 +4271,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "People Matters - HR News"
+  ]
  },
  {
   "id": "35d63339d065",
