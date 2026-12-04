@@ -958,6 +958,48 @@
   "confidence": 0.3
  },
  {
+  "id": "50c30f68e6ae",
+  "title": "Government Corporation Cannot Deny GST Payment Contrary to Express Tender Conditions: Kerala HC",
+  "publisher": "TaxGuru",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNGtkaS04UnNXeG80UzRhZ0RxSGZiZVJlUlA4TVFWY1dzR1l6VE96ZzRka3ZUR3BxTWo4aGdWNUcwNWRkdEJPSE9NTHptaGtZWkdxRFdhdjI2eXp6REs3eFZuUmFrczhaWWQxTFNOMVFiUWlYNkZhT3Q4eURhLTJqSGRPaDFfRU9XaHBKRGl2c0lRTWEyTEp4RVhGRUh4SHIxbi1vZUpYNkpaMGhwWGNES3BoaHowbGpvWFRaSnNIdnd4RFlsTkZnZkJfY0YwNnlNWnFr?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-04T10:27:24Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "8731f948f466",
+  "title": "VNL, HFCL emerge as lowest bidders for BSNL’s project",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMGRhSHhiVS1LSEFza2NRTkVUcGRBSUZHYll3Ujlvc0xFc1g0MHZscUlFNVlxemNtLW9JVlY1SkltYXhPRWhoWEJLSm5RTVlrcC1fMDlYakM0bFVxY0RDTEhKMlJEbUluR3M0U1JGQm9mODdIN084OVZQMTZ1UmZDWDJTc3ZEQkhhUEZqMEh4ZEdHaXc?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-04T10:27:21Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
   "id": "a4e447e9bf62",
   "title": "Bengaluru Gets New Robotics and AI Hub",
   "publisher": "Chennaionline",
@@ -2551,7 +2593,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.7
+  "confidence": 0.7,
+  "also": [
+   "Tripura Chronicle"
+  ]
  },
  {
   "id": "705061a71656",
@@ -5928,6 +5973,27 @@
    "trade"
   ],
   "confidence": 1.0
+ },
+ {
+  "id": "f2057789b82f",
+  "title": "Kwick Forensic Solutions wins Rs 4.99 crore work order from Andhra Pradesh CID",
+  "publisher": "scanx.trade",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWnJIczBORXNfWlJQdGE5X3V5dWM0OEVLUVNuMGFTdFlnRFY1V3hUb2VrRzZFNGxOazdFczRrV2FFcmtBV0JiNURMdlVBS2Y5UGpKX2x3SWJhX2xENDVWTkVQSUN5bkJHeE9ST05sZEpSbTFGQVltUHgtVVRIb3dIaFpRR3ktZElBMWh2ZV9BZk5KcHJtN2hteDJkNTUzZWF3WEF4WkNFZlNVbzVvT0txZTd1Q0pwbmtOczJyMExNZjh6ZWI3?oc=5",
+  "published": "2026-11-27",
+  "collected": "2026-12-04T10:27:24Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 5,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
  },
  {
   "id": "e7fce31f7f02",
