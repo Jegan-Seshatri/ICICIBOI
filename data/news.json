@@ -1,5 +1,134 @@
 [
  {
+  "id": "21fcd066964e",
+  "title": "PM Modi to visit Kerala and Tamil Nadu on March 11, launch projects worth around Rs 16,450 crore",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVZKY0NLV1FOSldzVERuY2RFV0hVQzM1cWNsQzcwTENPU0VBc1lXUzVFZUswdmc1dTJ4VUluTExCcGd3YVVuNi1raGtuNmJfM3VtdW9ZcVVVR2x1a2lwbHNsd3h0a0FHQlVibW1VMUJLbEktcHBtTEpyQl9RT1lsaDZPU2tLSjJoaVNDMmw2Y0xRR2k5QWgxQkdSdTNCQ2RoMS1DVVNhNnJ4QnJOZFBLcm12NVRoVURuWVRwRg?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T19:29:55Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 16450,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "0e8001bcfe1b",
+  "title": "Tamil Nadu clears Rs 198 crore expansion for Madurai cancer care centre",
+  "publisher": "DT Next",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVNraVVXZWVyelRfNW5xbjJ1TlVRMXZkUy1HZFNVTy13QmExUFR6V292b0FhaG50RENSNHVxRklHMHZuOFo1WXJXLVQ0bmh4dmdkVllvdTVaUWZ1RHNuLThuWFdhaUlZanYwMG5POHFXaXZGS19uM2FlVkdROTkzNFdIUzFVNG5PcEFaNlkwWmlqc2hqVUhMQ1k3cTVRd1RjdkFnTGlBaC04MTRY0gG6AUFVX3lxTE5QRGYyUWFWN3pZWFlCRWxlVW9aT2x6U2s0ZkRIRHhXY040Rzh4NmhpMTNZUzdhRzdXZmwydzhEaUlyQUctMkUwVmx0YkhsQVZlNmZtS1V2U09YZWdGbTZiRjA5NVE4X3lSbGJaMVBNa040dmM2amxCcWUxVVUtSzg1THd1RUdhbGFmWmJpTnhTMGltSXZkalBqYmp5TnhGeFlQcVBLYjJncWpNaDdvVGNjMDcxbDhGQkxwUQ?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T19:29:55Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Madurai",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 198,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "54d68f4ea7f1",
+  "title": "A.P. attracted massive investments worth ₹32.49 lakh crore, says Minister",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzZiS0N5WFUyZUVDMjZkcEJHTHBJSHJ6YS1YU29teWQySlBrd196WFU0dVpfX1Bwc0lGaklERVpBUDhyZ2hlcUNzRDl0WmFtUUEwa3pqYVZOU3VkZ0pEMmQyR1V1eHRGSmNJSFdOdjVQeVczNlJRWGtPMU5OYm1XRkczNjhOcWFKdXdyS0R2Y09FeGlRUDBYYmVaQVJLN2pSenFzWXRUaW5USVdXWHpDOE5FVUs4eG5yLUpwd3ZPbkxoWF96NkVkUmxxRWlrQXM5aWk0b214UUdJZ9IB4AFBVV95cUxQWTRZTzEyTWx2dDVOX0ZfRWN1OFEzbUVILVNWSkprNlJtdUFyNE1DOV9YUWtiUWMxbXVHVm15QU55MzhaRUpBT2w2ejZrYjRrV0dmaGgzRUlHY18weHViVm5wcEF6YW1fWWI2UzI0YklpaEt2ZzRJNmo5WE5BUkJMcU1tUm4yazg5Q3NqUzFxQ2JOaXF5elUxdHpOQTVYM3RwM2dzSG15Y2pIVWlrN3hPX3NwY3BtdXNub2lNZWdkMU5lcHhCb0tXNUNEZlA2STBpNVluWFR2LTBvSzBuVHdRag?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T19:29:48Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 3249000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "fecb5d843399",
+  "title": "Neuland Laboratories Secures ₹149.47 Crore Andhra Pradesh Subsidy For Kakinada Facility",
+  "publisher": "Sahi",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT2hIWGxMYkNWQ2R6ZlZfYlJLaWY0WVI3djR0NFVuQVlDcjI0d2tseWNIZTZXZXpwZmpvNG5XOFQyTFVhYXBRa082cjN6SHRfTXZMWGN1S2ZxdmVZa2ZOZGJ6YjFLbVNPSW1Kb2REOW51Qi1sZTJvSzh5WG1Uc3QxLWo3Y1A1c1E4TmJBMEtRUWRLTW8yTmV5WlpOUXJKWGFQREtPQldBT2s3SHVrRldyY1l3?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T19:29:48Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Kakinada",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 149,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "e368cc94407e",
+  "title": "RJ Corp makes big renewable energy bet with Rs 1,400 crore India investment",
+  "publisher": "ET Now",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUFNJQWR1QXpVZFJsQjU1ZHY3d2tLWlV1NkFvS28za2EyZkViSlZCSnc0czh4aEhsU2hIWDNtYTFJYllUUDN0Nm5lTUREQnc0NVI3N0phRi1GdjhDSHZUbnh3UG1udERCcEhYelIwa3BGRjBpcmtxemxjTW5zMXJTUEJHWTNuUFRNc1FRUElFejMwMTF6NnhLNXo5b0VXV2ktSDVFeExZbzJKbkJFSGFhbGNHNml4YUNVd3JRQjFXcXQ2dk9hdzhr0gHMAUFVX3lxTE5VLWdTbkJsb1d1SXNNTk04ajVDamFTWXRPUWo5ZGlSb3JRN1cyakhReldIak1fazVCYVpPdFVtUkE2b2pfY1ZvaEY1d0IzdEV5bnBvX2c3QkNhX1IzVE5MN09LVmY5dXJaSHFkZUJPNVo1d0lDaWJGNEZRd0hPQkM5VHBrQ05LUUZBV1JqeGY5OWtHNWtRRmRuVUhtSGxRaExlYjJnTmRjX3F4clBZM3RuUXd2bm50WGY4OHdkU0VpbHctQ0djWjFtSU9ONw?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T19:29:48Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1400,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "56ef80b51d4c",
+  "title": "Anantapur Hotel Project Gets Rs 75-Crore Approval",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QR1l2TUd5Z3ZpblJzdzhwTS13TkZIZGdYRHpacnUtanVjRWdFeFVVS0ZvZWJzaTdheGlJLXpLRTlSNXBQYzZhWjd6TU9TQ2RQS0JtdktCbVNSWldZZnF3Z3A0YlQ5YkwycWpaN1pMR2htNmRpUndud01R?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T19:29:48Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Anantapur",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Hospitality and tourism",
+  "levers": [
+   "msme",
+   "employees",
+   "project"
+  ],
+  "confidence": 0.8
+ },
+ {
   "id": "a1e16d9b41ae",
   "title": "Telangana tenders solar-LFP systems for 85 habitations across India",
   "publisher": "Solarbytes",
@@ -2646,7 +2775,8 @@
   "confidence": 1.0,
   "also": [
    "ETV Bharat",
-   "Bold News"
+   "Bold News",
+   "The Week"
   ]
  },
  {
