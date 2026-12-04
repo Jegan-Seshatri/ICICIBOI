@@ -1,5 +1,138 @@
 [
  {
+  "id": "a1e16d9b41ae",
+  "title": "Telangana tenders solar-LFP systems for 85 habitations across India",
+  "publisher": "Solarbytes",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaktncFRrVnlfdmlQam02bDdPazZCZm1ScXYtbURTMDlmSlNSNHNpVDVzeUJfcUY3RnRaSnZSM0NEbm9ZUTNDMG44OVhVSlkxOHQtYXBjMmlvWmJpUzBwazJEMWxEYXctYURyQkZCV0NiTFc3YlJ0T3p0b2xIUERyRUhjc0l5M01rdEhnYlhVUmt6Uk1XLVN5eWNEekhSZFgyckJ2WDRBMEdKc2swQ2VUbmJ3?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:45Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "id": "88819ede9b66",
+  "title": "Tamil Nadu’s e-tender portal down for a week: Rs 6,000 crore projects caught",
+  "publisher": "DT Next",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVzc4SmtuUjlwVDJ1OHREeU12Qjg1d1VvOVZhXzF3ZWRNNVc0X0lYQjh3OUlaNElPTlBZWTdNV1dpYlVfSnJuVVdjSkNWeWppMTZSVHJBSHMtZ25xX1VyTm02ZkJWRHI5eEMzR1IydnNzWFowUlZ2cXBtTE92WHdTM2pvNzAwQlVXSFZxSnlmXzlZY1NLQWJDV0luaVUxNG51U3BhNWtqbW9XanVfNzZn0gG8AUFVX3lxTE1uNS16Y0E0RXZVcksyWjQ3T0h1aUEwVmV1TFJfdEFyRjY4MVZacFl3NGlBajVfSXY2U0xqX21LWGZfRk5PRVkwbHhMSk1hQU52dGRRdkFfLXk4OVJISDdaajM2ODgxX3ZoRkNTbnZuYXlFVGVtQklrcnQ5SjFNTDdvVVFJblEyS2hYUnZ1dy1WTGx3VzZHX0tRQ3JVdzNUNFZZX0VKOC1MTV85NWtRbVd0R0R6WTJSek5QRkNH?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:45Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": 6000,
+  "usd": null,
+  "sector": "Ports and logistics",
+  "levers": [
+   "project",
+   "trade",
+   "vendors",
+   "msme"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "59b79a322efc",
+  "title": "Tamara Leisure invests INR 130 crore in Kerala’s ultra-luxury boat villa resort",
+  "publisher": "PropNewsTime",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0ZLMkw2T2VOV2pNdXZja0hhNDJ1RGJtMnlKMmwyNHBkdFczc0JaeVBZMkp0SVZPNWdmY3dSWl94bUgxbUdpcXVIN2xhX3FNUEdYU1g5N0VTbHdiQ01UajFNU1kwbEVRZlFEZHozOEJPMlZNWk82azhWVE03WVhyTkRvQjNRX1VONHdEcVJUVTNRVG5uTjREel8wS25rbHhmd3lYYmdUTF9vM0N4WEp3Z3Ntc0xLU2c5cVh2aWI2RncxOGdCbnFWMU9Ddw?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:38Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 130,
+  "usd": null,
+  "sector": "Hospitality and tourism",
+  "levers": [
+   "msme",
+   "employees",
+   "project"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "b2e008f4d4a0",
+  "title": "Karnataka clears in-principle approval for ₹19,101 crore Bengaluru–Tumakuru Metro extension under PPP mo..",
+  "publisher": "ET Infra",
+  "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNEJfOGVsT0dhbEZTcGhadDBZb2tLNnF3SkhyVzFfNTVhdHhPd2tWaHhDUHZ4SzFiMFhLbXItNXpweGFwR0dnazhpRksxUzAxenVWZE9XNkJvYWJUem9hNDBlalAzN0xUWGt0SGtraTAydHZmSTEzbWpMQ2Ntckw1eUpsdFZBZkpReXpsRXIxSlRSdVZnekxZMzF4NU9lQ05ZMllOOVJMWE5NWWx4X2ZEWk5weXNQZ3V3ZTl6VTBnQjluQWZqSjVNcG5VampwZHg2RjdON25TcjR6ODBXd0tmcFlubEZGbml1dVZXTmhBUkNtTHI1cEtzUThLVzRxV2pWNTNiMjVyZzVCRlljR3NZc9IBlgJBVV95cUxPbWIxeFNKaTNBVFp1X2JJZkc0U3FEbHhFcXpiZWR4OU5VdlU5RWlPVmwxMDY2Szl3N01pZnFZYnVhV0lfR0dkLW1rZWkzVGpLYU1xejZfWEZ6XzlRd2dGWVdEYXNpcnhsRWQzV0FPbG5fSk9paXJRMGhSOXd3RWJpcnBzYXAzYk5hVy1LbFN2S0FBcEpZWHd2OHJDVzVTV0wyUkFUcWQyb0xzUGhmWWY2UEpKbHhSd3FBX25Kb3hobWxLOHZhcmQtTDBaQmFoVXctMEdPaFJib0FGS1huR0Uta0N4RmI4Q2xSMFhFNHpzMkM0UE01RTZPSE1SbVBJUDlHY1JDTEx6cXhMcU45bW0zZUo2ZmJydw?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:35Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 19101,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "ec66c02891f3",
+  "title": "Liquor industry seeks Telangana’s nod to clear ₹4,851 crore dues",
+  "publisher": "food.economictimes.indiatimes.com",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRzlwOHFUZFNDUjJ5dWxyQ3Nsb0QzMFVRTkdJZHJoOERWbHpYUTVHZnkwRDQtWTVZUHh4aFBlaVd4aWhLNXk1MXBad0dZV3praXBENkZxOFhJalAyMmljQ0hiNGlPR29BY2xfanRHWmFrMkxUV1pSV2VocFdLWjJUWFl4NFBiQmxrOE9UaFd1TUcxTDZuTU8yTTY3dGowQUltWDF6UlZaOGdwbDg2T1d6eU5lOWJ1MTdTWmRrN0czOHk3T1RlTlE?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:28Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 4851,
+  "usd": null,
+  "sector": "Food processing",
+  "levers": [
+   "msme",
+   "trade",
+   "employees"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "d87373032c71",
+  "title": "Telangana economy hits ₹17.82L crore, exports surge 68% in 3 years",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRWNEMllNREl2aWVYdlJvOVhoRXpUcXI2WkN2d21fLXR5QTZPWG1VZi1CN1RLTnpZV0xReTNxNkoxNEhIYWxtSnpXVHFoclAwR0s3a21tZ3dSYjJPNEIyLWZDYTViNVNSdngtNWhaN1g3dWVEVjYzZjJqemtCVkw0TzJqd0dvdkFjbl9iT0ZGa2Rpcmxzb0VMRU9WOXRSMjdxMkQyMVJtWHY0dENCNFp6c20wSGg5RzBPOHExQkxhNHRCWENod2VXT1U0MFlsXzVWWGIwSkpDb9IB3AFBVV95cUxQR0cwTEc5OEdGejFsY013WUJzbnZNS0R6TVc1aVdNa1NEUzlvWkd6VTN5MjU0dEFkd1pPLUswV3EtOUJvbTJIOGdOU2liQng4QkhJM3Z0VS03ZGtRc2ZKUkVEbUkwN2pYMW1NTG84LVI0SVlhNklIQWw3VzNDMk1DdEY1MzZ4MnlOUjU2Zjh5aXFKNk9VVXVxR1ZFT0pFa09DVGFkYjlkTGpjZ3FYMUlGcTIydFd3THRPNkdTaUlyY2E4d3RkRDdTUVo5NzNBZ2E3bkg4eHZwbUtwTlJL?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:28Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "28b0d1022b95",
   "title": "Tamara Leisure invests ₹120–130 crore in Kerala’s first battery-powered luxury boat villa resort at Alleppey",
   "publisher": "Trav Talk",
@@ -2903,7 +3036,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "ET HospitalityWorld"
+  ]
  },
  {
   "id": "de56a41da7e4",
@@ -4787,6 +4923,28 @@
   ]
  },
  {
+  "id": "56f4d89d7ff2",
+  "title": "Amaravati Outer Ring Road: NHAI splits ₹15,116-crore project into two packages, check route details",
+  "publisher": "Livemint",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSUF2a25abEk3cEFuS0hlZUV5VEVTM3c3SEZiLWNWdmNLd0owMWlwRGpFcGZPcy1kZTBFdWQyeEJBdXFGbDBsTkkyQTdHemxUNVA5bWJkUHNHT0tnakpkbUtOeWZFYlRiRjdRXzRlVFJxMDZzSWZkSUhEZEhyaWVKRktOdFVBR1d2Q05TejVzck9LTnlva0J5RHBLOGNjMzhHQVVHVFAwT3NoU2dySVBTYWVWUWdURHlZSl9xNkVURXdHYlItRVJSVlJScUhEVE1HVXFCeHk3Wkp5RGptVERZQ1hJZXJhT3poNVpwSUg1QktuVHBacEtnVtIB_gFBVV95cUxPV0R1QmpiUUVqaU9HOVMyc0ZneHN1SW5MbExtaURSdlFzUWNuUGQ5T09xTmZ2aU1WWTRXYTNFdTFuYVhXcWZLbnZ1NDRVTmkyWTlTLVhuZHRGSzc1ekxNRkxrNGptMEMzQkU1ZHVYQ19SZ1o5SzQ1SVExaHN5MWIzekZ0NVRWejlLOGxxMmJsWEV6N082UUtqS24tZXEtLVN1d1RfcjlyX293WUNuUnBXYzAxNWo1Sjl6blRjQzYyT0QwSmVsOWtiNVpuTGdheEp1ZTlJWE9zVEIxS2l4MDBidkJnOHZWU0VyZUdzTmhuRXlYUXF3YVhDTmhEWHo4UQ?oc=5",
+  "published": "2026-11-29",
+  "collected": "2026-12-04T16:23:45Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "b84d56129b67",
   "title": "Karnataka: Kingfisher ex-CEO to face trial in case of Rs 66 crore dues",
   "publisher": "The New Indian Express",
@@ -6213,7 +6371,8 @@
   "confidence": 0.65,
   "also": [
    "www.thesamaja.com",
-   "ThePrint"
+   "ThePrint",
+   "Business Standard"
   ]
  },
  {

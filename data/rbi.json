@@ -1,5 +1,205 @@
 [
  {
+  "id": "cedbd1c7a11d",
+  "feed": "Publications",
+  "title": "Rural Consumer Confidence Survey",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24134",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:55Z",
+  "summary": "",
+  "tags": [
+   "Data and reports"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "88338086160f",
+  "feed": "Publications",
+  "title": "Households’ Inflation Expectations Survey",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24133",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:55Z",
+  "summary": "",
+  "tags": [
+   "Data and reports"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "edd9be0b7af0",
+  "feed": "Publications",
+  "title": "Urban Consumer Confidence Survey",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24132",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:55Z",
+  "summary": "",
+  "tags": [
+   "Data and reports"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "696c76438bbc",
+  "feed": "Publications",
+  "title": "Survey of Professional Forecasters on Macroeconomic Indicators – Results of the 103rd Round",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24131",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:55Z",
+  "summary": "",
+  "tags": [
+   "Data and reports"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "4de35936f3d0",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:52Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "721f3300d848",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:52Z",
+  "summary": "RBI/2026-27/325 A.P. (DIR Series) Circular No. 31 December 04, 2026 To, All Authorised Persons Madam/Sir, Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Please refer to paragraph 3 of the Statement on Developmental and Regulatory Policies announced as part of the Bi-monthly Monetar",
+  "tags": [
+   "Rates and policy",
+   "Forex and trade"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "65cfd774d263",
+  "feed": "Notifications and circulars",
+  "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:52Z",
+  "summary": "RBI/2026-27/324 DoR.RET.REC.272/12.01.001/2026-27 December 04, 2026 All banks, Madam / Sir, Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy",
+  "tags": [
+   "Rates and policy",
+   "Deposits and accounts"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "64a7b93fdf46",
+  "feed": "Notifications and circulars",
+  "title": "Standing Liquidity Facility for Primary Dealers",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:52Z",
+  "summary": "RBI/2026-27/323 REF.No.MPD.BC.403/07.01.279/2026-27 December 4, 2026 All Primary Dealers, Standing Liquidity Facility for Primary Dealers As announced in the bi-monthly Monetary Policy Statement, 2026-27 , today, it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liqui",
+  "tags": [
+   "Rates and policy",
+   "Lending"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "137c90521d4f",
+  "feed": "Notifications and circulars",
+  "title": "Liquidity Adjustment Facility- Change in rates",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:52Z",
+  "summary": "RBI/2026-27/322 FMOD.MAOG.No.155/01.01.001/2026-27 December 04, 2026 All Liquidity Adjustment Facility (LAF) participants Madam/Sir, Liquidity Adjustment Facility- Change in rates As announced in the Monetary Policy Statement dated December 04, 2026 , it has been decided by the Monetary Policy Committee (MPC) to increa",
+  "tags": [
+   "Rates and policy",
+   "Deposits and accounts"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "42dc0f5fc289",
+  "feed": "Press releases",
+  "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:48Z",
+  "summary": "The extant regulatory framework for banks covers the issuance of debt capital instruments for regulatory capital purposes and Long Term Bonds (LTBs) for financing Infrastructure and Affordable Housing. On a review, and with the objective of facilitating issuance of general purpose bonds by banks, it has been decided to",
+  "tags": [
+   "Lending"
+  ],
+  "draft": true,
+  "source_tier": 1
+ },
+ {
+  "id": "7884ecdd70a2",
+  "feed": "Press releases",
+  "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:48Z",
+  "summary": "It is hereby notified for information of the public that in exercise of powers vested in it under sub section (1) of Section 35 A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank of India (RBI) vide Directive Ref. No. LKO.DOS.SED.No.S390/10-12-988/2026-2027 dated December 03, 2026, has issued ",
+  "tags": [
+   "Lending"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "79c2c5e0868b",
+  "feed": "Press releases",
+  "title": "Rate of interest on Government of India Floating Rate Bond 2031",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:48Z",
+  "summary": "The rate of interest on Government of India Floating Rate Bond 2031 (FRB 2031) applicable for the half year December 07, 2026 to June 06, 2027 shall be 7.55 per cent per annum. It may be recalled that FRB 2031 carries a coupon, which has a base rate equivalent to the average of the Weighted Average Yield of last three ",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "b5dc8d0081cb",
+  "feed": "Press releases",
+  "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nirmal Urban Cooperative Bank Ltd., Nagpur",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64126",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:48Z",
+  "summary": "It is hereby notified for information of the public that in exercise of powers vested in it under sub section (1) of Section 35 A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank of India (RBI) vide Directive Ref. No. NGP.DOS.SSM 3.No.S431/15-04-110/2026-2027 dated December 03, 2026, has issue",
+  "tags": [
+   "Lending"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "e748f2f4666d",
+  "feed": "Press releases",
+  "title": "RBI releases the results of Forward Looking Surveys",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T16:23:48Z",
+  "summary": "The Reserve Bank of India today released on its website the results of the following Surveys: Urban Consumer Confidence Survey (UCCS) – November 2026 Inflation Expectations Survey of Households (IESH) – November 2026 Rural Consumer Confidence Survey (RCCS) – November 2026 Survey of Professional Forecasters on Macroecon",
+  "tags": [
+   "Data and reports"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
   "id": "548146e17a46",
   "feed": "Notifications and circulars",
   "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
