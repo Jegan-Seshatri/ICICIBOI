@@ -4,6 +4,71 @@
   "bank": "SBI",
   "name": "Compare current accounts",
   "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
+  "detected": "2026-12-04T22:11:49Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "removed": [
+   "Limited Time Offers - Unlimited Joy",
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-04T22:11:46Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "1.2k Views",
+   "911 Views",
+   "3.8k Views"
+  ],
+  "removed": [
+   "1.1k Views",
+   "882 Views",
+   "3.7k Views"
+  ],
+  "fig_new": [
+   "1.2",
+   "3.8",
+   "911"
+  ],
+  "fig_old": [
+   "1.1",
+   "3.7",
+   "882"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "hdfc-pro",
+  "bank": "HDFC",
+  "name": "Biz Pro+ fees and charges",
+  "url": "https://www.hdfc.bank.in/current-accounts/biz-pro-account/fees-and-charges",
+  "detected": "2026-12-04T22:11:42Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [],
+  "removed": [
+   "Biz Pro+ Account Fees & Charges"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "sbi-ca",
+  "bank": "SBI",
+  "name": "Compare current accounts",
+  "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
   "detected": "2026-12-04T16:23:20Z",
   "kind": "changed",
   "severity": "wording",
