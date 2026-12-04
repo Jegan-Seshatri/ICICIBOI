@@ -1,5 +1,159 @@
 [
  {
+  "id": "667e242d081c",
+  "title": "Karnataka Cabinet gives in-principle approval for Rs 19,101-crore Bengaluru–Tumakuru Metro project",
+  "publisher": "ProjectsMonitor",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbTBCT19ibVlDQ0N6ejFnbFFVZF93anFwWVR5ejlsMnVkX2xvVWNxSjVNS2VPTTNOTzllWkkxdV90TlVjX01OZExsQjZaY2NKYVpHeXEtZTMxVm9KTnBwQzBuVlZORk44akdPa01FRUsxcmJfdlplMW9DTU9JeGhhd1FMcFZ0bEVrOW5LenRMSjV2V1h1bHpUQ1l2ZkZLMTNhSUEzMWVOX3VsbzM3WGprSFplQ1BpZmN6ZkI4RUEzc1dMdG5KVDdYUFFfRDRFNDAzZzcwb21XQXI?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T07:48:33Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "id": "05fe719cbe83",
+  "title": "ReNew, Coal India seek lower incentives under Centre's ₹7,280 crore rare earth magnet scheme",
+  "publisher": "Livemint",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcGNYcndrbTR0RFZkQ2E1VFBMWVFEOWRBMDhmaG5sMmpsZEd0VURLdXdDM3BycWM4aTBsc3JKUmF0dDBkckZNd3lOeVVPNG0wQjZJbTZmVmNFSkNDeFJFaGdyV3JJd2FYQkQ0OHBEZ2xRa1BjLXBzZ1VHTGRkWVp3dE9OQ3lIX2Rjdl9ERlhmbVVzWFNJTno3NkNnTjM5ankxSTlfNk5Fd0R0Y2prVkdZODBCa0hqNUxfS2loTk4wMFFGb09yY2U1UzViY01TcHRmRC0tLVhR0gHbAUFVX3lxTFBsSl9FVE1ycEIyMi1uU2ROV3Ata2syaE1kQ0RrTnRJMllvQ1FRZ1lOMVlHLXlVVjYyU2ROSHlIU0RkVHFHbDVNdkc3SXVlVUNIVThKd2cyMWpIX0djMHpVN0ctZmdQcUZtMXFjb0tVUkVnb3UtWGVpbUFEZllDcC1DMzJXaElFYlpiMU1FZUxJamx0WTFqTS1hVXgwbnViUG1CbmFOdWtEX0lqVDRCNWhUeklnLUNkakVmeGxuNmYtUlBWS0tLSC12anZHTGNpdWM3QzRqbmVQbzZ2Yw?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T07:48:26Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 7280,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "4fc333e3d28d",
+  "title": "RJ Corp enters renewable energy with INR 1,400 crore solar plant in Andhra Pradesh",
+  "publisher": "PropNewsTime",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2w3dV9DQmFVZkV6RkFqS0hGUEpFVjAyTVQ2bWdtRFVGNEJ5STJQZWNmOF9JOWFnUUo4WXRfdGJNam83TVk1NzZpdGI3M2lGVFJDSTNLQzJGQlFQNGszdEdna3A2MU5xOEI5dWNQREdZYWVudmZJX3JKWFY3MEh2UTEzbFdrNVdVaUtNQjQyakVHMjhjd0MtWGtoQUZRTEMtSTg2Y0Voelc2djkxemg2TVZCS2JDNi0xSjlMemR1X3phZl9qNlBqS0g1RVB5U0E?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-04T07:48:23Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1400,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "fe774dad6c67",
+  "title": "Kerala man receives Rs 7.26-crore Lamborghini Aventador SVJ as a gift from his two grandmothers, with one",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQUjYzNVVHTi1PaFl4STdDMnZzVUxoNDc2M3AycHRuam1IWEZoT0NpQnFQbE5PMnZaYkJlNTZXbTlpTkNNUTIzbW5ReEhIZDVZMGRXajRGT2ZMdnBTVnZ1enZpVzMzb2dQczhKUktEeDVCQ0VNMHpNZUU4ajlWQm1sU3ZnRGxnZVMwVzc4cUNObk5zUnV6eDZkVFkzSVQweEhETG9xb0Nsbm9kaDFfbkhUMVpXSk53ZHhyMVp2TXNjZlZVTlFZYVJYRWx5UDhqNURfaUJPRW9SWUZncTFoa0tYdjYzTDBFR2U5bWlEazlTMFlzaTloVDV0bWlRN2dzWS1CLVRPbWY3OEFQTl84UjkwN0tiampSRnJiSHNwU3FzX09ya3Uzc1RiZXg1MTA5Nk9ha1FLUWVxLThzSWpqMXMyeGtvTTgxZUVZSWRjX19ycFEtM0lBMUVmcHZWQnYyVG1hbHk1ZjZVMDbSAe4CQVVfeXFMTnlvOW9CYnFXWU5rbHhCM0I3bTQtamJzdW5fSWZwb0xJa0RibGpheGdUVzlzNFVGR1JZUnlHT2VQNXlTRE1PUlhZNWNMLWs3R2Q3enBnSTRzX04yMlBqUkJ2X3Rzeld2emNaaEEyaWFndHR5VFRSTXdtLXNFeWxyYzZvUkdIUlBCSTl4LUlEbURra3MtWFZxeFpNUlZCWU9YVlpKU096ZWhma1U5ZVZCNVpxSjZ0UDhUeW1jMjBoMmR5S0gwcUdtOUdBVnlWR2hIQTFJT3djLUozYV9wNGc4VkstV0JXWUNKU3VkNVR6MTk0SWRzR0Y3Rkk5N2E4Mnc1SlB0TTRyTmdlRUNLSFRuYkUwWFA4YW9UXzdLSFRjUm9oM2xhSl82bnJfektGWmxiMmx6NVJHam1seE9nMHBvNnZ6UzBtQXJKRGFLczNEMWlJUkFDekw1OFhlRzhCZk84dE9PNWFqblljUkJLY29B?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-04T07:48:36Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "c5329ff540df",
+  "title": "Aerospace, defence firms propose to invest Rs 2,464 cr in Karnataka",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkdEWnBKZUZhTG5ER2QzTXNzdVpfZm91cFRvSWtLbmNjZXVZY2tiTzVHZTd6OWJDNjVwTzR5dF90YlV1aW03VE50WFNqMThheEhQaWU5UXdLQVB0QWh3eG9XRVR4S1lQUTNPUTJMUHZNTFl3Yk1DVXdxZ0NRcURWUUdXNUVzYnMzMWdCVW1GNU05NXd5d2Z3Y2d0b00zSkYzNUZYRWxB?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-04T07:48:33Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 2464,
+  "usd": null,
+  "sector": "Aerospace and defence",
+  "levers": [
+   "project",
+   "trade",
+   "employees",
+   "vendors"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "992a3db341d6",
+  "title": "\"Traitor, sold out for 150 crore\": NSUI stages protest at BRS headquarters after party's support to Delimitation Bill",
+  "publisher": "https://www.indiagazette.com/",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb2tPS0ZUajEtTXlSNEJybHBXQzUyVno2b2xmQ1lzYnpHeEZiZkRWV1UxWngzZUpCaFVmOTBjaWlHX1dhVGNqNEFmSDRqazZaZHZrSlNpeVdWeVV0Y01TdzQwemNxbXVNdlJkN2RkTWVzN09sOEdQMnI1d09XMUh6dzhBOHpoTjY3bV96Z0kwS1dFd1N2TllnYUg1Y1BvRnM1Q0xDMkdfWGp0cHFSOURvZ1VUNDBLc0xHOFVGcnFwd0NXbkpLeHBWeWlTYV9IRTlYRlgtUFJhY3AyR01Ycjk0TGJOeS1RbkJwcVR3?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-04T07:48:26Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "489240788d78",
+  "title": "₹1,236 crore defence cluster to come up across 1,000 acres in Nellore district; Andhra Pradesh govt allot",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPcUxwcUlVXzc5cEpzZG5haWREWnczeEhRajZweDE2S3BzajdFbmJBYlk5SUZvU1hlaHcyaFctVGowdF8ySVNrenVmZWlYeWVHNGhFNktLZFFQU0FLanZ3dDFtTHZ1dm9CMlJaVkJXZ09mUzJ4U2pUYTZYMUhPOGgyVW9Qc0U0LVpUT3BMb0RjTmV5MjhUNGF1WkR6QjJUSERxSmtSUVFWVGl5a0lhdzZrQm1XNjZUN0w4UmF0WUdfLXF5NlplRzJ1QWNqTlVhM2c3Sm9TSnAxdmg2YWJvaUwtWVRZdm53Q0M2NmR5OG9wNC05aEk4TWJsN0VHV1BBdWhyZ3REeV9QMEZtR2NOd09jWFFoSW84TTl4V2NHdEZZX0RZaDJkdFp0OGZSYVhDeVU4N3fSAbcCQVVfeXFMUGpnYjVVTmt4OUtvYWMwbk1XanhtMGMzWFJIcElSZUktbS1aN0R2ODI5bGwxWHpSaV9qQVY3c1FHUi1NN3RGcHVYT2EyQ1hpdml1SHZlNV9OeVJJbUIyLU9ianZvSkE1Nzd3ZzBkMzBGcmFGT0xIcXd6QWJPRWVMU0xHODY2WTNWbFNRb25FUG8yZ2thRXh0Y0Y3TmFkTFNCR09sQ0F2Y01ZdC11SVMyMU5tc2U1eVZ4WjJwWkdlZ3UzX2paS3VXZEpjVlZkakp1R0hVS1lpVVFzazhFS3JzV3JHbWpwS2RTNllkT0ttR2dGRHpNUFB2S1ItZE9WSjZXZ3J1VFAtOWFPd3l6N0xlZlg0MXNYTXEta291djBWaGZFcW5CMjJCbS16UlJyTXdfM1dTQ0ZveEk?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-04T07:48:23Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Nellore",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1236,
+  "usd": null,
+  "sector": "Aerospace and defence",
+  "levers": [
+   "project",
+   "trade",
+   "employees",
+   "vendors"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "cca200cc1ffa",
   "title": "Karnataka Cabinet gives ‘in-principle’ approval for Rs 19,000-crore Tumakuru Metro days after Qatari...",
   "publisher": "Moneycontrol.com",
@@ -232,7 +386,8 @@
   ],
   "confidence": 0.7,
   "also": [
-   "https://www.metroindia.net/"
+   "https://www.metroindia.net/",
+   "Outlook India"
   ]
  },
  {
@@ -801,6 +956,29 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "a4e447e9bf62",
+  "title": "Bengaluru Gets New Robotics and AI Hub",
+  "publisher": "Chennaionline",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xVnN4dW9vUHVycHczaHVPYTJ1UXo0U1ZZWEs3Wk1iRGUtWWVtTlY1M3NKOV9RREdKTy1oNkNVLUdka3VwU0tIVWhuNTN5UExySksta2tNUl9Jb1RjeGRval8yUFpDaTIzQ3FYRzN2ejdFVW5KcmZMb3E5c180SDTSAX9BVV95cUxNMVZzeHVvb1B1cnB3M2h1T2EydVF6NFNWWVhLN1pNYkRlLVllbU5WNTNzSjlfUURHSk8taDZDVS1HZGt1cFNLSFVobjUzeVBMckpLLWtrTVJfSW9UY3hkb2pfMlBaQ2kyM0NxWEczdno3RVVuSnJmTG9xOXNfNEg0?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-04T07:48:33Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Data centres and IT",
+  "levers": [
+   "employees",
+   "project",
+   "contractors",
+   "vendors"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "d412696140a4",
@@ -2233,7 +2411,8 @@
   ],
   "confidence": 0.7,
   "also": [
-   "Munsif News 24x7"
+   "Munsif News 24x7",
+   "Social News XYZ"
   ]
  },
  {
@@ -2922,7 +3101,8 @@
   ],
   "confidence": 0.85,
   "also": [
-   "Lokmat Times"
+   "Lokmat Times",
+   "The Tribune"
   ]
  },
  {
@@ -3375,6 +3555,28 @@
    "trade"
   ],
   "confidence": 0.65
+ },
+ {
+  "id": "6a9bab3486a6",
+  "title": "Eastman Exports to invest ₹266 crore in three Chittoor garment units",
+  "publisher": "Apparel Views",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVEpZTG9WZExWRW9NTDlPaFNwR3UyZ1YzOU16d0ZUR0F0SDFtMHlGQkEyMEo4SkZBV0FiX2s3NGRuR1phUW5EUjBqZEc5SVM0REhUeGJTSWhOQzFRb0taTFZuSEFMNXZsdlZETldFQWJQbkV4ZU1LQWVhSGVKMFBnS29oSlNPaG1rY0JzUkV5RnkxZXlLRHNwZXRGNFZic21rUzN1cG1YZmZzUQ?oc=5",
+  "published": "2026-11-30",
+  "collected": "2026-12-04T07:48:23Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Chittoor",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 266,
+  "usd": null,
+  "sector": "Textiles and apparel",
+  "levers": [
+   "msme",
+   "trade",
+   "employees"
+  ],
+  "confidence": 1.0
  },
  {
   "id": "f8f93b7f1f94",
@@ -4928,6 +5130,29 @@
    "employees"
   ],
   "confidence": 0.7
+ },
+ {
+  "id": "2a68ba89cd5e",
+  "title": "Andhra Cabinet Clears JSW Infra To Operate Ramayapatnam Port; Approves Kia, Adani Investments",
+  "publisher": "ETV Bharat",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT2NEdTdFRHhJZjJwMGNWcTJHNm5BU183WDhtNkxjMHdhME1JYnFCbW5LVVl2RWVwSHZUMlBWTkFCcHIxUldvaHlNYktnUVBfOV96RTY1VFVpaWtFejNHbnF5cFNCOXVCWkNVX2lmRXNTNjlSQ3FBenZzdHdNZmpNNUExWEhQYkdhdnJsZDJQdzdsUnNXdEl1MEFEOTRxZ0ZiNUdxa3ppNDJNNGhEWE15UnZRdThQdTI1ck0tSHhVQlBjWkhXaUw0X2ppUG05NXhnR2M1Si1tQVhqQW1y0gHiAUFVX3lxTFBXYldFYWlFQmRPaW0zaDBlSTFzSXNwOE1rckFwZHNCcEFONG1sX2h4TXJ0SGxpWld3aHR2QUdhZ1o1cXJxSjJac3VERzJBNGloR2pzWUhVNHJTWGt2UUJjVC1zeWJ3T0xxSHZTUWpKVnJ5amd3ekFLSXZuYktEMFhSSTZDUjFxR3g1Ym42TzQ0OGdwWjVZWkdtUG5vVGNpYkwxaUFYWXp4THVvSkhyYWNEUVdjWTFYdEU2bkgwdHZibDlCd19meFBrN2gwMW1oY0dkYVZuYmVpRW9hYnZnMjEwc3c?oc=5",
+  "published": "2026-11-28",
+  "collected": "2026-12-04T07:48:23Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Nellore",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Ports and logistics",
+  "levers": [
+   "project",
+   "trade",
+   "vendors",
+   "msme"
+  ],
+  "confidence": 0.8
  },
  {
   "id": "fb29c26e9034",
