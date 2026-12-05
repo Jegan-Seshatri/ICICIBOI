@@ -1,5 +1,26 @@
 [
  {
+  "id": "e7f17bb0481b",
+  "title": "Tamil Nadu: ED files PMLA complaint against Unique Exports over Rs 61.43 crore depositor fraud",
+  "publisher": "Organiser",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ3RHUHNXWkdia3A2blhRQUE1azExRjctc0R4OVN5cmJ5cVE2NWpMQ0lkUThmQ2NwNlpQRFh5UV8tbGgyVzFCRC1LSVhJWjcxeVY0R2FOUEJEOWRKQU1lODZ0ZVRJX0lsYzRQdjlhVUd6aGFXUC10eG15Z1VJRng1eExkNV9lZ0ZNRWttSWZvVDduV2FTNGJIMFZoZE5HTjNjYXJoc1Rybi03NGxxSlhtM2VjZzNvekZPVC10RzlualZfM2NuYmFldHZ3Qlc5eXkzRXBEU0FIdWPSAd4BQVVfeXFMUHMtM1pZSWIycEh1dmxrQ0FoWGVrTlZ0RTVneFNVR19rZ3ZiWlh1VEVFUmltWHItcXJwNW1PX2dsTE9HUldSaDdqQVc1RjFhbmpwcFNBTmRndnFqOS1KVFRVakNGUHh2eW9iQ3BkU01kWGwtVmwtblJ6b2pmWDl3ZVZYcC1YUjY0WFh6TEkyWFZnWW45X3J1RzRzaDRKa2lfTURCenZVSzNOcVBiRER2MWtSQ2tGN0NuaWtVNjlqc2x2UjJTSFdwVHMxNWZCamowY2RqeFFRV2ZVTGhLMU5R?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-05T16:04:45Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 61,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
   "id": "2f258167dc2f",
   "title": "Vigilance searches Kerala Financial Corporation headquarters over ₹60.8-crore investment in Anil Ambani firm",
   "publisher": "The Hindu",
@@ -2045,6 +2066,27 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "36436eddf09d",
+  "title": "Contractor Entitled to Separate GST Payment Where Tender Specifically Excludes GST: Kerala HC",
+  "publisher": "TaxGuru",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdG1RZlVmYVBsdm1kR1F3N1Jyb0YxZzNYNHJONmVGUHpQRXlfN3BlRlN2YkVFRm5kMG5YdFBiM3hkTnF0M0NlZS1oRlpEMmZacWpMWTV3aklBa3dGVHdEaC1fMzhTZXV5SThKa3RNOFpkOURDQy1GS1hTb1FGM1dDTjdTdHhpX3RCRVhPWUFlT1Z1RDktMU9XYXdtbVZrWktJdzRGTHpUeUVYNFNfUVVYUmM2WmF0ZjFVbEpmdWpiaXVZbDF2YVk1Yw?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-05T16:04:45Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "f1f317064e50",

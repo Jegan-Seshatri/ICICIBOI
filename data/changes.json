@@ -1,5 +1,46 @@
 [
  {
+  "source": "sbi-ca",
+  "bank": "SBI",
+  "name": "Compare current accounts",
+  "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
+  "detected": "2026-12-05T16:04:38Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [
+   "Limited Time Offers - Unlimited Joy",
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "removed": [
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-05T16:04:35Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "912 Views"
+  ],
+  "removed": [
+   "911 Views"
+  ],
+  "fig_new": [
+   "912"
+  ],
+  "fig_old": [
+   "911"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "hdfc-salary",
   "bank": "HDFC",
   "name": "Corporate salary account",
