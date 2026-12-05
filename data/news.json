@@ -3234,6 +3234,27 @@
   "confidence": 0.85
  },
  {
+  "id": "eebd3a4d7260",
+  "title": "Acrysil announces capacity expansion of Quartz Kitchen Sinks",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObnphaVp6a1JfUXZmTTBBWDZQQTIzYXRlV0pZYTBmV1N1QnIwanNvVHBLMWpGbE52dGZHRHpYLVQwa3ZHVjhMN0Z5a2JCRGNGeVl6MVcxV1RvSUMxV0V5ZlpvQVp6S0xJV29KcElUV3VUbXlMY2JaN2FjaEhTNXlObi1kTXlUOWd5amdLVjZuMTRYc2RQbmwtSjIzVjVsTjQ?oc=5",
+  "published": "2026-12-01",
+  "collected": "2026-12-05T01:50:08Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.45
+ },
+ {
   "id": "8cefe8aef075",
   "title": "Avvashya CCI Logistics to set up warehouse in Assam",
   "publisher": "Projects Today",
