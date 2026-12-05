@@ -1,5 +1,55 @@
 [
  {
+  "source": "hdfc-salary",
+  "bank": "HDFC",
+  "name": "Corporate salary account",
+  "url": "https://hdfc.bank.in/salary-account/corporate-salary-account",
+  "detected": "2026-12-05T10:16:11Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [],
+  "removed": [
+   "Open Corporate Salary Account Online with Zero Balance | HDFC Bank"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "hdfc-ultra",
+  "bank": "HDFC",
+  "name": "Biz Ultra+ account",
+  "url": "https://hdfc.bank.in/current-accounts/biz-ultra-account",
+  "detected": "2026-12-05T10:16:04Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [],
+  "removed": [
+   "RBI Trade Relief Measures 2025 | HDFC Bank MSME Trade Services"
+  ],
+  "fig_new": [],
+  "fig_old": [
+   "2025"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "hdfc-pro",
+  "bank": "HDFC",
+  "name": "Biz Pro+ fees and charges",
+  "url": "https://www.hdfc.bank.in/current-accounts/biz-pro-account/fees-and-charges",
+  "detected": "2026-12-05T10:16:02Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [],
+  "removed": [
+   "Biz Pro+ Account Fees & Charges"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
   "source": "hdfc-pro",
   "bank": "HDFC",
   "name": "Biz Pro+ fees and charges",

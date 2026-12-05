@@ -4502,6 +4502,28 @@
   "confidence": 0.65
  },
  {
+  "id": "78daba531937",
+  "title": "Chennai Metro Rail tenders INR 152 crore grade separator project at Kattupakkam",
+  "publisher": "PropNewsTime",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTVJRMTVxRDJuci0xeFM1aHl4MjA4Mi13cm91Z0NSTkpLN2NGOW1wYTV4UlE1d1ZiTnAtaHFWcTFoTllydVhYeE14U05naEc5MDBtR0ZhcU42OE5WVWZSWEwyd0JZWGlZRXg3WFlFUUhreTlhQUk3Y2tkUEdTc1l2cnFUdU80SmZlZ0xQbU1wbUZJUkozbTdYOGg5T0hlMm5YTFV5Wkx1cndvQzhDNU1jZDJMOFZ6OVQ2WUFPVk1uM3FMNHNHTzRpYWNFNA?oc=5",
+  "published": "2026-11-30",
+  "collected": "2026-12-05T10:16:51Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chennai",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": 152,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 1.0
+ },
+ {
   "id": "6a9bab3486a6",
   "title": "Eastman Exports to invest ₹266 crore in three Chittoor garment units",
   "publisher": "Apparel Views",
