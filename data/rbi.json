@@ -331,6 +331,62 @@
   "source_tier": 1
  },
  {
+  "id": "5376d5206943",
+  "feed": "Publications",
+  "title": "Notes on Tables",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24315",
+  "published": "2026-11-30",
+  "collected": "2026-12-05T19:16:42Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "812114d23a49",
+  "feed": "Publications",
+  "title": "Table 178: Numbers of Foreign Tourist Visits",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24314",
+  "published": "2026-11-30",
+  "collected": "2026-12-05T19:16:42Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "88ceae3e3284",
+  "feed": "Publications",
+  "title": "Table 177: State-wise Exports",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24313",
+  "published": "2026-11-30",
+  "collected": "2026-12-05T19:16:42Z",
+  "summary": "",
+  "tags": [
+   "Forex and trade"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "cc3b4c8b0475",
+  "feed": "Publications",
+  "title": "Table 176: State-wise Gender-wise Enrolments under Atal Pension Yojana (APY)",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24312",
+  "published": "2026-11-30",
+  "collected": "2026-12-05T19:16:42Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
   "id": "1f155dcc2e44",
   "feed": "Publications",
   "title": "Monetary and Credit Information Review",
