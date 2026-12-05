@@ -1,5 +1,27 @@
 [
  {
+  "id": "19b89386e489",
+  "title": "Southern Railway Invites Rs 273.25 Crore Tender for Guduvanchery - Chengalpattu Fourth Railway Line",
+  "publisher": "LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0MTNDdXo0bWRLWVRHWVM1M2RBOVJxOWw3aEwxa1VxbHdQSXp2a3pYeUhzT2IxNGxmbWVQVnJPRXdzS3FnNUNyVlA2MW5jSC1hVXlvaW51X1FWRmkyRWMzVld5N0hfVXhYU0E3N3ZiWQ?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-05T04:26:03Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chengalpattu",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": 273,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 1.0
+ },
+ {
   "id": "66c1c24d21fb",
   "title": "Neuland Laboratories Gets Rs 149.47 Crore Capital Subsidy Approval for Proposed Kakinada Facility | EquityBulls",
   "publisher": "Howl.Link",

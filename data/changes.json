@@ -1,5 +1,21 @@
 [
  {
+  "source": "hdfc-pro",
+  "bank": "HDFC",
+  "name": "Biz Pro+ fees and charges",
+  "url": "https://www.hdfc.bank.in/current-accounts/biz-pro-account/fees-and-charges",
+  "detected": "2026-12-05T04:25:49Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [
+   "Biz Pro+ Account Fees & Charges"
+  ],
+  "removed": [],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
   "source": "sbi-ca",
   "bank": "SBI",
   "name": "Compare current accounts",
