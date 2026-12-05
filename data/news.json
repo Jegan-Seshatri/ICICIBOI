@@ -1,5 +1,73 @@
 [
  {
+  "id": "a3811a0b96aa",
+  "title": "Telangana High Court Orders CBI Probe Into Rs 500 Crore SBI Loan for Semiconductor Project",
+  "publisher": "The 420.in",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2Ewek1zR3NTVnlXWlBJNFB3cTdQRVZEdUVtbFdTRUluQnpkVlBQYzAwT0hUT0FzOVJlNEcybmNjLUlXaUJDdGVjSG16YW8xRXA1ZnBsZW9FVE53NzM1b0wwT1FBZ0V0eUxBbDBsbjhXZ3o4Q29ZZ01KZUR4MHhVYXRCV1BPdDdtMldkYVlPLUFRVnJ1Z0dJM2JJX1p6Z1lkUGM3YmVpOTM0Qm9lWVE?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-05T22:05:29Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 500,
+  "usd": null,
+  "sector": "Electronics and semiconductors",
+  "levers": [
+   "project",
+   "trade",
+   "employees",
+   "vendors"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "fd3145828d18",
+  "title": "Haryana secures investment proposals of Rs 22,953 crore during CM's visit to UK and Germany",
+  "publisher": "Lokmat Times",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaXVrTmoxbGFNcjVSNmtONk1fQXNIeC1DQVVvZWViWXE0TXdnVVNqdUxCSUo3RTh2VDl6TzNZcTl0VFlSQnJkenJaMy1ydWJKQlVMUWpMeXk4dklaVzRlMTFJWklBUW5Bck5DczVPa0lTdXVaTWlZTmkzeFVlZW5xWllCWHdQRHQ3QUZXTTBwOGZOR1RtSFp4dWxNM3JkVlp1WklGVzFNejdLQTVHUTNPYjRVSTBFNmFMZGRkd0h0U0JCMlVQMEZkdTVEeE9UYXJ0dktPN0d2RdIB1wFBVV95cUxPaXVrTmoxbGFNcjVSNmtONk1fQXNIeC1DQVVvZWViWXE0TXdnVVNqdUxCSUo3RTh2VDl6TzNZcTl0VFlSQnJkenJaMy1ydWJKQlVMUWpMeXk4dklaVzRlMTFJWklBUW5Bck5DczVPa0lTdXVaTWlZTmkzeFVlZW5xWllCWHdQRHQ3QUZXTTBwOGZOR1RtSFp4dWxNM3JkVlp1WklGVzFNejdLQTVHUTNPYjRVSTBFNmFMZGRkd0h0U0JCMlVQMEZkdTVEeE9UYXJ0dktPN0d2RQ?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-05T22:05:26Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 22953,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "e88b8760d4f6",
+  "title": "Indian Oil clears ₹16,649 crore investment in four projects, including green ammonia plant",
+  "publisher": "IndiaIPO",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkV2TWJ1NlV2MFdYdkZCYzNLcEl3SmFoUGRNWng5X3JOcnRWQUZpQlMtUkpYS3lOOHZxVzgwYjN0eFRqS05nQkoySVB1YUVZMnlyS3ZXbTMzbWRsa2VUV25kNTUyM2NZTDBuNDhYcEhfNFY4b2NjRVUwdHJvYTQ2MW5na1VyQ2RWaEF0MEYzVmFVaE9aOVFOaHl1TFR1eVB4Z3o2OGtHM0otcXR3Zy1VSUxESkliSWl0MHRJOTd1clA?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-05T22:05:15Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 16649,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65,
+  "also": [
+   "ET Now"
+  ]
+ },
+ {
   "id": "3df0ca08989a",
   "title": "PMC approves Rs7 crore for 892 development projects",
   "publisher": "The Times of India",
@@ -39,7 +107,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "شبكة تواصل الإخبارية"
+  ]
  },
  {
   "id": "768c41f0d44a",
@@ -2284,6 +2355,29 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "9594c9447158",
+  "title": "BPCL’s ₹1.3 lakh crore Andhra project to weaken credit metrics, raise debt: Moody’s",
+  "publisher": "ET EnergyWorld",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNGlfMEpfZE9BTXNSRmh2d3NOUkVDTlFRekg4S0pkRFR2QS1Yc2Y1SWdwZEgxX0xFMUxJTTVoOUtzY05wVHFMWHpkVmV1U204S0VYaDlwYTg5SmtXQnY2QzhQY29PZ2FkVGFObHROSDlmZTFrd18zY3JMR0VrOE1zWU5FRzk3TnVVQ2gxWk5KaUg4MHRyc3dGajZKMVBIc2ZoRXdvVENvZTQzZ3lTS0FJMXp0NXp5WjZHZVI0dmszVkNSZXN2WEE1S3hteDJBdzc0VHVCNG9MYVpnM3M4S1locVZSc9IB6AFBVV95cUxORy1hQnVJVVplVF9zcXV6aXpOT28wMy1kWUFSN1pJMDZlZzIxQmxfUHhDbmV3T2pHLXk4dURneURpek83emoyX1NtRlQ4MlRYa2hRZnpYX0VVcUR0NWNyczFnMmxyZzNLcENQbkFfbWJvQjBlclZaaGxXNlE3WXNwZXJ2SU43MTFOcEVhdGJmVVBVUlVHbi1KT0dqTFp3d1FUU0ttVnh4R1FPUjNVNUxVOGdDU3p5RDd4dzVjU3VQdTR6MVp2UHdIV3VndV9YOGxiSGtQUHR3SVFXbG9fTl9NY2hrZGFfRzgy?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-05T22:05:08Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 130000,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.85
  },
  {
   "id": "1e0ec6688e97",
