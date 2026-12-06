@@ -1,5 +1,287 @@
 [
  {
+  "id": "d6b004e876ca",
+  "title": "Kakkayam Pumped Storage: Kerala Clears 1,000 MW Project",
+  "publisher": "theopenpress.in",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRjQ4U3NGLUs5S05UQjVWcG5HbVBUU3BtcWcyM3VfdkFnVmtzT28wYXNiYVVld0ZKY2dOOTVONl9pckgwWW03MXFhUGhzRXU3V1lmWkprQVljQ1QxOUJGNzlkazI1WXBKQ1dXYTFrSTR3QW5uMk5RbnBHS0t4Q0wzb01CWEYxVWJWakpkOVRCWk00Zw?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:26Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "bd04b76fd2b3",
+  "title": "Adani Ports acquires Karanja Terminal near Mumbai for Rs 682 crore, plans Rs 2,000-crore expansion",
+  "publisher": "Mathrubhumi English",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYkpJSjZ1d013Qm9FbjBOX3hHUEQ4NkxObzdRTFBnYU53WUF3VVFId2todV94OVVvSjFpNVlCUkMwMXNEcFNwbml2X1ZFUDF0M0ZhdzhiZkJXbEZmNHE3RHNhWlp4Yy1tVXlZVzZPMHdtWG5Fc0Z2amR2cWxXWlRHZjdUN0R5YVFnbHJJdXVsOVRWU3Atd3d0Q0dxRHJNTkY5QjBKTUNkRmpFN2Eyc3fSAbMBQVVfeXFMTzhnV3hyMnQ3SG9YZnVZNjFNMWhXWWZzQ3NCSHV0cDF0UXZuNEltWkFQNzRlVGJfcDB5dmNrbUxscGx5TzlKV3VwbmhpWDYyWmZ4SG1tNW9GV29fcC1zSFZDcnk3OHRHcWdfaVdiOXo2SGpBcFRVVjZHR19EbEZFeXRfWmdzcGpZeFlqSzdjV3FoMktZNlVGaEhTRlZGS2hPeWk5aHY5aGluNmJ1dDV1c1lFM2s?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:26Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 682,
+  "usd": null,
+  "sector": "Ports and logistics",
+  "levers": [
+   "project",
+   "trade",
+   "vendors",
+   "msme"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "ff79b49f5e3a",
+  "title": "Hubballi's KMCRI inaugurates Karnataka's first govt stroke hub with Rs 12.5-cr investment",
+  "publisher": "Daijiworld",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TeFhWZnpyZTVwOFVIa3dtUktHN0ZvWjdOdWdWQWRaYXcxRWdiaEttZnVteWZTQ2VlSFFvQzFZRUd4eFJJTFo3LWhnbl90RUVXeDE0Zi1ybUhPanJUQi15WndmbzU?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Dharwad",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "0e47669e00a1",
+  "title": "LPG expansion fuels women's empowerment push as nearly 50 crore Indians move out of poverty: Puri",
+  "publisher": "Udayavani",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWThVOENYT2JGLUZZUGdqTWxUdDVibHh0eDBqZDg5a2t1WGVsSThjUmFWOXFWZXVUYmRVU21Bdmh5ZzM0NzRXLXljWkhrZjM2bW5fa3hyRGlkc2c0MHhrMms3VXE2VVJ6OWIzb0wzQzZsdExFRVNwMW1FaXdOQXFDUTJPN2Z3UW55SG8xbzNsZkRLOE9MQUFEcjRqekJ1ZTRxLXBFUW5ZM2ZUMVdzWldtX19ERlpwZzI5MzVsbg?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "e6397531d654",
+  "title": "Kerala approves Rs 7,080-crore Kakkayam power project",
+  "publisher": "News Karnataka",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWpHQXFCanQ4MmpPMERmTy1EYVpXeWh1bGdHNV9WRVVZd28tWlFCTFFaMWlPaUdnUkc5ejN4alZqZDg0MFFWam1Pb09OanZ1a1RqT1VEaU9keXVYNWVVbXpLdkdzcTVHX3FZdzdwaXc0ZmlET3FHeWt3TjdISEdtRlNaOUhoMm1qbHktRTVlRE9heE5GOEx1aVJ3?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "44b0d1be1e12",
+  "title": "Ayushman Bharat crosses 50 crore cards; women account for 49.4%",
+  "publisher": "News Karnataka",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFBCaGQtM1AwVzU4dkcwWE8zTTVtdXZRWTUycFZ0cGFwblJSeS1USG0wZDROZlJ6VlpTSmowZ3o0amoxVlNYZkV1RGFCblhYLXpGbjg3eUNFa1Vnblk1ZnNhZlI5d0ZXbF8zOE5PNTByR1NxYkJIS3kwc0tfTDh6Umd0NXlLWlZ2TXBkb1NaVG9Ed3lfcGhwQThRZTFSMmNDcXNoYW50aw?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "13f78cfe3b20",
+  "title": "Indian Oil enters green ammonia production with Rs 10,071-crore Tamil Nadu plant",
+  "publisher": "Telegraph India",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbE5JN2ZBTjcxWlBiUUkzQVFWNzFWdXVkYXp4TEM3Y1RfcDY5NE1NOHFvaEQwR044ay1lb1BPQklKZG5KX3NCQnBlRVNBSUVJd2YzNF9SemlDQU5WOGxTR0c1ZXQzRjBKOUNKZEc2WnhxRllZQmNVdEstN1ZWdWtfeDRLLUtkN3BWQUQwZkpnMlE4UXlJTEZVdzUwUXNTc3FabVpLRGRZMlJaR2pXekoyRFBWLVY1RUU1akxoZDJlajJHa0xhXzU1ejAya9IB0AFBVV95cUxOd2U1WU92YVNUQVdlN0VuWE5MNk84b3ltUW5LcDZpTGlRcEtjQy11YktxQ0xwTWZIMGpIOXF6cU9mNVpBeHdiWS05Y2xGY2Y5UjBUNkRiRmt5cXpNV0hhLXlzWWxCZDNGUmVJb3p2NTNQa19MelR2RDg3VHJfSy1nbl9BWjJlUDZhRWZXNXZ6bWFpVlRhbXlOdEdNTHlCNEJqaThKeWV2V3FCR0lPalB6b0stLW5uQWpmUk9kTFNaWnNFdXp0bjk2NzV5MXNLR2My?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:19Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "f633dcfc99ba",
+  "title": "Indian Oil Approves ₹16,649 Crore Investment For Four Projects",
+  "publisher": "Sarkaritel.com",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHhCZlRmNk1DUGNJbVpOX1VnSWVQOGNDSHJ5V3o5U3R1TUxlOXNkc2JTcjlEWnBFZEZZWnhFalhJTkNKdTVYdW0ycmYyLVRUR1A3V2xaU3RHSkwxQUtZblRUN19Tb2NVNFZTMTBEc3dsNjdtSHF0ZkpzZGRPRG1pRw?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:19Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 16649,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65,
+  "also": [
+   "The Hawk"
+  ]
+ },
+ {
+  "id": "88796366e595",
+  "title": "Maharatna PSU IOC to invest Rs 16,649 crore in green ammonia, petrochemical projects",
+  "publisher": "Zee Business",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVGFxVVdmMjdoenJYNVFONDgwY0lQSl9JOExKeUEtNC1aaVotSFNNQTh6dVhfeHdIUTFNaVplTHRrcGxjYTBXS1pQRDFTZ2E1eXVUZUpDQWRmbGEzbFlzeHVDZWVhTmE5M3BUdTNaNnZBYXc0Z0RZVklXRFE1OFpHaVFuQzA2NlJXbkJIUG9GLVc5LXVGSlAtVnIzZUJpczZJYlBfQ2lNSDRUNXExbHRjRmZQUmRFU0R0a0xmdWtSZjJKZnIyX2c?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:19Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 16649,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "id": "e73445df9f8d",
+  "title": "IOC Clears Nagapattinam Green Ammonia Plant",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVjczRUdyVXZnY0sxZU1NV25hX0lYMUMxY1dybk8tenU0b0stejVXbUM5azVISlBGaGVXVi1Nb2NIdEY2WVViZnJOUWJvMkQ2bTFyOFBwaThTT3JIaFBwY2RGN0puaGd5WkVaZlRKUlg4SG1XUkpRTE9tZ1ZyWXdZYmJURHc?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:19Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.45
+ },
+ {
+  "id": "637a0a5ba74f",
+  "title": "NBCC to develop ₹9,455 crore integrated township project in Srinagar",
+  "publisher": "ET Realty",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZGJjYzBOcm4xdllhVjhZbUpOckFjRXlBOEZPODRHamxabWJ3cHBJZ3JaSEx1S0lXZ3VLczkwSDUta3dLaVJTbHl4dUJ3QmF6ajNYeXpoNGoyMmR6UTk0c0hoTENqR0pjclEtX1F0SWEzdE04WHA1YkE5NGIxblN2ejNfZ2FoTS1aVWw1eFdNbGpJQ3V0aEY4RlJJYzkySmhxcXlERVJGVjk5ZUVSTWVCVnBlNmRWVWE1OC04SV9FdzVpMDRZOGlOV1lLLTl6WFlEVUVZWVZyMGxGZWcwdDRYaGZpb1BWcWwwUFR0LVE1Y042VGNJS3haRWRQV2xKVWk2QXVvYUNUSlRmaTdW0gHUAUFVX3lxTE9pUFZzU3gtWnlpX2NpUUdiMjhxbHFLY3FjQkZQblM5UXo3T09yV241dzlOcUx3MUxZRUk1TzFiRWxDeHR5N2VManhkVFc3bEs3dXFRb1dnUmVzNUMwV2NmWnpuRTZFQ09zRGxOODFLNkRvZnNpT0ZiZVNES1UwbVN1UXRtTVQzWGc2NGx5UEVHMFR6c2czODhYaGRsLWxMSHJ4NGNHTE1LeVp5YTY5eDVzRXVFbzNDN2JtUXJnWkFmYXBoNTlsMkZiZG4zNldldW94T0hZ?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:15Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 9455,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "b92567b86630",
+  "title": "HYDRAA begins work to merge three water bodies into 12-acre lake at Krishna Kanth Park",
+  "publisher": "Telangana Today",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXhzR1M1cHZWejB2bmJ2RWFKbjJqTE5TV0wwanFrQlJTZkp3MVlkLTJQZVhRZTFpMzI3TmdPaVJ5MnE3ZXQtdklsMXExb0ZURW1nMC1TQ2xNcWhITFJoSWZILWhvRjlaWE8xV21hWjBuN1o4SEF0OWFoWUF4LVpBNXczSEg?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:15Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "49bb5f578880",
+  "title": "BPCL plans INR 82,326 crore debt funding for INR 1.27 lakh crore Andhra refinery",
+  "publisher": "PropNewsTime",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVR4SmdmcDlNbzQwVk1paXNULVhtM0FNWmRXS2dRYVVMTzlObmJtRlNQNU9vTHJ0NWNMQkpWTk1JWEZNUms4ZzRCSlcweEhMREVEdUZmZWRJb0ozOFY2SmVGbnpZU3EzNmlsZ3BsdERWejJaNlI1cU5ZMUFLd3dvSDZvdmx2cEZfS1RtVHlwVGFaenY0cjJQT3VUWHE5RXVXVzRmV3B3RlRlMUtsQkxkUHBVa1ZucFRsbnJlQjBEb3FoWlZfUFBFSDdnank?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T13:24:12Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 127000,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "5ab4010f8a29",
   "title": "Kerala approves Rs 7,080-crore pumped-storage power project in Kozhikode",
   "publisher": "India Today",
@@ -192,7 +474,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "Inshorts"
+  ]
  },
  {
   "id": "02129a0a46a2",
@@ -214,6 +499,53 @@
    "employees"
   ],
   "confidence": 0.5
+ },
+ {
+  "id": "62929e08c850",
+  "title": "HCC Bags ₹204.50 Crore Repeat Order from Hindalco for Phase II of Odisha Aluminium Smelter Expansion",
+  "publisher": "Kotak Neo",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU2tnN1FHdHlQeVBwdm1ZTkdULWF2b1RRbVU5dUpEbG5XNmhIT21JcDBTUjFmR0h6VlJYVmlzRUxLSXVqdVBRRnFqdm96Sko4dl9obldLbUxjdjU1bUM3T0VCa1pMSmZla3pBUE13MUdGOHRJaW9CSGJKazVST2xMSkNkaGZhMGlTNDA3TlJKTlBPSkQ0UmJqUUt3S1VVS3VadUk2VmxiaW9OcUtaSjR6X2U4VWJVTHZ6UjNIRkI3X2tSQko2V0dzSmVjZE1KZUxqS0pr?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-06T13:24:19Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 204,
+  "usd": null,
+  "sector": "Steel and metals",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "710adb347085",
+  "title": "Indian Oil board approves four green energy, refining and petrochemical projects worth Rs 16,649 crore",
+  "publisher": "Devdiscourse",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNakgzekg5eEV6UERqam5rN0RwR2tSUHdwZkU0cjhHNGQ3ZkZGSEJHdHh3aWpGRWNMVk8tY05OaldaMllSeXd2VE5Gc0ZMSFpqUk1GT0MtTlJBQzY5QVNVaVktaVVEbXZSTzlEb3EzcFo4d0VIbVAwTDlMMjBhWGhzeUFjQUtFMkJrejZMRnZEZ0pES2N4MjBFbW0tWlcyRWNlUUdKbXd4T251QUpRR0drekFSVVc0dmVLQUNVa1prdFVSeUpaSHFVZ0FMZzRYNU96X1pKV3h0aWNvQ1BucXczQlJWNGU3dFhYblNTa0JrNNIB7wFBVV95cUxNakgzekg5eEV6UERqam5rN0RwR2tSUHdwZkU0cjhHNGQ3ZkZGSEJHdHh3aWpGRWNMVk8tY05OaldaMllSeXd2VE5Gc0ZMSFpqUk1GT0MtTlJBQzY5QVNVaVktaVVEbXZSTzlEb3EzcFo4d0VIbVAwTDlMMjBhWGhzeUFjQUtFMkJrejZMRnZEZ0pES2N4MjBFbW0tWlcyRWNlUUdKbXd4T251QUpRR0drekFSVVc0dmVLQUNVa1prdFVSeUpaSHFVZ0FMZzRYNU96X1pKV3h0aWNvQ1BucXczQlJWNGU3dFhYblNTa0JrNA?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-06T13:24:19Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 16649,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.8
  },
  {
   "id": "41eec64d029a",
@@ -414,7 +746,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "Dainik Jagran MP CG"
+  ]
  },
  {
   "id": "f0267a89c548",
@@ -966,6 +1301,50 @@
    "vendors"
   ],
   "confidence": 1.0
+ },
+ {
+  "id": "6e0c043b4e24",
+  "title": "Keralam woman Aparna Devanand wins Rs 63.34 crore in UAE's December Big Ticket draw after 10 years of try",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNSjRYUXpMTVB0U1paRWFGYmdfU1pUczdFNTVqUl9nMEdZeGR3d3ZBYmtlbmdpMXBiOThpdDExTkptclV6UENpczFXc0ZyNHdLYUlxU3VmeTAxRFhYZU5UUVV0LTU0bVBMeGZ2Tzh2VTlkNU5aOWZJNFF1ZTBqeXRZVXMwYmNtRE1EdEZ4ODJCNFhVbFRyYUZJOTNTcUU1TDVXbDhzWU83NUFDSWY5RGo1cUxzM05EQmI4STB0MEY0V0RkcVJlNGRLMGtjVFlCQ3hPYUg1S1JkZFNmbHN3azF1ejYyY1YxVEdpUlJKQmJCUUZoNklYOTFPajctMDhZTDRpdERaODJLYzBUclpFMjVRMFloNUwxb2xETHd1aEVzOW1jb2hXbFVfSHlVNHY2RnhIcUgzeGluZXphcU40eTR2eDZxN0Iwb3pfeVNjdXBEWTM1S01OT3NLTnJMeWsyQ0QtV2tVWVp2b05CRF8ydS1jQkw2NUd1UdIB-wJBVV95cUxPcFBTYTJHUVV6SkVYY3dnYXFRVXd5NW04T2N1d3NjOFR3YlBVazVmeFBQYk5rNlJNdHZycDlMLUE0RkxCdGRuWU1TaUtRLTRSaXJkY3ZIbFRlWWlaVzZhOTk4b1p3TFFULVlCVHZGZmpXU2w0aU5md3dfRHIxNVgzUjRsenFvOW5LWUZwWVdkUmR1U3FsRnM3NzNLSTBHLTFFdGhXSXYwUFUtR2ZzM1hzUUppUGl6TExXT2tlckFMbUswdFJ1M0I3cXp3WkIxY2N5ZTlodXhjeV96YVI0a0hKNHZqb1BiS3lKX3VXY2NZNGRqUVJ2QnRaaEJpbldfZjJ1RWRYYjR4WGNoTGprZzU5anFRTXJsS3ZjUkJxczQ2RU5GcTBid2VCTWo4Tm1XNEEyaFdnZTVNanJvUDRYclU0NGZ5Q2RGUnVsZ25ZbDNuY1ctSFdPbFlBWFBWelFONnVTZHp2SXVkckJYR0dobWtvZjhRU0wzZmh4NExz?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-06T13:24:26Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 63,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "72295b488549",
+  "title": "Steamhouse India bags Rs 409.32-crore GIDC contract for 210 TPH steam plant in Gujarat",
+  "publisher": "Indian Pharma Post",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbnpUaWtpeWNkb1RpLThJbkdRUDEwRXFHUjBZSjNDQTU5T1NSUTlqSDNLYjB6NmpoNnlDdjVLald6UUZZTUlaVlNKcGE4NWhZSThmNk44T3VCT05na2Q4b1JkemYwZ01ucGFUZVU5Mkh2NnNpZ2p6b0NkUEs0bFZDN0xwTnpBNzNLQXRNbWVHUlhBRnFuV21lNHU2NktxMnRqdjFmc0VOemU3ZHZyS3pjVmFlMDZoaVg3cldmNnZma3R2V1pMRm5Yc9IBzwFBVV95cUxQakJKY2xXZ0szQlJHVTE1V3JDTElXRURxaVdveHdlLVlOMXlkRnFsb1ZVZ1dRZlMzYnJPcVJYVVkxZWFFYzZNSmVNYnBsbDQySk03eVBhclQzVGdOekE4WUh3V3MyYW5KcWhva1l3eTZEVEQzbmZoQkFUN1BhWmR3cVA5bTZjN08wQlFqYWFOa0VjTEJjcTFqRXc5STFVR1lWTzFHb3ppS3JhWVMzOTNwY2dmYnRlN29iZGM5RkstQ3BvQ3BYOHZoclNRMGJ6OEk?oc=5",
+  "published": "2026-12-04",
+  "collected": "2026-12-06T13:24:12Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Pharma and life sciences",
+  "levers": [
+   "trade",
+   "employees",
+   "vendors",
+   "project"
+  ],
+  "confidence": 0.45
  },
  {
   "id": "0d87bba78767",
@@ -1688,6 +2067,27 @@
   "confidence": 0.85
  },
  {
+  "id": "3401878f8f6b",
+  "title": "Macawber Beekay declared L1-bidder for ash handling package at Telangana STPP",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzAwZ2RsUW9hR3B1dnY5b1JPNG1IWHpDYXpSLU1IRmkyX3ppSkZLSzJWVEp6aGx6RER1Q3RMNkJJa1lpYnY0SDFzTUVRcGxwWDJWNXBSc2V2cVNCYXBsS0ZYZ094blhaT3FXaFA0NXpEN0gtQ0hWcGVmQjEyMGVfS3A3cENKM2VwSFliUTBHcE9PTE5oOGlxLTBMRzFmWi1oQjAwRGx2T0hXY09fSktvaHVQZEJnZw?oc=5",
+  "published": "2026-12-03",
+  "collected": "2026-12-06T13:24:15Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "12cb731aa1ff",
   "title": "Dollex Industries plans sugar plant in Madhya Pradesh",
   "publisher": "Projects Today",
@@ -2096,7 +2496,8 @@
   "confidence": 0.7,
   "also": [
    "https://www.metroindia.net/",
-   "Outlook India"
+   "Outlook India",
+   "NDTV"
   ]
  },
  {
@@ -2665,6 +3066,27 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "66bcc4f6ced5",
+  "title": "High land cost forces Tiruppur knitwear exporter to plan Rs 266-crore unit in AP?",
+  "publisher": "The New Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd3Y5eTBrR3NKSjB2MWY1bUNYT2ZsMXZjV0FWZEtvYUd0eGI5NmlUVllWR1ZwS3ZROFhQVWpoUG4xdF82bDQ0NlhsS2hjWlJBLUMxeGJlblVFWXRHQ3M1WDR5ZnA0dDhXbXBNLWd0UDE2S3JRWjlOWHNaU1hIejNpMEdQWmdBYmthRE93X09zRnpGV1g4VE9WUmpZalJUYXlqWU1oRUxrbEtaTk83enNzLXRNNDNTTHExS1NRQ1F4d2YtVlktd2lYcmktVHpPN2xPbnFhLTVabUE3enfSAegBQVVfeXFMUDlIVkZ5N2hzNWRJLUExRzUxZXpuVzBWaC05SnNQZjN4WnQycjhEYmN0aXJwZXBVVkNVTFpOdmNnU1ltcHlNYlA5S0RnN3NxNzl4RU83aWlObkhBeHFTVGxrSjYtR3FGRlR5eWJGTV93SlR4VFFMQlFsY2hKaHNROXV0TEdSZUZBbFBOQ0k1bHJabExPMFhSc1FWenFOaWxGdUtIUFo1all1dDdadDZQZmRWdTM0QmZMcDdRcUlLVXg3RW9jU3BBTGJBUVJlRHhiY2pFcjlucmFkT3dvSXpfMng1anVjZ3VIeg?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-06T13:24:12Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Tiruppur",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "5e2b01d0d44b",
@@ -5462,6 +5884,29 @@
   "stage": "announced",
   "stage_guessed": true,
   "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "3886cc6bc67d",
+  "title": "BPCL's Rs 1.27 lakh crore refinery bet: Citi flags pressure on free cash flow",
+  "publisher": "Zee Business",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSkRJMVdRTUJ5cV9NLXBocFlSUFh0Ymx5WlQ0X1pSZnVSMWpMRENyRDRSaVFURy12c3E5bkJ5Tmk3M3o2Z2s1Y2JtNGZ0M0FhWjNZY1U3cEtQQUJ2ajBKUXFHNmFTRUlhOHYySzZlc0xobXl1OHhtTGQ2c2RESm1KaXIzLWU4bEt3eEwzZGJsSjR0dHRBTEVPV3p6bkJVMFBMWlQ5cm1laU85dWlPRHpmdllqRUNIMktYMjY2MVNB?oc=5",
+  "published": "2026-11-30",
+  "collected": "2026-12-06T13:24:12Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 127000,
   "usd": null,
   "sector": "Energy and green hydrogen",
   "levers": [
