@@ -1,5 +1,173 @@
 [
  {
+  "id": "42b9cdb3de63",
+  "title": "98.25-Crore Tender Case: Two Tamil Nadu IAS Officers Challenge Prosecution Process in Madras HC",
+  "publisher": "Indian Masterminds",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVNZSk80OVV6aTRYd251blhsZDJEYndoTjhsQnY1VVE3M2dMdlpvZlM5Ml9mcWNWNGRMRXJxdm55VG9PRHZWVzBqblEzakNmRENlQzR1WWpNdXNnNzF2bnhpb1R3c1N0RUhhaXNiN09XMmVMaXhYaGh0TkVySDl0eFFfQ1h3aGtudVBDSnBCTHZjVHhrU0F3VHlkeThBR3Zt?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T16:06:33Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "02f33b37164e",
+  "title": "iPC, K’taka govt sign MoU for Rs 91,000 cr investments",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZUFxZHRGQlJOckNYelpIRGpVX0RJaVhxcHo3ZnFsQ1JFNnFEak05V3hSNDUxa1FSbU4tdlAtSndFRFYzM29kV3g4dnNNR2stemFzMXpYZ1hCdUZGcmp2NzBxWXR3aGZiV1JoWUwxbU1wZ0k5LTU3alM3dVV0RmF6LVZ2QVJ6MG1BNmJjZjI4ZGhYaTFwaml3c0ZUNHNieVN4ZVdEMW9kMFE1S2ZmRldhalNSMDlpYURDVDRiNWIzWmJYNWVWS3FhMDUtOFJpU19PRTU00gHYAUFVX3lxTE5zb0o3cTJER3NmOXdyOWtSNWpEZl9JV1RkRDdQdEV2T2RUQ1BZZGRvWVo3bVY5Szl0dXUzUG12WjJkQ193bVhmLWs3V1c4WVc2ZVdBRHcxQ05sZEwyWmtvRGFlSXZWUUo3SzlPa3FERkhPdzFkTkZ5UkdidWtRVEdBV091ZG45TXlHN2plS01QMEZfanNpMU03V0RGZlFSMEZiWFZXZi1SRlhuckFKdkVVanFtbzNaX0wxRi11Tkc3MmRtS2xXbHhtM3MtcTJBdWFMWEVXYmRhRA?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T16:06:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 91000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "eac348032d3c",
+  "title": "Karnataka Forest Department to develop 10 mini forests across 3,271 acres in Bengaluru at Rs 315.55 crore",
+  "publisher": "ANI News",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSndtcEo0aVlYWndkcEJVVDZSTzFSc3JZdGpIS29BT3cyT2xwTUpTVlZEX1NEaUN6S3NzRW5kQTNEcjVRSmNmX0RGSGpST0tTbnV3Wmc2VzJjaG0wSmpxN1ZjUm9DbkcyTHdzX1phSzhEaDhSTVEwU25LVUw1WlFVWWhUb1dZMmlnMFpTZDU3U2NpamF4T2JvV1A2c1pod2NyYWxIbEdjcVVfelFJVjRvQ0Q3MnZSN2RiZG1MeXVJanBPSDBiT2lqdm5CQnN3TF9qRXBzVHVKTzY4RzU5bjB6bGt0VmI5Ynk5eXpLcHRTeVpPeTBlX0llNFBoNA?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T16:06:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 316,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "0f7c8b7933c5",
+  "title": "Indian Oil to invest Rs 10,071 crore in Tamil Nadu green ammonia plant, eyes export market",
+  "publisher": "Mathrubhumi English",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWtwQml2VWQ2ZWlia0pNNXBIQWRxa1BTc3MwWjR0SnlYbDBEeExhYlZONFFvUjR3MjBRc05IVXAzd0M2dC0wSV9SV0U1d2lNbjYzelJraFJSU3JjRzFOVmhscGFRYmIwVlRjOEtCU1VuQ1BiV0gwdk9vejdxN29Za2NZQklLVEVKbmZHUVA4UHBXdV9GWWZPT2RLcmowQTR1WmZrcWZDTdIBpwFBVV95cUxPdWtwQml2VWQ2ZWlia0pNNXBIQWRxa1BTc3MwWjR0SnlYbDBEeExhYlZONFFvUjR3MjBRc05IVXAzd0M2dC0wSV9SV0U1d2lNbjYzelJraFJSU3JjRzFOVmhscGFRYmIwVlRjOEtCU1VuQ1BiV0gwdk9vejdxN29Za2NZQklLVEVKbmZHUVA4UHBXdV9GWWZPT2RLcmowQTR1WmZrcWZDTQ?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T16:06:19Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 10071,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "a4599d9914f4",
+  "title": "IOC Green Ammonia Plant: Indian Oil Clears Rs 16,649 Crore Projects, First Green Ammonia Unit by an Oil Company",
+  "publisher": "theopenpress.in",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWERjWEdud2Rhb1c2eW5DQTFEd1J3R19Rdy1vTk1MNTAzd0NGUDhXR0NlZWxyeFhkcFQydDZFYXgyOXAwYkgxMHNnejJyUGtWMkhrRkdFRHpQczNCQVRBUGRuTUViUlFsQ2NGaDUwS09iUzNQZzFnbkh5MHZOYk1NR3Bzck9xRGFZa053?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T16:06:19Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 16649,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "d0e31fa4ebff",
+  "title": "BRS terms Telangana Rising summit bogus, questions Rs 500 crore expenditure",
+  "publisher": "Telangana Today",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YX2Fqc2YzQXoybjktSnNGRWFUSEJ4SFBlMEJwb0xYMFMwY1oxMUpoYWpsQnhXcXh6Tzc5eUhhc1Y0QmtScnhtYWRaSVF0LTdWUXQ0S29GaHFjLVJBWmlTekpZVlFiQUdNQlAxWVNwY0dBSDlfaks3Qw?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T16:06:15Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 500,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "b9ff213cd11b",
+  "title": "BRS Criticizes Telangana Congress Over ₹500 Crore Global Summit Spend",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMXdTTHVEalFkMmRseGJqTlRJS0V1NVlqLWdHek9TNk5KQmUyaW9SaDI4enRuckpJMXVHOWJ6b1paZWQyTjVicTdOS1QzSlNGaXd4VlJiTklONDBmbkNTY3ZFVWRPVURORkxBQU5KM29pRWhMcE5qU3ZEbmtmZjh2ZWdfX2JoNV8tbzJnc0lneUttYktvcUcxaVlvTlFob3N1c2NYTFJOR0tvRHY5TkdsWDJHeHZVRGxaM3g0azFMWTZoV2M1QTNDcS11SU1RWFdnVmlEX1c4R3R3ZV83c2fSAeMBQVVfeXFMTXJsbTBheXhPOWNXNmNsRUpodlQ5c0x5dl9JZzE2TUVacXYtdjhKY1VlbWpwZU9yOE8zbGc4ZEVxQzEteVUzSDlfY293M05yU3pIY2VGV2UzYUZ1T2pqUDhUZEhuV1RrOTFjY01ubFNtSWFLWmZoX2kwSjF6WV9PZ1daVGJrbjhpSkdNRjIxRllBem1DWXc2WXV4eDJTQVhYNmFOaVBTU0tiUjFTYVpkeDVLMFFNWXBVdElzVHlZR1BNOWcydmlpVHNuY1AzRUY3dzBlVjc1Rnd1cWZRajlTalhrZ2M?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T16:06:15Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 500,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "ee1548d269a0",
+  "title": "BJP seeks white paper on Telangana’s investment commitments",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWUpvSUFwbmJTMWFzdURMZ2d0dEQ5Q2NvWEtNelZxcU1pQXpNY1dLd296djU5eDAybzItd2hLb0wwVFNvSUI1Mmlla3lLUkdpTEpkdVNpUE90U1NoUUc4YzY2NDZfZzVMbjhkOEVCU19HRExMODRkYkRfTzdKVy1PYXVlUmU0Y09SdDRmUjF4dnphQlJzYTFURW82MW91ekdjWjg2MXk0UC1sNWhfYzJyODg4OHdNZWtJRTliY1RSZGdIZDljakNNNnQyZnB2cDh2TmJyUWdR0gHWAUFVX3lxTE1ZSm9JQXBuYlMxYXN1RExnZ3R0RDlDY29YS016VnFxTWlBek1jV0t3b3p2NTl4MDJvMi13aEtvTDBUU29JQjUyaWVreUtSR2lMSmR1U2lQT3RTU2hRRzhjNjY0Nl9nNUxuOGQ4RUJTX0dETEw4NGRiRF9PN0pXLU9hdWVSZTRjT1J0NGZSMXh2emFCUnNhMVRFbzYxb3V6R2NaODYxeTRQLWw1aF9jMnI4ODg4d01la0lFOWJjVFJkZ0hkOWNqQ002dDJmcHZwOHZOYnJRZ1E?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T16:06:15Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "d6b004e876ca",
   "title": "Kakkayam Pumped Storage: Kerala Clears 1,000 MW Project",
   "publisher": "theopenpress.in",
@@ -41,7 +209,10 @@
    "vendors",
    "msme"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "Lokmat Times"
+  ]
  },
  {
   "id": "ff79b49f5e3a",
@@ -83,7 +254,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.3
+  "confidence": 0.3,
+  "also": [
+   "ET Government"
+  ]
  },
  {
   "id": "e6397531d654",
@@ -169,7 +343,9 @@
   ],
   "confidence": 0.65,
   "also": [
-   "The Hawk"
+   "The Hawk",
+   "India News Network",
+   "Sahi"
   ]
  },
  {
@@ -489,6 +665,27 @@
   "verification": "unverified",
   "state": "Andhra Pradesh",
   "district": "Kurnool",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "41b2b7e58cfb",
+  "title": "FSSAI issues notice to Campa bottler after expired flavouring ingredients found at Karnataka plant, compa",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxObjJPSktadEN1Y1JIeVJsbTZHNVhQeWV6NVNuUUNuZWdIMXdzMlRrOEVwTGEtaldTYlRZRmNTTDFJT202X2xyNGgxME1DcmJsZmw0YkJyWVZTbEN0cDc3c1dSVnM5TlZIQkRxVkhqa05tbUtUREtOUm5nS1psZl9MN0hsLVVIVHNlVTZZa1MyNWFrMDhLQXItS2FtYXgxUUxMSFlTRnVORzk0OEd3SUdUdzJZMzlIVm5HWlRHQzJwZ0g4XzJDcFFGeWp1cDhzZEJ3WTlPbkdEMWZ5UVp0OGd2ekdmU1p4LVpReVN6aTFtR2psbl9Rb25PakZWenl3dW5FWWdSZ1NMQzNUZllqVGRuaHJya2x3SW5rYnlDTWdvZmpGakU3NDdXYUF0ckRUMjNLZTE4TGtfVdIBvAJBVV95cUxNdFNadGduelZkZnV6eDZLNDNQRkR5Z0YyRzY5TmU2ckVVTktwMXlPTXJmRXJSdk9rbTFORFp1TzdKczBjcnNOSXRXbU40N0k2UG5nZERHRlJfMldGME1FcXRncXdqclN2NmtKV3VHV0FoaEV6QkxKWWdKVEF0anJlZ3c2bkZiaU1mREstMGptU21FZXY1VDRDeUpXVlNFNmV2bVZoSzBXUWZDendJdkFMcXJlOUk4YmRoM3k3TkV4Vkc5WkFsUzFZVE9YdGkxSm1OSzRocUItSTN0N2JlT0l5d2lQTnYtTkdpZ2gyUjZOV0J3UjdBNGdPbUJueHNIT2dROVNTdUxxQmVMNkQxcGNhX0V2SWE3SnEtUFZ3Z1FWanRhRzZiV1pkR2NBUnlDWVRhVUhlVDNJaGFaOE10?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-06T16:06:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
   "stage": "announced",
   "stage_guessed": true,
   "inv": null,
@@ -4889,6 +5086,27 @@
    "employees"
   ],
   "confidence": 0.85
+ },
+ {
+  "id": "67ceb2fe9dfe",
+  "title": "​No Code of Conduct Breach in Family Firm’s Rs 436 Crore TVS Projects, Says Tata Sons",
+  "publisher": "The 420.in",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREVxVTZpeGNqbTJ0TDhlSkxISlVFemJYQjZoN3U2NmFwRnJTb3RMZnF1akNjRC13amNGMzQ0X3RCTzFLX1dHcXZWMV9kNFFOWThsU3h6bE5TU1VHM0lhSVR1T3hCYlBBbkwzX3c5bjhueURTVE4xcFc0WVd0WlVHTmlYNldfSGpUT0ZuQWhBUk1jVWpyOExzWTgwUHBWcXdJZ1FV?oc=5",
+  "published": "2026-12-01",
+  "collected": "2026-12-06T16:06:22Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 436,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "fd7ee08f86cf",

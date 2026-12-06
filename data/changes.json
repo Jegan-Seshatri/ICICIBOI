@@ -1,5 +1,31 @@
 [
  {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-06T16:06:06Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "882 Views",
+   "3.7k Views"
+  ],
+  "removed": [
+   "913 Views",
+   "3.8k Views"
+  ],
+  "fig_new": [
+   "3.7",
+   "882"
+  ],
+  "fig_old": [
+   "3.8",
+   "913"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "sbi-ca",
   "bank": "SBI",
   "name": "Compare current accounts",
