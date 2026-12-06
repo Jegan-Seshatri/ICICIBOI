@@ -1,119 +1,100 @@
+Trade Transaction | Trade Transactions for Importers and Exporters - ICICI Bank
 Trade Online
-Business Banking
-Trade Solutions
-Global Trade Services
-Empowering businesses with a seamless, secure, and fully digital trade ecosystem -Trade Online is a one-stop platform that simplifies your global and domestic trade transactions. With 24x7 accessibility, real-time tracking, and integration with your enterprise systems, manage all trade finance and foreign exchange operations from a single interface - anytime, anywhere. Trade Online brings together convenience, compliance, and control - enabling corporates to manage all trade finance transactions digitally, securely, and efficiently
-Read Less
-A comprehensive digital portal for all your Trade Finance needs
-Know more
-APPLY NOW
-SAVE
-BEST FOR
-One Portal-All Trade Needs
-SME and Emerging corporates
-Mid and Large corporates
-Government bodies
-Multi National and group entities
-Capital Market companies
-Key Features and Benefits
-Secure and Reliable Banking Access
-Advanced encryption and multi-factor authentication ensure every transaction is safe and protected.
-Quick and Hassle-Free Onboarding
-Register instantly at no cost and start transacting within minutes.
-Complete Trade Digitization
-Go paperless with end-to-end digital processing for trade transactions.
-Smart Dashboard and Insights
-Get a unified view of all transactions, reports, and analytics in one place.
-Anytime, Anywhere Transaction Management
-Initiate, approve, and track transactions 24x7 with real-time alerts.
-Automation and Scheduling Made Easy
-Automate routine payments with scheduling and repeat options.
-Streamlined & Seamless Integration
-Seamlessly integrate via ERP, H2H, and Trade APIs to reduce manual effort.
-Compliance and Transparency Built-In
-Ensure control with full audit trails and secure digital document storage.
-Products and Services
-Outward Remittances
-Digitize your global payments journey
-Instant debit advice & SWIFT copy download
-Real-time transaction status & beneficiary update
-Recall, Modify & resubmit transactions easily
-“Pay Again” for quick repeat payments
-Complete audit trail for every transaction
-Inward Settlement
-Key Highlights
-Instant inward settlements made easy
-Auto-intimation for all inward remittances
-Insta EEFC conversion & settlement (≤USD 5L)
-Smart IRM with customized reverse MIS
-Settle across accounts & varied purpose codes
-Real-time validation during bill lodgement
-Exports & Inland
-Simplify exporter/supplier journeys from start to realisation
-Insta Packing Credit for eligible exporters
-eLC: Digital LC records & instant updates
-Handle LC/collection docs end-to-end online with discounting facility available online
-Real-time export document tracking dashboard
-eDOCS for paperbased & paperless Bulk C2C bill lodgement
-Letter of Credit & Bills
-Manage LC lifecycle digitally and efficiently
-Online issuance & amendment of Import/Inland LC
-Preview docs & accept bills in just 3 clicks
-Insta Bill payments with detailed audit trails
-Import financing options available online
-Integrated Fx booking at initiation stage
-Bill of Entry Reconciliation (i‑BOE)
-Smart | Easy | Seamless
-Reconcile BOEs via portal, Excel, or API upload
-AI‑suggested auto‑match of BOE with payments
-Real-time tracking with complete audit trail
-Modify, recall & resubmit anytime seamlessly
-Flexible bulk or individual reconciliation option
-Bank Guarantees (BG)
-Digital BG management with total control
-e‑BG repository with downloadable MT760/767
-Set custom alerts for BG expiry intimations
-Capital Market BGs via smart templates
-Smart Assist for vetted text & clause selection
-Instant online copy & real-time tracking
-Capital Account
-Simplify capital transactions & compliance
-ODI/FDI settlements managed digitally online
-Digital routing for LO/BO/PO & AAC filings
-Real-time tracking with edit/modification option
-View & manage complete compliance records
-Full audit trail for every transaction update
-goto previous card
-goto next card
-FAQs
+Trade Services
+Capital Account transactions
+Solutions for Importers
+More
+Solutions for Exporters
+OPGSP
+Correspondent Bank Details
+Forex and Currency Risk Management
+Digital Solution
+Treasury Research Report
+Request Letter Formats
+Sample Trade Documents
+List of Trade Documents
+Want us to help you with anything?
+Request a Call back
+Transact online
+Apply Now
+Trade Transactions Online for Importers and Exporters
+Trade Online is a unique digital platform for importers and exporters for submitting trade transaction requests online. You can log in to Corporate Internet Banking (CIB) with your Corporate ID, User ID and Password and initiate trade transaction requests directly from your office or home.
+You also get a complete agile and real time dashboard which enables you to view status of all your trade transactions as well as summary and detail of key import and export bills outstanding
+Transact online & experience the difference
+Fast | Convenient | Safe | Paperless*
+SMS Trade to 5676766 Or
+Give a missed call on 92 0548 0548
+I agree that by clicking on 'Submit', I authorise ICICI Bank and its representatives to contact me by telephone, e-mail, using Short Messaging Service (SMS) with respect to products/ facilities hereby applied for.
+Request a Callback
+Features
+Trade Online’ s Salient Features
+Benefits
+Convenience with Trade Online
+Products
+Complete Array of transactions
+Process Flow
+4 step process for all your trade transactions
+Salient Features of Trade Online
+Safe & Secure channel with robust authentication process
+Dashboard of stage-wise pending transactions
+Intimation to beneficiary on payment
+Auto-generation of regulatory documents
+Prefilled templates for same beneficiaries for transactions of repetitive nature
+Calendar for scheduling future payments
+KNOW MORE
+Trade Online offers you the convenience to transact from the comfort of your office:
+No Setup cost
+Faster turnaround time (“TAT”)
+Transact paperless*
+Audit trail of documents
+Import Solutions
+Cross-border Remittances – Import & Non-Import
+BOE Regularization
+Letter of Credit
+Import Collection Bills
+Export Solutions
+Inward Remittance settlement
+Export Bill Regularization
+Export Credit – EPC/PCFC
+Bank Guarantee
+Export Collection Bills
+Transact in 4 simple Steps:
+Login to Corporate Internet Banking
+Select transaction and fill required details
+Upload relevant documents, if any
+Submit the transaction to bank for processing
+Know more about Trade Online
+Trade Online FAQs
+Expand All
+Close All
+Benefits of doing trade with ICICI Bank?
+With ICICI Bank you can transact almost all your export Import transactions digitally and with our round the clock transaction processing you can be assured of faster turnaround time. Through our one view portal you can get real time status of your transactions plus a complete overview of your export and import outstanding in a single dashboard. Our dedicated team of relationship mangers is always there to assist you in all your banking requirements. We also offer a tailor made current account which is ideal for both cross border and domestic business in multiple variants with choice to maintain monthly average balance or monthly trade throughput.
+How do I open the trade account with ICICI Bank and Whom to contact?
+To open a Trade account with ICICI Bank you can visit to any of the nearest branch of ICICI Bank or you can SMS TRADE to 5676766 or submit your details on our website and we will get in touch with you.
+What benefits do I get with the trade account with ICICI Bank?
+We offer a tailor made current account which is ideal for both cross border and domestic business in multiple variants with choice to maintain monthly average balance or monthly trade throughput. Get preferential pricing for Cash management solutions, Locker charges, Auto loans and personal accident insurance at the time of account opening
+3 variants of ONE GLOBE TRADE ACCOUNT as per your need
+Trade Basic (MTP 5,000 USD equivalent Rs 50,000 MAB)
+Trade Gold (MTP 20,000 USD equivalent Rs 1,00,000 MAB)
+Trade Platinum (MTP 80,000 USD equivalent Rs 5,00,000 MAB)
+You also get digital alerts such as:
+E-Advices
+E- Swift
+Trade Alerts
+E-Mail statements
 How will Trade Online benefit me?
-Trade Online helps you manage all your trade transactions digitally through a single secure portal. It enables you to initiate, approve and track your trade finance requests online with real-time status updates, reducing paperwork and branch visits. You gain faster turnaround, better visibility of your exposures and due dates, and stronger control through complete digital records and audit trails.
-How can I access the Trade Online Platform?
-You can access Trade Online by just logging in to your corporate Internet banking account using your CIB corporate ID, user ID and password. The Trade Online option will be enabled on completion of the registration process with the Bank.
+Transactions can be submitted anytime and anywhere without any additional setup cost with lesser turnaround time. With facility to save standard templates, you can also process transactions of a repetitive nature and view all transactions on a comprehensive dashboard with a facility of alerts & notifications.
+What is the registration process to avail Trade Online facility of ICICI Bank?
+In case you have a Trade Finance facility with the Bank, you can fill up the Trade Online request letter and provide the supporting documents like Board Resolution or Partnership Mandate to your Relationship Manager. Once activated you will receive CIB user ID details and password to login.
+How can I Access Trade Online Platform?
+You can access Trade Online by just logging in to your corporate Internet banking account using your CIB corporate id, user id and password. The Trade Online option will be enabled on completion of the registration process with the Bank.
 Do I need to submit documents to the branch for transactions done on Trade online?
-No need to submit physical documents in case the transaction is initiated through an online platform; however, documents may be required to be submitted in case required by any regulator.
-What is the registration process to avail the Trade Online facility of ICICI Bank?
-For customers availing CIB access with Self-Authorization access can directly onboard on to Trade Online.
-For customers availing CIB access with maker and checker access, can submit TradeOnline onboarding request digitally
-Login to Corporate Internet Banking > Trade > Activate Trade Online – Fill in the details
-In addition to the above options corporate customers can fill up the Trade Online request letter and provide the supporting documents like Board Resolution or Partnership Mandate to your Relationship Manager. Once activated, you will welcome mailer from ICICI Bank.
-Is there a fee for availing Trade Online?
+No need to submit physical documents in case transaction is initiated through online platform, however documents may be required to be submitted in case of required by any regulator.
+I don’t have ICICI Bank Corporate Internet Banking facility, what should I do?
+To avail ICICI Bank Corporate Banking facility, reach out to your Relationship Manager or visit your nearest branch to sign up for Corporate Internet Banking.
+Is there a fee for this facility?
 No fee is charged for availing this facility.
-Can I onboard in to Trade Online digitally?
-Yes, if a corporate user is maintaining a self-authorization role on CIB i.e., only Maker without any checker, such users can onboard real time on to Trade Online.
-If Corporate wants to replicate same workflow(maker & checker) as CIB then user need to follow the steps below:
-Login to CIB -> Click on Trade -> Activate Trade Online-> Select the workflow and users-> Click on Submit (onboarding request is submitted digitally)
-Can I have multiple workflows on Trade Online for transaction authorization?
-Yes, users can have multiple workflows on Trade Online. Please contact our nearest branch for more details.
-Trade Online Activation Journey
-Login to Corporate Internet Banking (CIB)
-Go to Trade
-Activate Trade Online
-Select Account Number
-Select Workflow
-Enter OTP
-Submit request.
-close disclaimer modal
-Disclaimer
-STAY ON THIS SITE
-PROCEED
+Have any other query?
+You can always reach out to us at the following contact points:
+Visiting your nearest ICICI Bank branch
+Contact your Relationship Manager
