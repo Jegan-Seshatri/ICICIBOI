@@ -1,5 +1,26 @@
 [
  {
+  "id": "18b4d848e562",
+  "title": "Aborted Messi Kerala visit: Crime Branch tells HC former sports minister bypassed tender norms",
+  "publisher": "The Statesman",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ2VfcWVXNldCR3RJUWlwS1ZwdXZYS0VzU3FFMEdKNER0VS1RNUVVQVk2VXBpSDNvTXRWRUtEa2JPVWNEZDBKaXFlNUxodGwwZlBBT1hPUmZKcGpaREtpQ1FZa0p2eU8wdkZkcFRJZ0czckNiRm5ocjh0NWkwd2JtQnhGaVJBSkJNSlJKYmtlR1RjR29HLU9Ja3hsWU95ell0bWl6c0d3aEM5ZWlSQXJTNmJoRW1pdEtRcE8xaTljbV9BUW5wOGhSbU5FdjJld2EzQUk4eFQ1eEZ2WDdY0gHiAUFVX3lxTE5KOENlQzUtdVBWeHFERnY2UFF1OVJUcTVTdDVDOWl3ckF0ZkZiVUhQWV84MlZOREk4Wng1dTAxalZ0WXhjU1pjbldXX3ZfWkV2YThTMVMzZlNTQkJjNXdkTVhSOHJ0MksyVm91T0ItQzJxTnVYVkRWcEZZdVplLUlMR0c1Z295NkhVUHdFb3dURWNpNE9tMnZRd2hlNHVpU1FDbTd3aXdzNkxsN3hqY05nU2ZPQzlGZzEyUWt5RmYtUG5oVzB2Z2w5WGVTYmdaenRXMC1pQTgxVUxmM21RQTNqYkE?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-06T22:07:40Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "a2e6b3b62303",
   "title": "Despite drop in cases, investment scams bleed Karnataka of Rs 2,623 crore in past two years; 5 cases in B",
   "publisher": "The Times of India",
@@ -433,7 +454,8 @@
   "also": [
    "The Hawk",
    "India News Network",
-   "Sahi"
+   "Sahi",
+   "Ommcom News"
   ]
  },
  {
@@ -763,6 +785,28 @@
    "employees"
   ],
   "confidence": 0.5
+ },
+ {
+  "id": "05f4ddcd46c1",
+  "title": "Sumitomo plans to develop 100-acre industrial park in Karnataka",
+  "publisher": "BigInfo.in",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMHNpME9JQXVaRWhMQUw4MGZHanpRUk9lWUxQMS0tTExzRjFTNVdOVGlmS2JiSnZDcWstZlVjT2pVQlU0UGlsbjdRWS03U1E3eU1VN1daNXVHb3dkLUpuX3NVZ1R0LU5OUXFRWVhnYmdHVTBSWVo4bXZNUHlIbjZ0Qmd2Y2V4STNOX2cwSWRwWXE4dC1UUXVTcGhTWHZVZHVLdnhudVdiLXA?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-06T22:07:30Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.8
  },
  {
   "id": "e6dd49059839",
@@ -1628,7 +1672,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "BigInfo.in"
+  ]
  },
  {
   "id": "6e0c043b4e24",
@@ -3394,6 +3441,28 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "6c2172ab4575",
+  "title": "L&T Wins Major EPC Contract for Bengaluru Airport Terminal 2 Phase II",
+  "publisher": "News on Projects",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcW8tZm9iejZKaVlFSnFGUmtZOFlxclVXUVZzNEdzUERjM1BMODBXZnptSDN6XzI5Q1MyTHY5cFQtd1JtWGYxSm93TmhRYzdkSFI4eGFMRko4LUZZREM5eTZacWZqZE9ZQjJfRk03cktTX01FcDlUX25iSkxiMzdYUVpUNE0zS0dqdnFncWdZY1dBZVRGM05oTXQ2TE95X2twOW54MGMtWQ?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-06T22:07:40Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.8
  },
  {
   "id": "d30ad55d90ed",
@@ -5263,6 +5332,29 @@
   "confidence": 0.85
  },
  {
+  "id": "0da5829ed699",
+  "title": "CIAL plans to develop IT Park, GCC",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUl9TNUtodEcwdXAxaElDQ1dfSkZZZGpuYVR1a2FKZExGWE5qYy10YjVxMUpSWlpaWFRIaHMtanBlTWNUY1p6NF9Lb2xIX21UbUFqM2c2RlZ1dFFXSlNlUllaUEkyQ3ozNnpvX3A0RjNTdlpYM3dYNFlBTm9CTFlFenJkSUpnTWpPWGpIcVZpM1VUUXlfWVBpYVZ4ZmRaZmFt0gGnAUFVX3lxTE5Yb1hKZHR2d0N3eW5QeGNyX2lvcl9mUFZIUW5TWjlaRU00V2NXNTItMTczMjBoYnN3U1N2dzVVaHRRN3VpVFBnbjdLNC1idllWTFBNVko1dy14SUY0X2RPWGpvQnNIeC1PS2diM0cybWpPdkRYQllLbmhNajA0VnRhYkx1NWdHV1ozeW5ucVpabXJXMWJ1eFB5T01kN1NhUmlRcm8zQjU0?oc=5",
+  "published": "2026-12-01",
+  "collected": "2026-12-06T22:07:33Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Data centres and IT",
+  "levers": [
+   "employees",
+   "project",
+   "contractors",
+   "vendors"
+  ],
+  "confidence": 0.6
+ },
+ {
   "id": "67ceb2fe9dfe",
   "title": "​No Code of Conduct Breach in Family Firm’s Rs 436 Crore TVS Projects, Says Tata Sons",
   "publisher": "The 420.in",
@@ -5833,7 +5925,8 @@
   "also": [
    "Lokmat Times",
    "The Tribune",
-   "Dailyhunt"
+   "Dailyhunt",
+   "Big News Network.com"
   ]
  },
  {
@@ -6306,7 +6399,11 @@
    "project",
    "employees"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "ET HealthWorld",
+   "ET Manufacturing"
+  ]
  },
  {
   "id": "3886cc6bc67d",
