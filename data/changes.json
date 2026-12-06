@@ -4,6 +4,28 @@
   "bank": "Axis",
   "name": "Current account variants",
   "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-06T04:20:54Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "1.2k Views"
+  ],
+  "removed": [
+   "1.1k Views"
+  ],
+  "fig_new": [
+   "1.2"
+  ],
+  "fig_old": [
+   "1.1"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
   "detected": "2026-12-05T22:05:03Z",
   "kind": "changed",
   "severity": "pricing or limits",
