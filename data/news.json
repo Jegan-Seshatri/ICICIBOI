@@ -1,5 +1,47 @@
 [
  {
+  "id": "a52aa8ff6248",
+  "title": "From AI To Welfare, Telangana Sets Stage For Mega Investment Summit, eyes investments beyond ₹5.75L cr",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSkgtc3JGWDZMcTlRX0hxVUJsWDVHTW44bjZRdFRqcngyNjBvSW5yY2ZlLU1PanNfSWM1LXItcjZaXzBlNzN2SXRENHE2eGNoSGswa01vQnBlMk1lQ1NzZDl2QXlDYXBCekhFX3pJelNfWXlrTVU0OXN3YXdRUkkzdF9hZ3h5am5rU0Z3UFJzXzFpZE9rZWpDR2NCSWZDRnlKMDh3ZmhWcDJxWERWVHZILTh2RGI4YlJSeVYyMk9fS05rbGJXRlhGX3ZXX0hjb0lqZEtrRVJJMHBFVmFweWIydHRnYkI0aVFLZE1MRDdzOUJLYTBGNDBqOFBnNVpMNUZHSDhjR3F0TdIBjAJBVV95cUxNcEh4cTNPMXpTaDlacW5GYmFSSW9MZDd1OXotalJqSjBZb3E3VVhta2VJSW52MFREQUFaVUI0U0hUQllVTThGREVKLTRQbFpneVJiUmlCTnFtUl9DejROd2M0aHozU3dTQmZMNVRaamVBSmpZQWppSWpMN01Bb0NsTzhISENGaDgwNUN0Z2xub0FFbnF6UWpMQkxuaHAwY0F6ZjNmMFVwRHJSX2xxWUpFMTE4YWpvWnNzV19KSEVUTEVIeklaZXlobWs2Z1czS3FEd2dYLVM0YnR3MWVLVHZTd0o1YXpoeXNyMFU5ODBRcG1xOGpQUFNKNE1ydm50eDFRTHFTejlzYUtjcFJi?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-06T01:36:12Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "81a10c45915d",
+  "title": "Coal India Bids Zero Incentive in ₹7,280 Crore Rare Earth Magnet Scheme",
+  "publisher": "Industry Odisha",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYU8zU1R3N2xaRV9FaHFMaFJMZk16TjRWM01zX0VxSFBjcm5iZjZYU3VGTzROa1c1SHNrUzBBTHNJYi1jcVEyQmtnd0xNYm5STU9UcC1PT2pLaDVnZThZaHlDajJqaGd5ci1Jc04wTTM0dFdYZ3lCamx2NnNMbDN2LTVYZFhMNFJFYWpCWnN4bVM5UjF4MDlOLXN1cElxSi1PWjVLNmxpT0lmSG5kaDI0?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-06T01:36:09Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 7280,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "a3811a0b96aa",
   "title": "Telangana High Court Orders CBI Probe Into Rs 500 Crore SBI Loan for Semiconductor Project",
   "publisher": "The 420.in",
@@ -41,7 +83,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "The Hawk"
+  ]
  },
  {
   "id": "e88b8760d4f6",
