@@ -1,5 +1,110 @@
 [
  {
+  "id": "89cc9c0db9c5",
+  "title": "Pallivasal expansion project took 27 years, cost nearly four times estimate; KSEB forms probe panel",
+  "publisher": "Onmanorama",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUtJbnZCcmNBY1RKYnBUdVh0Mmk4Rm0xQlJiOVR3dDU1Z2RONFdzZVVLNDZfRXRDME0ydENOY2pDWmlDXzRUSWpMY2FjdVN5a0Y0c2ZqQ3hqT0JWeG50bTBadHZMV0NkVEdYRHlIdHhrbGlxeGN4QlVyM3BaTFFiWmZERFlxODd0YTlwYXVUUmJ5elJQcWpVcGxNakJzb0YzMFpTX1R3?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T01:43:43Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "790ac794c23f",
+  "title": "Telangana guns for ₹6.3 lakh crore investments with 13 new policies in 2027-31",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMHFXWTFuS29VaHFFQzUxaGJVTnM5U0hSNHFCdGdPejhGaXo2eVBTd1ZobGh0QXpFcWVwTGlPSmo3TmZBdUFqZm50SHhnVXlXcGNFWWJlMU5RUmdMOXpMM1N6WWdWbzRveUxfaWM4V2NSUjZCWkxUWHZJdUtEYkd1bmR4bGlFSEJmSnUwc2UwbUd0dk1BTWg5eHc0M1dqNXNyeTV2X0ZQU1ZvWlhVd3A0ek5NQ0lPNllWamFNZm5pS0NyMWNxa2pIZjM2Tm5IRm85MlNBTEVUMW1NZUNfaUktN1hjdUwwZ1gwUGfSAe8BQVVfeXFMUFZwSFlRUFZBWEtKRUg0REd4enU0NTZBQVFoNEt0OGJCd2VaSW8wN21fUUZPMWZrWHg1bWs5Ry1HeW9xVDFBUW9FTkFFNTVUYVF0RHhxY3Q1VDYzdzZkRWY4UW4zdUdWX19CM3Zja1ZkLTF4dDUzN3hMRWJ6TlRTTkxPNUEzUjQxVXd3dFNYVTdONjNNcl9VSE9GVVFhbDAxSV93Y2RXZG9xUUY3emlwVTZSMU8tWWY0NXNzZTUtM2hkSTkxQWhOaE5Ob3lseEtrOXRFQ2lUVXFpQ1ozdGpuMy1WVW9jaFpuS1hSTVZnX0U?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T01:43:32Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 630000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "61cf99f4ec59",
+  "title": "Neuland Laboratories Receives ₹149.47 Crore Capital Subsidy Approval For Kakinada Plant",
+  "publisher": "Sahi",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeVJMei0zREhTTzdSdHdmd2xCdjBZMWhpMzRuMFhrTnlYdW9hUWJKQk5tX2xuelVwbDMyRVFDaFdJV0FwTDlQWjY4RnVaaHNvenZUQXNmSHB4WlQ3VXNYR1l4bktTWm40RXVJT0xBMldmUDhTdGFsaE4zR1NrUmxGM3VfRlZfWjZYUDBnZGwxckxzVmJmVy13TnhRcERIblJqNXdaVEt6TkJqZjU1a21CRmFR?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T01:43:28Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Kakinada",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 149,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "f16f57a1bb97",
+  "title": "Keralam govt to set up PMU for ₹10,000 crore maritime project",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUnJoTjJwdS1yVllpaGpva0pGb0x1clNHMFBzUS1DQWc0T05MS2lYQWlJVWFoM0hzMEFZbW41UE5HREYwcERmNUJYcVNfM2djaEpmTXdZNmlnMXlEOUlfeFcyeHNBUU90TlRHUHpWaXBBaWVlZmhvemhHemh2bGdBOVVfMTBpVWRuekZKbFJueXFZaUQyN2g2X3hTMzJnMzlaTkx6a2lIbVh4ZF9sWGVtVUtBUnpZb3QzSXlNTjFyU0E3VUVOVG1rbzVaZW5tM1p5aGNUQktFRDJPNHgtNHfSAeMBQVVfeXFMTVRQYWhmeEplMFRTTEhzS0l5T2JBZnVlakEwTzRfWTh4eFExaWc0NHdTUzMxajhpaDlCdHlsRjZQU2JLYTJGTHZkVExQRUIzcndyQ2FzRmtGcll3NG5qU0ZuTF83bEczRUJpeWJUWjhVcjdVTGlSZm1uZ1N1blpYNXAzTTFDRWk5YWVMaXUwRThfUWQzQmVjUHBaQnRHNkZralBKelFtemFKd2dnRmRJckdOd3pZdHNieFVucEVCV0NTcERIbTlVY3gyb3c0amtfUFZRWlp5bjREM0Q3SjdWalVQaFU?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-07T01:43:43Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 10000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "676c8e28040e",
+  "title": "Stage set for Invest Telangana Global Summit",
+  "publisher": "The Hans India",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUJOTVlNbDAyZEcxWUdSOGwtSFdlSVBQajNxSnZuck96MHRCMmh4RFMzRWdOVVktdkhzWUh6SGtHTU5iVFMtSUl5TnNkMWtvb2lTVGhFMnYzdkEzc1JySHhNcWFFdlVPQklYQXJVajU1WnFYV3ZnTnNlNXhfd2huT1JlMEctNFFBeVFRbXN3Um5ySWVPZmZ2R3V2RUtPNDBtNkhtc2dJSzVBblnSAasBQVVfeXFMTTVCTk1ZTWwwMmRHMVlHUjhsLUhXZUlQUGozcUp2bnJPejB0QjJoeERTM0VnTlVZLXZIc1lIekhrR01OYlRTLUlJeU5zZDFrb29pU1RoRTJ2M3ZBM3NSckh4TXFhRXZVT0JJWEFyVWo1NVpxWFd2Z05zZTV4X3dobk9SZTBHLTRRQXlRUW1zd1JuckllT2Zmdkd1dkVLTzQwbTZIbXNnSUs1QW5Z?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-07T01:43:32Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "18b4d848e562",
   "title": "Aborted Messi Kerala visit: Crime Branch tells HC former sports minister bypassed tender norms",
   "publisher": "The Statesman",
@@ -785,6 +890,27 @@
    "employees"
   ],
   "confidence": 0.5
+ },
+ {
+  "id": "8d34d916e010",
+  "title": "KEC International bags orders worth over Rs 1,400 crore",
+  "publisher": "BigInfo.in",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOek1tMmpXVW1kRWlFeGFTMl9Hcm4tRGtQbGNoaUpXeFdPQVVtWFJ3cmUwTnZFczEzSjV4N0h1YnFBZEN0LXJRNGFCRi1zXy0zX0cwdjVrWFliajZmZVkzd3dyRERGOHd1ZTZJTUJFZmE0NnJhaW41NGNqa0hjMVpvSHljbGpzRVNLUEhvVkM5cFVkRzRFbFZ6ZGVWb2xXUQ?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-07T01:43:39Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": 1400,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "05f4ddcd46c1",
@@ -3441,6 +3567,28 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "bc4f3a85241a",
+  "title": "Madhucon arm may bag four laning of highway stretch in Andhra Pradesh",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUzlxc1piNm02ZjRzeXJfekhqVU5oalpiajF0ajFHOFdwVVRHT3RfZ1FBNWpNWlozVzVoX2RuUXNQVHlpT2RLQ0xrREw3ajhiRkxFUUhHMFluVjVfNWpPbnhNTkljZGVHbTZqLUgtcGdIUGUzWjZpSmRLS3VxT1VZN0Jvam1JZF9ZSHZzSzVzNkJ2UlROTVFSNDhxWGRPeU1CMFlfQUV6Q2J5QVU?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-07T01:43:28Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "6c2172ab4575",
@@ -6377,6 +6525,30 @@
    "contractors",
    "vendors",
    "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "8a274675435e",
+  "title": "Stocks to Watch Today, Nov 30: BPCL’s ₹1.27 Lakh Crore Bet, Tata Steel, LIC and ITC Hotels in Focus",
+  "publisher": "NiftyTrader",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZVY2VFEyZ2N6Y1lnaWN5bXVZTjZGQUxBbHhkWmM2b3k1bjNDQXdqcUllenF5VjJfSkpqVlJzdnctS250eWtrT3hXdkNncnZiZXNDXzQ3a3BKSVV2RmFzbVU5QWU1WU55M2NHRUlmQXNscnNsX1R5Q3EwN0l5QUVaYUpZQlQ?oc=5",
+  "published": "2026-11-30",
+  "collected": "2026-12-07T01:43:28Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 127000,
+  "usd": null,
+  "sector": "Steel and metals",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade",
+   "employees"
   ],
   "confidence": 0.65
  },
