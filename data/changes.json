@@ -1,5 +1,47 @@
 [
  {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-07T10:40:36Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "915 Views",
+   "3.8k Views"
+  ],
+  "removed": [
+   "882 Views",
+   "3.7k Views"
+  ],
+  "fig_new": [
+   "3.8",
+   "915"
+  ],
+  "fig_old": [
+   "3.7",
+   "882"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "hdfc-cms",
+  "bank": "HDFC",
+  "name": "MSME payments and collections",
+  "url": "https://www.hdfc.bank.in/msme-banking/payments-and-collections",
+  "detected": "2026-12-07T10:40:33Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [],
+  "removed": [
+   "SME Payments Solutions For Business, B2B & Small Merchants | HDFC Bank"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
   "source": "sbi-ca",
   "bank": "SBI",
   "name": "Compare current accounts",
