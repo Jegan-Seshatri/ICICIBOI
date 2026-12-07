@@ -4,6 +4,63 @@
   "bank": "SBI",
   "name": "Compare current accounts",
   "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
+  "detected": "2026-12-07T22:23:26Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "removed": [
+   "Limited Time Offers - Unlimited Joy",
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-07T22:23:24Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "883 Views"
+  ],
+  "removed": [
+   "915 Views"
+  ],
+  "fig_new": [
+   "883"
+  ],
+  "fig_old": [
+   "915"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "hdfc-elite",
+  "bank": "HDFC",
+  "name": "Biz Elite+ account",
+  "url": "https://hdfc.bank.in/current-accounts/biz-elite-account",
+  "detected": "2026-12-07T22:23:23Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [
+   "Biz Elite Account"
+  ],
+  "removed": [],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "sbi-ca",
+  "bank": "SBI",
+  "name": "Compare current accounts",
+  "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
   "detected": "2026-12-07T16:31:12Z",
   "kind": "changed",
   "severity": "wording",
