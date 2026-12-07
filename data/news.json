@@ -1,5 +1,498 @@
 [
  {
+  "id": "fff3bfe09d3d",
+  "title": "CSL Signs MoU with Kerala Government to Become Anchor Industry Partner Under PM-SETU Scheme",
+  "publisher": "Indian Masterminds",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnc1dGYwQzlDdTF2OUZRUTRNR29XSHIxMk9SSDhQdGY0LWc5ZVRrM004RllaS0NJdVllTS1GWlJ6Q0xRdWNRY3ZwWEZqMGhLOWd0bmxyR1hka2VBSVI0Z2VGaWI4R0RLZjNseVM0SV9CTElhUjlGVW5WUnFuN1U2THZHSGhjSllGQlNmR0RMcTM4T0NFbnpqYmNVYmNDbmV4Z2ZZeE41czdWN3c?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:44Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65,
+  "also": [
+   "PSU Connect"
+  ]
+ },
+ {
+  "id": "323978718c61",
+  "title": "Lalithaa Jewellery Mart inaugurates 69th showroom in Hubballi, Karnataka & 70th showroom in Belagavi, Karnataka",
+  "publisher": "Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4yVllBdzJzcTM0Wll1RFpPcGt3Qk1nWExNMkdMMDNZRXlYNndiNkdoOG5zTUJ6LWdmNzhV?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:41Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Dharwad",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "536870df55e8",
+  "title": "Invest Telangana Global Summit begins with investment proposals worth ₹1.35 lakh crore",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkZBN0RiM1RmSnE3V0xXM0dNcThhdTc5R1JhTmRtWlp0aVBGb1MyM3NESmhjdDd6c3ktMS13dGRUTzJ1RFMwZXZvX0RxZWoyZHYySXYyNFR2RFVSUUd2UnJzRHpkTFFnM25hb0g3QTdFczFsRGktZWVOd0ZwMkExbWdVRG4zZk42TDI5clE4NGsxMzlpU0g4Z2tyVmc0ODQ2OVJwc3VfbElnSF9GN25kVlAyV0ZOU3llZWNGOTVlOFJvYUNZdDFiSmNrYm9zTjFGM1E4ZzFvMGt0ekkwM1BFQk1CSVkzRUpt0gHvAUFVX3lxTE5iNl9BOGZIMmtQSTF0UEVkZUF4VXI5M1JvYjVFQXdueld3T3JrbzBtSXRodlVnYUNGQjBzYzB5Qll1ejhnQVhtQUZ0RHg3QmRVREJsMFlNcGRfZ0RKV1ZHS3R2UGppTUhKSHFUc1R1RU1YOWJwb3UzV2lod1Y5azFLaG1ySEdFZlZyVkI4d29pUzlwTWszWXI4ckZYY0x6d2hfWm1YVmQ5LVBDRF9FUTlHRW1jeldfWGlBMkJkdmphamNiZm5TQlh6V3FyYXVGdGNoZUhVMGZyQS1NcWVVTXZRcFRMaUJjVzZIT21vSlpV?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 135000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7,
+  "also": [
+   "ANI News",
+   "Munsif News 24x7"
+  ]
+ },
+ {
+  "id": "18201b56743f",
+  "title": "Telangana targets Rs 10,000 crore investment, 90,000 jobs under new textile policy",
+  "publisher": "Hyderabad Mail",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QT1VRWHVDajVCc2hrZW5GenRrOHV6Yk5nM19qZlZRVW5uY1BtaG5MS2FCbkhVLWxiYW5kQ2VkbC1CeVZSMWlNeDI5QnRpSXBMeW5ScHBDX05sbE9Od2tnUG9DamZEeFBUTDJIUmhGdWZNMWczZkRieEp3cw?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 10000,
+  "usd": null,
+  "sector": "Textiles and apparel",
+  "levers": [
+   "msme",
+   "trade",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "ae25dd9fad69",
+  "title": "Telangana targets Rs 50,000 crore investment, 3 lakh jobs under proposed ICT policy",
+  "publisher": "Hyderabad Mail",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxdUpGYWhGVUN5TmRQUWF3Q2x3aTJwMU5oaGE4cUN3UEhJeEhSZEswVlJYSXU1OVJrNkJibzk5M3ZaRDJfRmlQSGZqeUlVcWtjMjFCSEo4NVFYTmpXN296RE8waXUxelpiTndoRjI3X1NVdmhja2RwTFk2dndVQQ?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 50000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "5cf37bf497d9",
+  "title": "MEIL Group signs Rs 27 100-crore investment pacts with Telangana eyes 19 000 jobs",
+  "publisher": "The Week",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEVsYjUzdmx3WERxR05EYmlsd2dkYzUwM09MWHg3eGw4UlBZZ1Q0OEhzTHN0amd6aTB5NzZSQVlibEtUWE1hdC10X2I2WmxmYVlWMjRIQXcyRzhlcEo1UWVzWVlYcnZhOHhEN201RUw5MXpBWVBwLTlEdkNtZ05oV1hTcTR0S2poeWFycmFJaVlxVE1vai00Q1lBd0hGamRGcXV6bDJNQnNYdXBmQzg3MVcyZ1F3WWhGQTFCVjhuVlczM0pVZUFwcXVHNzZHY2J6Zl90UE9WS1RkZ9IB3wFBVV95cUxNOWdLVVNocmtvZThGQ2g3bUkzN25BWUQ5a0h3b3RMYkhsZjdrSl8yM1BNNTBxc3c0WEtZUTVZRV9kMExzNHFPSW9udFlxdDAwOXpjR3gxTV9FSFBSZVlwY1JhOHRzNjBVZGtsaVNRMWVqNXYxNXdudWFsNGdXUXg4REs0dXljSFNibUpyX2RuTnpkN04xZTJLNHZzYWVmemNLUTVBckNxZWNEMk82VHBNMEtaanFEeTJ6UF9qMllacW5RTUtTbmd0M0xMRDhiUGMtam1mUThfOXJhM3MxM0J3?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "ed16fc0beb89",
+  "title": "Telangana targets Rs 50,000 crore investment, 10,000 jobs under Aerospace, UAV and Defence Policy",
+  "publisher": "Hyderabad Mail",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTW9uZmdnQzlXblZfTm00c3d4cmZzSXkzcW45Y3RzM2NwMmVGeFFtMWpydURZNENrOVRqUXdsTXRyUXVEWHNKbE02eG5oQ21pTmhMSjdjMzIwSU5PWmlhX29kODNBaTFPLWhER3cyb2ZYbVkzTVdXQkVkWE14TnZCQnFmakViSllEV0dLNUFNc2E4SW1wODRRc2ZjV2s?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 50000,
+  "usd": null,
+  "sector": "Aerospace and defence",
+  "levers": [
+   "project",
+   "trade",
+   "employees",
+   "vendors"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "7c66ad12a547",
+  "title": "MEIL inks ₹27,100 crore deals in Telangana, eyes creation of 19,000 jobs",
+  "publisher": "Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdW1IVUhPWGJ6aUx0UWxHMGtsTE50WkxhU1VENmFsWnpTSW45S0ZjSTFzalo0RUhqWjJEVXJ4ZG40NW5TVHhUd19hdG52djlPQjlxRUZwcTVJUmFhY1hEQTNHOUMza0NwUWZZVnM2N21xTmNaQk5WY0RwTFBwcE44emRaZHVwR01sdnFtdVlUVkwtc1N2eXdCNFFsdUJhQjNXbDZTNzZZMzRCUlB2ZllSeHBkQ19PVDFHS293clVMY2JMMmtuV3ZiLWdHc0IyZkV3b0FVdEt30gHbAUFVX3lxTE1wZ2YtY0hfN0U0SDZ1RHA0RXVDdUdOejVETWw1VmxiTVlYeVNlV1p4TU9YLWwwemVkVkpwbTl2U1BfS0QxLXpweEtKbVhaaGNBWGtibVUybFRHMHFqcHV3X20wT09BR1lKRHU2VURqNHlXa3lLSjVVdlpFR1JkT04tZmR5V29CXzFOWFZ5NXhzNXdjSUpFVnlremNCc3ZRU0Z2SE9iYkZDYWFnZWFQc21UUFRBSG1TaWZjYnQwbWc3V29fUkhMWFJ5U1VGSGRvNHdsRkg2OURxZ0EyNA?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 27100,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "72df11c5b084",
+  "title": "Telangana Global Summit 2026 Opens with ₹1.35 Lakh Crs. Investment Proposals, Sets Stage for Viksit Bharat",
+  "publisher": "thenewsmanofindia.com",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaDZmY2s2M0NSUkRPOG1ad0k0YUdXMzVhMGw5UFVPOHRlSTA5X0dGSm9wb2VtWEMzbWZ2Ukd0bjQ0enhRR1dZZFlQS05ua0lOTXEwdjJXZ1FITUhKcEFsSnB6Z1BBSzY4cm9jQ3k5MmVBWjgyU0tURnFYTmRZNnE2cXI2ODNOb0JxS3p4TnBtZW40ajA3SWc3YWZLOU5rbEpLRXU0Sm01c2ZVS1NRSFdabEpSLWY3bnUxcXBNcld1VkJIRHlwd1lTNGg4NWZQVXQ2eVZoTngyZVozc0k?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "64c2f97b54aa",
+  "title": "MEIL Group signs MoUs worth ₹27,000 crore at Telangana summit",
+  "publisher": "Hyderabad Mail",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3JGNmg0SEJNQnZoNTdlN2tiWHNCOGhHVWJFWDNFY0E0NnBtWC1oNDlwa1M0T3JEZko1V1JhSXcyWXVCRGc3cTdQU0ZVZGtpY3p6c3BqdlZVcWVfeFliaDRWUUxJM19fNVYtSDhOU0tzZXIzY3ZIeVJiQmNrZG9nZWVxajRoQ3ozT3dLNFdpVEJaRmc?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 27000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "beda47d3edcb",
+  "title": "Uttam unveils ₹10,000 crore plan to tackle El Niño threat in Telangana",
+  "publisher": "Hyderabad Mail",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOUpBMXRsTVBCVWFqR1BVZmgza2s2TFpzOEhuM0VzTVBzYlRmQzJXSTRYNzd3cURaRWgzMG4tRzduS053OS1YY2FYTHRINmdkeS1nQkRqa0ozUzdyb1lldUZtdEppd1JnZmRERkZUNWF1Sm1KWjFJVHhBM0dHSnl0SnZfRDlPUQ?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 10000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "4e61b0e68d81",
+  "title": "Telangana investment deals bring ₹27,100 crore MEIL plan",
+  "publisher": "urbanacres.in",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KRGxxZ0FTSVMxOGJvV0JaaS1zUmFnakZOODI1dkd3VmZkYU02UjZ3aFNpS251ZlBNbXBCWVBhMWoybEhFVjhJVFdoUXJzQjRCVXBUNmFPaTJKczc4MW54VHdXQ3QycEliMlMzemRLeC02b1NQbjhBMDhR?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 27100,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "fa2d32ec4534",
+  "title": "Invest Telangana Global Summit 2026 Kicks Off With ₹1.35 Lakh Crore Investment Deals",
+  "publisher": "Telangana Tribune",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTVfMUV1SkJMX1VXaTVZeFpKcTNIejU5aldMbWZNYUlJb09WRlhabVJqWFA0ZDU2d05jZ2ZRbjRaN2R6dTJvSHkyWTA2S1NWV2Y2ZHJhX29PYmpEQ0FxdFJKelBLWi1mSzQtdi1nb2lGVm1INzdpWXRlVkg0ck9GamZmS1o5VUY0QmtvVWpLOGtlYXVpX1A1TEU1UHZSbHdoUVppSTdDMGJOQUUyMkRtMVV1aUtuNzVRTW16eFFXbFMzYTVV?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 135000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "5a4f0faa7f10",
+  "title": "MEIL Group commits Rs 27,100 crore across four initiatives at Invest Telangana Summit",
+  "publisher": "India's News.Net",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNanBLMDFzZjIyZHlrbDI4NmZ5Tm1vTWdCcWJnUEtkY3J3OEktTExKWHlWUVZpWDZha3A1Qzh5N1lJZ2pvd2ZtSUczcDQxaF8zOHE0QXFyb2RPNTRRYUhMNUZHd0xvdjFZRnM3ek1GcVFJV0dvSlhsc2VDUWVEb3dScUNJZm1ZZTRtdGlrTld4VG1UNTZOdjc3SFVBZW1HRW5vYWlwZTBEazdfM2xRSWRxV3o2d0NfVEMxc3pSQ0k2ZDBwaFFJ?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:34Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 27100,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "b137cae8a703",
+  "title": "Steel Exchange India Gets Andhra Pradesh Approval for Rs 5,194 Crore Green Steel Plant",
+  "publisher": "KNN India",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTW91QUhNVUZwbnA2QWlIS1VQVzRuNmN1MVl2TVhuaktXd3QwR0pIRDhkcF9KUHJlU2Vnc21wTWRwLU9BQ2pMU0pyNVdOWWcxaVNkUFhsejBnczdNNkFKSEFOTnJEWElZeUh4T2dVYWZmVlc5N0Q2UXQ5UmNvZFBocVFoXzZQbUsyOGJBZ1ZtUldENWo2UlJONHlncXUwNDJ4cUhiVVlZWDcydms2WEQ5UWZaRFBmM0E5U0NvbjM1R3FOaE5jYWNWcm9RdG5lZw?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:09Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 5194,
+  "usd": null,
+  "sector": "Steel and metals",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade",
+   "employees"
+  ],
+  "confidence": 1.0,
+  "also": [
+   "Business Standard"
+  ]
+ },
+ {
+  "id": "96daa844d4c8",
+  "title": "Triphos Power Plans ₹500 Crore Battery Storage Push in Andhra Pradesh",
+  "publisher": "Autocar Professional",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeXBpYVA3UGxRQXRVandHWXA3UXFNMmhqSVk4LU9DN1J1NFJtM043cDFKZkRkYTYzT19RTkctMXhpck4wamxGTVp3RFV5TXRaakdtanVSMnFiU1lsZUt3Q1pOZ0tSTWd6bHpwWjlvajhoWnlWNmVwRHo4VzkyV2U3SjkySGNlc3BkYjZIazJVRGtNNGpCa0pRVUpfazV0UC1fa3JJdWlaTWFGRjMxcnfSAbYBQVVfeXFMTzI3RFBWc0o0eUh0Mk5GaGsxS0FVZDl2dTg0TTYzSmc2dEw5dFUzakxGR0txbEJvSW9uMkg1ZE80Q1FNQlJXbENoN01TQlVPaXZMV3JmR0UwNGpkZzZFbHNJUm9Ld3FOYTl5eDhJYmZNSkVCV0RZS1FxZlRnSm1Rb2dmdE0zbWZHMldsQWhJaWtGbnExTll5VG1iWlVkR2NsbEx6elJiSGlqM1pub1VydU4yX1BzblE?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:09Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 500,
+  "usd": null,
+  "sector": "Automobiles and components",
+  "levers": [
+   "project",
+   "vendors",
+   "employees",
+   "trade",
+   "ancillary"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "65a351c8654e",
+  "title": "Agri infra fund powers Rs 1.8 lakh crore investment in farm storage",
+  "publisher": "The Pamphlet",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX3c0N0cwbmJwRDZrSGZaa2tOblRRbFM4NzZoeTRGNHJ0MHpRcFdPbTQ4VE05aVZEcnoxdE9qUjR3TmdkQXpkNFUzSVp2OWZkTkZrSGFIRm1xdWVxLWJYRXFGLXJvcENzQXRuS1hseWp1RDgwWHRHWlJoNlcwLVhTSURHdEV5Rnd4WWJUSFo5dldjbjlmVFE?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:09Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 180000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "4876e1c1bea7",
+  "title": "Steel Exchange India Ltd Announces ₹5,194 Crore Green Steel Plant Expansion | EquityBulls",
+  "publisher": "Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12M2JYUGFpNDVpOThrbGFTdmdyMVA1NHpSYjdhbGFDWlRsMUw4SW9NWGNsTlBEQ0czZjc0?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:09Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 5194,
+  "usd": null,
+  "sector": "Steel and metals",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade",
+   "employees"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "id": "1254ec8ae000",
+  "title": "LG Electronics India Enters Vehicle Solutions Sector With Sri City Facility Expansion",
+  "publisher": "Sahi",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUxvb3BUVklZWmlmTTNUTFI4QlZTdmtobFM3MFlrdlpQXy1tMVR5R0w3bDV5aVBPV0J2c1liVjNrcjFrVEtDZVlhdDN6ZmM0em4wLXg5a2lnX1NraHpsNFRtbWtFdWRVYl9ZYjZhb1hOMXlzRXl1d19nYXRGM3M5R2RRVmR3QjJnOE1faWh0cV9YY1EtczFSMXZFYkRRZWxtRHZDU3duWDdKRE9PNFpYRA?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:09Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Tirupati",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Automobiles and components",
+  "levers": [
+   "project",
+   "vendors",
+   "employees",
+   "trade",
+   "ancillary"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "64ea612f17c3",
+  "title": "Triphos Power Signs Rs 500 Cr MoU with Andhra Pradesh for BESS",
+  "publisher": "Auto India Daily",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kUHZIYUE0am9rbXBkTzVlR0xRUnJvMlB3M0dXNEZPdW9HWFBGeExlMjRxeGlCdU5uazFLQWROdGRqcWlYOW5mUENoQkZMaXdyUUpkbU1Ea0JQbXZLUy00WUZhUWN3RHhWQXBoUmlWYWRqYWJJSjFQTDBn?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:09Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 500,
+  "usd": null,
+  "sector": "Automobiles and components",
+  "levers": [
+   "project",
+   "vendors",
+   "employees",
+   "trade",
+   "ancillary"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "b44ff27bc95c",
+  "title": "Hindustan Shipyard Plans Rs 32,000-Crore Investment in Andhra Pradesh",
+  "publisher": "Dainik Jagran MP CG",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMnFMbG9tVlc3NG9xa1FldzlEbTBVc2tTQ0xDUG9aOUU5TkluaF9YcE5pbFdIM2dQNU03RThxcWZHbGt4WWtFU2ZBZGJ6ckx5VnhtRFUzM00zeVEwOXRlU05LeVU0MjJZOWl6ZUdoeGNRa2psUl95Q1MwS2lQeVRJR3VXbFh1ZkNyZ0VQZTdGMG5xZHVoUUk3R19yeFdCRm9LMXpGR0RiNF9vMVUycHpHbkx4NVFHSEJ2Q2JWUk8tenJJeEh1TlE?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:09Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "20d32324b25d",
+  "title": "Sreerampuram steel plant: Andhra clears ₹5,194 crore plan",
+  "publisher": "urbanacres.in",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTHhCSlJtcDRPX00yYU1nWFZXRmxvc3ZVVVJhWWtuTnJXYXcyNzlFOUYzWnRRRHVTT3hFandlaHN2TFFrYndfVHJVczFNUkIydUdFQ3VtekpzNW5sdVhrTldCcWdBWTlGWnNla215dlY0ZkpXNjZOa3dTWTdqNWJsNTlOUG4?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-07T13:45:09Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 5194,
+  "usd": null,
+  "sector": "Steel and metals",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade",
+   "employees"
+  ],
+  "confidence": 1.0
+ },
+ {
   "id": "a30eddf1687c",
   "title": "Tamil Nadu's e-tender portal back after 10-day outage; affected bid deadlines extended",
   "publisher": "DT Next",
@@ -160,7 +653,12 @@
   "also": [
    "Hyderabad Mail",
    "The Economic Times",
-   "The Hawk"
+   "The Hawk",
+   "ThePrint",
+   "NDTV",
+   "NDTV Profit",
+   "The Tribune",
+   "Udayavani"
   ]
  },
  {
@@ -234,7 +732,14 @@
   ],
   "confidence": 0.85,
   "also": [
-   "Business Today"
+   "Business Today",
+   "Fortune India",
+   "Analytics India Magazine",
+   "DQ",
+   "Northeast Live",
+   "The News Mill",
+   "Passionate In Marketing",
+   "Analytics Insight"
   ]
  },
  {
@@ -304,7 +809,8 @@
   ],
   "confidence": 1.0,
   "also": [
-   "Asianet Newsable"
+   "Asianet Newsable",
+   "Rediff MoneyWiz"
   ]
  },
  {
@@ -509,7 +1015,10 @@
    "trade",
    "employees"
   ],
-  "confidence": 1.0
+  "confidence": 1.0,
+  "also": [
+   "BW Businessworld"
+  ]
  },
  {
   "id": "bfbdded59588",
@@ -1645,7 +2154,8 @@
    "The Hawk",
    "India News Network",
    "Sahi",
-   "Ommcom News"
+   "Ommcom News",
+   "The Indian EYE"
   ]
  },
  {
@@ -4664,6 +5174,27 @@
   "confidence": 0.3
  },
  {
+  "id": "029c54c20d60",
+  "title": "NASCAR envisages to set up track in Bengaluru",
+  "publisher": "Projects Today",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRFZOSjZqQTVJWklCVThENUZ4bUM0LWxYelRTbHRvNEo1a3FhbHRSUmNHTHhzRXl0RmFOd1JPUVFuUnpzQzdYblFkSnhuTngwY2RBNmpFX0o1QWJnZ0FSSDYzYURVcnhEaWJ4SUVDcnpHdW0xaENrNmZpUWJMZHJpRURNTFhYNG9XMzN3?oc=5",
+  "published": "2026-12-02",
+  "collected": "2026-12-07T13:45:41Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "50de84340c3f",
   "title": "Telangana policy targets ₹30,000 crore for GCCs and more than two lakh jobs — Hyderabad",
   "publisher": "NYOOOZ",
@@ -5925,7 +6456,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 1.0
+  "confidence": 1.0,
+  "also": [
+   "BW Auto World"
+  ]
  },
  {
   "id": "fa282f64f8ac",
@@ -12845,245 +13379,5 @@
    "ancillary"
   ],
   "confidence": 0.65
- },
- {
-  "id": "ff05f002697b",
-  "title": "Royal Enfield Announces Rs 1,000 Crore Investment for Electric Motorcycles",
-  "publisher": "BikeAdvice",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTm1lWV8yMloyWTIwWG1tWGhXQ1dLSVBmbFg2bzVGdDhnS1dZRkVibDVURnZKWExzeFgwckVXbUpOM1hmMTNUajBheldXQVc4dzE2Ty1ld3VoNXpNTkxSYVhicDVObnR0RndKdDcwN1U4QVgwTWRTbklsV0hhR0RPTFlSckF4TlV4cUJHWnJ6aWozSFRjNG5FNTNaWFk?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 1000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "3d1d33fdf414",
-  "title": "TN investment conclave to unveil Rs 55,000 crore in fresh investments",
-  "publisher": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR3NmODVJWlFsOF9jdlh4Y1JCQTVZVmY0U2NHeWd6NU9aaXpkU3FKY2dRVkJYOUtfV3dLaFc2YzBqM0hvWWxzdmp6eGN2b1pjVzZxcWRYUmttSGZkV1B0Z05lQ3ZmZ19KbWJPQ0dIT2k1ZmlQV1lnaHRacEwxWThWWFUtS0ZkNW1lbnlqOHJJVDNfREl3VWdqc1FiWk5sYzVrWEZTd19uVVRqWndkNVNLQ1NSLVJFVC1wZnQ2M29heWhWazdhanNMaUI4ako1bnp4Z1ByVzN0Y0JyV03SAeABQVVfeXFMUHBXNHBrc1NRV09yQXh1dHRnc3NpMjlqM2swLXJwcVJLc3FJenZOWTlRUV9SY1NQVXJsaFFjamtFZlo1OWF1c3JBc3RCVHVwUjU0SlM4S3ZPa2N1ZUpvZmZBSG1BZWRVVkx3NVVFMGtMRnlhMGVhVGZfb3N0M3hkU0JDS1hBTnlWUVBWaU93YWVjWmdqRlFPaEZLSC1jZzA0aExIaFpWOXZVUVhNbDlLLVJUTXZpN0JJMlZhTkdhU0tCUFZOTmExMmtyRjRFUHl3cnQtZVZWb09qRWhqUWowMHY?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 55000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "ed1bf4fd7c31",
-  "title": "Royal Enfield Signs ₹1,000 Crore MoU with Tamil Nadu Government to Boost EV Ecosystem and Flying Flea Operations | Automotive and Technology - News and Reviews",
-  "publisher": "iamabiker.com",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVGdZeFBkV0VjMFk5alhObUYxSGdKTzVZV05oZ2RvcFNrZm5sSTN0MFYyMW90Y0hBaTk4S3Q5dGJaZHRfYnlzSmlXSHAxOWlOMlZMLVQxWEl0enM2NEtBdGJ3c3ExWmN4TDU5MzdVZVNlRHNyNlpWVjlPbVVJd1FzZU9zcjI4c0UzVHhSelhqYWJzcDFDaFFWRzItcy11bzdpNld3V1lrbWpuMWRDaU9VWnktOXkwRWZMQUxsN0pSaV9zOEgzWExabXh1cTR2LXFxc0NYc0lJMktNLS1kZGJHc3V2OXZ6T1E?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 1000,
-  "usd": null,
-  "sector": "Automobiles and components",
-  "levers": [
-   "project",
-   "vendors",
-   "employees",
-   "trade",
-   "ancillary"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "d713fdb2cdff",
-  "title": "PepsiCo India to Invest Rs 800 Crore in New Snack Manufacturing Plant in Trichy",
-  "publisher": "ProjectsMonitor",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMVZTUVFDNE1jTktWOHBEZ1Z3YTVVcktRNXRPUF9aSnNYZlhGTzZhTWN2bGFwQkdWeDJaQzFXd1hVOEV6NHZUeHRHR1E4MEhoWlNIb2gyUkxGNUNBajFIU01KLWh4WkczckJ1LWxWbHE5RkcyUTEteXc5QjdGUGI2UWFiQ09BZElVbzZrOXpvdmxOMHlGZlJPR25wZmFHenNqbHVOTERvRnBXZkhGVXo4WTdiTzhiMnBINjJfMXlGNmk?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Tiruchirappalli",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 800,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "cd5de166c8fb",
-  "title": "Video | Vijay's Investment Conclave In Chennai: Rs 58,214 Crore Pledged, 65,786 Jobs",
-  "publisher": "NDTV",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXhQeldZWjhhNnpIMEh2RXV3NnpzQ2pPcXR4eC01elBnU2tMTGNXSFZoaTZHYzByc3dzSWZXeUFHeEZGc3EwcnQ1aHAyQzlTYVRBTHJzY215UUNMUWFEblVuLWxLMnNDSGYtYTgwTEtRV05WUWczWmlTR1lSOUdRQ2R3a2c1MkN1ZFE5M3FhZGF4TUx4eHlYTDhlV0IwcW52Q0ktYlZsSkhRWWxkTUE?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Chennai",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 58214,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "ba1b50835dbc",
-  "title": "Eicher Motors shares hit 52-week high as Royal Enfield signs ₹1,000 crore MoU to boost EV production",
-  "publisher": "Upstox",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVllWeWpvRWVtUWlucWd4VzBXYktLYUJxdkpJN1pwX3B2WkZzMDR4bE1Gdk1scElqdWF3Zm53cXlpSVU1MGxySkNsWW9lYzhmTXNRSW1LRHVPdUZCYWh2b2JWS2hBTlRFV05yMV9ibzlNbkw3MDVsbFlOZ0VOZmxuQmd6RHdNeW44QWhVaWJQTDQxSGhVX1NpSXdUcnBHNHJ6YlJhUW9qdGdIMzd1bGU3RVRYU1FkU1Z5ZlFQMmRpVUJULXhXM1BoZ2FKWGZnNUQ0cFREU0dheDU1cGhsWlZ4N2pNdXN5YTZ2?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 1000,
-  "usd": null,
-  "sector": "Automobiles and components",
-  "levers": [
-   "project",
-   "vendors",
-   "employees",
-   "trade",
-   "ancillary"
-  ],
-  "confidence": 0.8
- },
- {
-  "id": "71a9d547af88",
-  "title": "Tamil Nadu signs MoUs worth Rs 58,000 crore generating 65,000 jobs at Chennai conclave",
-  "publisher": "Deccan Herald",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbjdCUUtjdzU0X2FPai1EczJhU2R0MFlWTEYxaHdrbjVUdmdacXQ2U1ZPYklaeHNkQjBmaEpicTJHRlpZSWV6cC1RRFlvV1ZmVkNYZXo2ZGQ5MXktLVJZNnczYXU4dmxlc1JyZU9ucUVJS3BGdlpJQ29hWldRY2VwZnF2OFhxTTh0c1FGeTZUY3Zqa2VwYmRYZkhsaXRJaFFHY2p5RFpDN1FWYUgxc3lkRTdrN0pwcW1ZSU9wZDY2VEIxbWVuQm5kVFZ3?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Chennai",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 58000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "fee2c69765fe",
-  "title": "‘CM Vijay has made MoU conversion govt’s job,’ says minister as TN signs 78 MoUs worth Rs 58,214 cr",
-  "publisher": "ThePrint",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMDlERGx4b3VpdUFoWmgybzRZSmJLMHRidnFaRFJaYk5HVDFSY0E3R3lGdnNGcDdYV2JMTXIxb2RzeEdLR09ERkZ4LUtyd285Z0xDeW9tZHpUUThhUklzNzZNMk5KblEzZjB3cFQ3MGxkaHhwT29rakZjWC1JQUZiM0Y1SFVRSm9QdkNBR19ITHU3VmlxWC01VjNJb1F2ZWh1dUZZYTRuQUg2RGNtWUFSbTdRVXlJMXFoRlI0ZnJhQVVvWXozN0E0ZdIBzgFBVV95cUxOYVNjclhfOUkyTjA5ZmpvTU1HVDd4cmNlbXZoNmVPYm5vYXBQN19KY2R1cTBnX1lJeFlRYXIzSUk5YkpOSjd2OUJwb1c2aEZIT0d5MWRLRjJNWk1KMzdydl8xZVpKSENycGlLRmg5aUxlNFN3M1dlZGRKcE9SU19sWVM4bHpQc0cwdEZ1S2kwYkRpaE8xajExSmZGUXRKbnA2N3BUNFF5UWxqaXJ3VnE5TlZHeWxzVjFrY0xSWWJmd1AwcVVSMThfQ2JMY2xXZw?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 58214,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "7060dfd5898a",
-  "title": "Cleantech Solar to invest ₹8,000 crore to build 1.1 GW of renewable energy projects in Tamil Nadu",
-  "publisher": "BusinessLine",
-  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWXdZNUNhV0FScndHMm1PS1YwRmRobS1YOERiWlhuVHdtdVhzTElTWDFteEdDVzRDdG9aNzhRUUtXcEdOdTF3aW5SM3lTZXEzZVlDTFQ0SU9UbzFORXlxdFBIWHF2R1BHNFROLTdlMzBFTjM3T0NFemxOTXVwWlM0Nll6WW14N1lzU0EwUlNNN1VlUHMzbTVxTFdpVnF4SGh3NVdzQkNLN3l1WUZFTHpjV2RJUjBhREladko5dDZvOHlVVUY1bXQwNFhVR1lpT0tvMkJWb2NoWmFoYVB2R0JZN1MxamQteV9EYUYwVXJvY1rSAfcBQVVfeXFMTVRpQVdjajd5WVVtcXFmQVNRNE1fcTZCZjJqdndUWVpMMm4yQ1NyV3dzVmNnNUJxY0JWUUt0SlhCZXNDWXlJUlpZOTNubWdabllCbmFxMGRwU09ScUs1ZkVlVHN4ZlRPVFNieDYzMG9LdnFIOGQ3TF9Dd3pEMGdlVzBuSGRGS00zekc1STAzelBQUDFyV3RoeFZUWmNlMXloVklGcUI4Rk5BZ1Z0TVBQSFlpSExSY2w4b2lPdmQ0alBxYVZiQkdOUDhURG1JaklqMUp2QURGLWV6WnM0VnhxaXY4ems5Mzl3V2ZNNjJJaFJJZ0lFU19iOA?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 8000,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "4dc9fde9170f",
-  "title": "PepsiCo India has planned to invest Rs 868 crore to establish a new greenfield food manufacturing facility in Manapparai, Tamil Nadu. The facility will span approximately 28 acres at SIPCOT Industrial Park in Kannudaiyanpatti village. It is part of the company'",
-  "publisher": "Instagram",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vR3lQYnI4LVdLbHBORENncUhTXzhwZFJUOXNFTjdraDF1a1ExZXpwOG5YUnpDaHFBb3FHc1NsN3cyNUN5RF81a2NIR3RHLVdRMlE?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 868,
-  "usd": null,
-  "sector": "Food processing",
-  "levers": [
-   "msme",
-   "trade",
-   "employees"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "193d15026b12",
-  "title": "Policy stability, speed of doing business fuel Andhra Pradesh’s investment drive, says APEDB CEO",
-  "publisher": "The Hindu",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUGRSTVBHU3Vab3AyT2hVN2tSWXBpM1ZKOFBrblBCZkw2ZUtMQWdQM2VQdEpwalRMLTVOYWx4a2Z0dFlTVVIxMnd0TWFDYTdRdjRMVmpZamhMM2dBanZlNE5OSjlJSmpEM3ZqTFVWdm9lYTlkWWFTaVBvVTFEM3JZZW96b09aRVEydHByZnp2ZURWUksyeldkMnFOTzlETjd3WERiS0RLVUJFcjgxZXU4N0JpTzZUMGxtdUsybE1YUzJvWjFoaEoyWS1xeXZQNlU3T25DY3NVeFlsdl9zMXRhT2ZRM04zMjU0U3lra3RnOVlVMmhZQzhzNW0xb9IBggJBVV95cUxOUm55Vl9KZHh5aFlYSDU3bFBOVk1tN3J1dG5kY0hidENDbzhOWlo1RjdrM0RPYzg5MkUtQnRaeWpBc01YUkVfNGM2RzU2ZW83aUZsQ0RvcVgtaEFaSVpmVzhMaG93LWJpX0d6OUFPYnZwTkk2NG5iRWZqaWs3RXJvSXhXc1dENGlVRUFyR3JhRWQyby1lS0NiS2tNOENTMDZhVzJoVlRoSWt2ZG02UnNnRV92djNuODI2amtJTGpVOHh1MnViTWdpMjlvSW90eFdDZDdYUXNBbGxhUkdVb3RwY3loU2QtcmdweG9LYm40UHdhZmtXYldJTFZaNlRKR21sdlE?oc=5",
-  "published": "2026-11-25",
-  "collected": "2026-12-02T08:30:12Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
  }
 ]

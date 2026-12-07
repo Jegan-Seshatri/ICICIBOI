@@ -440,15 +440,15 @@
    "name": "News: Andhra Pradesh",
    "url": "https://news.google.com/rss/search?q=%22Andhra+Pradesh%22+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-07T10:41:13Z",
+   "last_checked": "2026-12-07T13:45:09Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-07T10:41:13Z",
-   "items_matched": 52,
-   "items_new": 3,
-   "last_changed": "2026-12-07T10:41:13Z"
+   "last_ok": "2026-12-07T13:45:09Z",
+   "items_matched": 55,
+   "items_new": 8,
+   "last_changed": "2026-12-07T13:45:09Z"
   },
   {
    "id": "news-tg",
@@ -458,15 +458,15 @@
    "name": "News: Telangana",
    "url": "https://news.google.com/rss/search?q=Telangana+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-07T10:41:17Z",
+   "last_checked": "2026-12-07T13:45:34Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-07T10:41:17Z",
-   "items_matched": 53,
-   "items_new": 17,
-   "last_changed": "2026-12-07T10:41:17Z"
+   "last_ok": "2026-12-07T13:45:34Z",
+   "items_matched": 63,
+   "items_new": 12,
+   "last_changed": "2026-12-07T13:45:34Z"
   },
   {
    "id": "news-tn",
@@ -476,14 +476,14 @@
    "name": "News: Tamil Nadu",
    "url": "https://news.google.com/rss/search?q=%22Tamil+Nadu%22+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-07T10:41:21Z",
+   "last_checked": "2026-12-07T13:45:37Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-07T10:41:21Z",
-   "items_matched": 72,
-   "items_new": 2,
+   "last_ok": "2026-12-07T13:45:37Z",
+   "items_matched": 69,
+   "items_new": 0,
    "last_changed": "2026-12-07T10:41:21Z"
   },
   {
@@ -494,15 +494,15 @@
    "name": "News: Karnataka",
    "url": "https://news.google.com/rss/search?q=Karnataka+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-07T10:41:24Z",
+   "last_checked": "2026-12-07T13:45:41Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-07T10:41:24Z",
-   "items_matched": 44,
-   "items_new": 1,
-   "last_changed": "2026-12-07T10:41:24Z"
+   "last_ok": "2026-12-07T13:45:41Z",
+   "items_matched": 46,
+   "items_new": 2,
+   "last_changed": "2026-12-07T13:45:41Z"
   },
   {
    "id": "news-kl",
@@ -512,15 +512,15 @@
    "name": "News: Kerala",
    "url": "https://news.google.com/rss/search?q=Kerala+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-07T10:41:28Z",
+   "last_checked": "2026-12-07T13:45:44Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-07T10:41:28Z",
+   "last_ok": "2026-12-07T13:45:44Z",
    "items_matched": 49,
    "items_new": 1,
-   "last_changed": "2026-12-07T10:41:28Z"
+   "last_changed": "2026-12-07T13:45:44Z"
   },
   {
    "id": "news-py",
@@ -850,9 +850,9 @@
   }
  ],
  "run": {
-  "started": "2026-12-07T10:40:15Z",
-  "finished": "2026-12-07T10:41:46Z",
-  "seconds": 91,
+  "started": "2026-12-07T13:45:09Z",
+  "finished": "2026-12-07T13:45:48Z",
+  "seconds": 38,
   "sources_total": 47,
   "sources_ok": 46,
   "sources_failing": [
