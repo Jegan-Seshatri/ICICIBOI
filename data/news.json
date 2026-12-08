@@ -1,5 +1,92 @@
 [
  {
+  "id": "895dd8e40797",
+  "title": "Telangana Global Summit: ₹2.87 Lakh Crore Proposals",
+  "publisher": "M9.news",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3RSYzZVdmlKWXlLT1JWUHR4V3FVdmlZNkNtWGxpeXdlZzByRXJXdTRYeWJKR1BqVkNlaTE5YXpvNnBnT3RmbEI3U2MzSzZiWldURUJ6MEctc25kR2JxUUNNWHd2MW9Xa2VjMVEtT2xlYlNZSnBHT2dKbmJkZXFTMXN2MnpCd9IBiwFBVV95cUxQUDA1MTgxcGNhYTVEckpoTUZHcUxwYWJpem1QRzBZNTU3eHJTSzhtUWZaa0c3WkJfRGhFR20zUF8wY3Q4djFrT3Mxb1VwOVpiSFZwTHVpTEN5YWdIZnZZZWpZSlFTUGVQMGk5a3hnaHY3dFM0ZEZKWlZjTTc0TUVzZGtVRmRud1FEWlk0?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T22:16:11Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 287000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "b02b1239ed64",
+  "title": "Global summit investment\nproposals cross Rs 5.75 lakh cr",
+  "publisher": "The Pioneer",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmo4UjdsVzJ5XzR3SkNodlJLQVhKUUlMNnZuWFc3bWM3aEF6cVlnVEtnc000TkhQWjNaQ2FLenU1SmJwbnpCc3g4RVBVT0FWZk5oeTFUUG1ySEgwLVBFdVJSdmZxdmZ0dE82Z05UaGR6YzdCd25YcmRocFJjMjFtWTB6d0MyOUlTMkI5bW1ZTF8xazjSAaABQVVfeXFMT3hKRDh5Sk9zMDNTU1Z2aHRvbHFXN3pHMUtlZGZjZWluWUFpeU5LNW9pM3pyTmdMSFdpX1VIcjRPVlR0ci1iRU0yV2Yxc1Nic1dLYkNoaFozVVFYbDMxYmpSVlhCNGJNdGZaYUpEWUhHQklhY2d6SkdxdHZ6Y0JNOGRJcF9tZmhEMTd5clF0UVpacUFFOEJ3NW9yRkVaLUdOUA?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T22:15:53Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "765cea882fd0",
+  "title": "Telangana attracts investments worth ₹11,536 crore across 34 tourism projects at summit",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSE9sbUkwa3hUWFhGVzhfZENReEl4aGVkWFdNV1pDYkd2eEZJdWIzVUFjNWFFbWNCRlljSVJoRFF1V0NYUXBoNThOM3YyclpzRWtmZkhaSmRQZzU0cllFUDVtcXhUR3ktOGV5NkFVejBQUHB6N0daYXNZSGNrTm5WbmxHZUs1dkVjWUVsUGFOWlUyUmhySFJOVnA2TVNSWDFJb201eHc0cnFFaVBSOW1WNEZzcHRRRGl3YWt3MlJGWmJHNDdRRFcwR25VdGk2djZYd0t3V3FiS0ZzM293cW9pX1JHSGZwUWtWS3J0ZDVWTDluMzB60gH6AUFVX3lxTE1XNHY2dmF5eWRqNzAyQWpiWnc2UXpzby1sRmZKOS1xWW14SzdFRi1UZVROWEN4NHI0d0VDaUJvN0FsOVp5eFhaczYycWI4MjNTN2I3amI0c3BzZTRDYzhmRS1iNVRRaWhZejBQOWhaSk40ZE94VmNNSXhxb3BkT1ZIeVo0Zm1DeVNBeHJLVmhrZmszWEFIMkRnS3o5elJHVHpoUDNLYnQyV214dGNkQTRGcUxjajdJMEhsRXFGWU5UMk9LQkF0djFYc29rTjJ4TUREcnlobkxLYjNORmhHWkUwRFU3RkF6Y2d3ekZhMDVjNk1IaDRNbVppaGc?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T22:15:53Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 11536,
+  "usd": null,
+  "sector": "Hospitality and tourism",
+  "levers": [
+   "msme",
+   "employees",
+   "project"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "0e8f7c947e13",
+  "title": "AP allots 200 acres for Rs 47,009 crore data centre in Anakapalli",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcGpuNms1S3V5TktvZXBicnhJSUw1a21raXJUNWxDRDl5MjZMeDdvNHRPTHQwVy1pY1hjT3JTUlEzN25zeVY5bFFNcGh6d0pQLWR6bG0xLWJ4ZHFtclpsM3JZV0RKYTRFVnBXUWkzUDdpQnFpTUJES1E3RjdyMXd4ejN4ZWdFVTlEMW54MTJKN0ZDRExvUmxIbkZNd3F2aXlLNzh5bnlkcVcwcDVpUGpaNlRscVFReElPd3lTZ1BmVWNCTGNIWW9BM2EzQVhLcXUyb2NaYXRQRUJwZ9IB3wFBVV95cUxQMzNMVmswNnpKcTBldDRnM0lDZmQwc1VMb2JyaTQwRUN3U0VKTmpPNUZxellLNU1fcnNXLUtjb19OeV9VUmFvNGRQNmN1NWJmSk9FWVcyVk5idEJSZ01IcjdkSVFWMktoRzV4eUxZbmYweWxpbDd6OVdwNzdDWHZIOURzdEZTSS1WVi1GTGFjZDF4VUJKMUxZM1FhY2JYV2hnTWF4dzRpTnl5NDJ2dEFySEs1d3JqOUxkUHZxWXIzdkxpa1NQSjN5MVJfRVNMS3NzQ0FxdWxvbEloek4ydzlr?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T22:15:49Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Anakapalli",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 47009,
+  "usd": null,
+  "sector": "Data centres and IT",
+  "levers": [
+   "employees",
+   "project",
+   "contractors",
+   "vendors"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "5e5d7b3e1be2",
   "title": "PM-SETU Clears ₹1,769 Crore for ITI Modernisation Across Six States; Chhattisgarh Gets ₹480 Crore",
   "publisher": "Indian Masterminds",
@@ -39,7 +126,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.7
+  "confidence": 0.7,
+  "also": [
+   "Lokmat Times"
+  ]
  },
  {
   "id": "09a0d4de7352",
@@ -1172,7 +1262,8 @@
   ],
   "confidence": 0.85,
   "also": [
-   "The Hindu"
+   "The Hindu",
+   "The Pioneer"
   ]
  },
  {
@@ -1720,6 +1811,27 @@
    "vendors"
   ],
   "confidence": 0.85
+ },
+ {
+  "id": "8d68d8900cdf",
+  "title": "Investors Global Summit: Rs 1.35 lakh crore in investments on the very first day",
+  "publisher": "Telugu Times",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRlowT2JHVjI1bFExYXAyYTVjRzZKU1hvaktuWVVGMUF4aXdCemUwVC0zOHZ2V3E0TmFWYUVGSVk2eGEwRGFlRmdlT1k5bW9reGRXSEVFQ2xTMkg4d3NlMDZkanJZd3VPaXBSUDgzaTBmcE1CbUhCTHpIa2R3akpMVUdWSE4yLVdONkJJV19TOGxhbHNPdEFrNUloUXVRaGFDTzR1Q0FWd0lvWXFoRld3Tl9MTFA1RFYzOFl3TXJ2eDhkNEN4eDNxRmFQWHlFT2RGM3dvS2xoY1Y?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-08T22:15:53Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 135000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "066c0fc1a4e2",
@@ -4432,6 +4544,27 @@
    "employees"
   ],
   "confidence": 0.85
+ },
+ {
+  "id": "d82b70b0db07",
+  "title": "Indian Oil okays Rs 16,649 crore investment for 4 projects - India Tribune",
+  "publisher": "India Tribune - Chicago",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOVZrMlVPb184ZVZqeE1MZ2JhRW5DSUlESjZ6cXNHek1ySTNFVWRRR0dpV0JGU2VtZWlNNWZhUzh3cXlzMjU1N3lBSS1wbGxneEZIWnRadXBqRTZvd1V3enIxdEVmTXBRcVZyYWMxSDlSY1hQZ0d5aE0tZGgtQW45RkRSZ19VZzR6dzFETHJCVQ?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-08T22:15:57Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 16649,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "dbb258e9465f",
@@ -13252,141 +13385,5 @@
    "employees"
   ],
   "confidence": 0.85
- },
- {
-  "id": "566fe4dfc77e",
-  "title": "BPCL Ramayapatnam Refinery: Rs 1.27 Lakh Crore Plan",
-  "publisher": "theopenpress.in",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHc0SXpMZi1MYVJRZmtYNjQ1bzcxOEVOQjdxQ0dhZnNqM2Z1MFAxR194bWRTMFdldW1BTEk0bjhfaTNyS1dFb1gtS29ReXNDQ09MdFJibUNxX3hMdDJZc0ZCcUhtcUJMZkV1MjNqOGVxNXJyYUljM3VhOVl0blA1U1RYYnp4SEV3QlBvQTJuMUoxRTlBLUgyd2pEcVZURWFW?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-03T11:43:50Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Nellore",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 127000,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "78df04073f5f",
-  "title": "AP Lands Rs 1.27 Lakh Crore BPCL Refinery Investment",
-  "publisher": "M9.news",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOajlTaWFFR1VYTGlCNDgwN2lrdWVGXzk0ZXNUR0VGLW9UZFFmS21rZzJkSzlQeWdDNkpPdzZJZHVLMy03d08yMDAwbkVWSTlnZ2dmTEw4RXRPM3RmNk1IdlMzSmMyWE45TmUzU0ZhdUxXYTg0RGlPR2F3bnNZa1lPekdmQ3p1UWFSMXfSAY8BQVVfeXFMUG1DMzhNdGp0MHdMdXRobWstWVprMTdHQ0ZjUC0wdFFoLTM1XzFhN1VmNkViVVk1NW50SnNSbzJZd09USU9ya2xZa2pERXNMT1hNUDRqRkFrU2tfTV9YQlhvV0lCU3FTN0ozaGtiMTRRQkhYRlIyeGdjWndiWFJmTUxUcElBMTYwM01tWjdhd28?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-03T11:43:50Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 127000,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "235045494b7f",
-  "title": "Flood-Data Lapse Had Stalled It, Now JICA Clears Revised Plan For Chennai Ring Road's Rs 3,000 Crore Phase 5",
-  "publisher": "Swarajya",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNThrclJsa1plSWNRVWVoWGRZdkdCWTZ1VW1hYUNURGlCNUZmZnVvZmhoNFFmQkpOUkNVNVRjR19DZlktQnFkcmVvWkZ2S0lRVkZMbjVLWGZ3RnhqY1dPZFN1aU9GUGNsdFBqZWVKMzBFNjR0OWEwWTVlWk4tOTFQREFNRUZURXFodng1azROeXFHbUtXNUU5aFFSSEt4TzVqUlRfUHVwUllJWjdvSjVIbFB1M3F4bmFEZDloakpUYnRzTDkwQlpzUjdWWDVMOF9vODR1elF1ONIB5wFBVV95cUxNZzlwTExMSnI0Zzlfdzh4anA4amN2Q0JTd0M5LWlGb2ktaXpZTzlEWE13NXlSdFRRdm9VaGRMZC00QTlCRWUzTUpldDVVM1lNd01OLVhnOS03ZTJkMGh2Smd2LXkzSy1Dalo0OFM3QTNHYTllY29lcXBFTnNYRFgwT2pERXdKMFJzVmxjVUFlNTRhdFg0QUV6Y2t0aVdDcVptb0cxREEyX0x5RXg3UVpVX2ROZnFPN01SQldwc3RmV1dmMHRyb245V1VmcnVaVHRpeENicVVqaGFBZ2pEeDN4V0gwcTd0YWc?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T14:43:05Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Chennai",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 3000,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "fa4bdbbf960f",
-  "title": "Rs 800-Crore Kawasaki Investment Near Bengaluru Sparks Political Debate",
-  "publisher": "NDTV",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTE5N09xN0VrdXBfYU1sc2dfZjBlaWhWWVRpaWxuY1czUFV6SE9vb3lrSkZoaERESzJLRmU3MGhRZUNfdl9PMGxyMndwR0NSbHdGNTQ1azhXUGQ1U1dhQnZKc1JtRGU5WW45Snp2RUZEcmpkTzl1c3NINW03MG45ZmRiWHdXZV8taHJBZkdEbVJLeHNzYm9YZHVVZlJRTWs4SjlCOWZibHJOdzJKZy1EZkVpbmdmdjDSAb8BQVVfeXFMTUlsR0E0SUd0UzU2clVaTmNVQlVYOEVLT3d2OU9id2NPeThfZ21zbUZBaUktV3JzLXJQVlhuSWdDVm5GaEVZTTYzR0NrdTFzaTVORGdvTWV3RGJUeGU2NEMzVERZbk4xRUs4MnNaVm5TNWcycjZVUC1wOWFOckJmTjl0YlB0V1dhWnNRWHlLMlQ5ZnY1cVI2UG1kZ2V4ODhfSjVaUWg2RUwxbl92d05QYkpjcE5PSEFrMVl0bGJ2V2c?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T11:34:00Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Bengaluru",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "c143adab4603",
-  "title": "Japan’s Leo Electronics to invest ₹500 crore in Karnataka",
-  "publisher": "Communications Today",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2JpdTNGWG84NElzdGM0TElmWE9rRkc1Y09oWHZuVVcyTkpXS0lxRDN2bHB5MEhSVHdKRHQyMm1pWldibGc3R3Q4OGpTdW03cGp6Wl9xQkRnZHNFaHpjSGlCUkZHYnZBb0t0NVdtYl94NXZtTzRsUDl0aDZVY2pRTTByc1NNQWV1M2xiM2VTTTlKdHFpY2cwQ3d6VkktZFd5Q1VvV0Rn?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T11:34:00Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 500,
-  "usd": null,
-  "sector": "Electronics and semiconductors",
-  "levers": [
-   "project",
-   "trade",
-   "employees",
-   "vendors"
-  ],
-  "confidence": 1.0,
-  "also": [
-   "The Week"
-  ]
- },
- {
-  "id": "0de954851b68",
-  "title": "Havells to expand Tumakuru cable capacity with ₹255 crore investment",
-  "publisher": "scanx.trade",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQmhlWUZmdVFmM0FzMUJNdlBMeS1ib19HWGlFSW5DTWVkWVItRzhGYnFqZ2NoODRxSjg5YUNJaWVyTElreF9VV2czenFscmYxU0xPZWhJVVozVkRfRV9UdE51N240alAwcXFZb3FIcFl6dHp4ZnU5NHMzNGRoZEFjWjJicHROZ1A2dkVuX3c3OHJLVlVwb01KYjM2bFVYRHI2LTRxLVlUOUdib2JXdERURGVmSDkyeWhaU3BTcw?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T11:34:00Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Tumakuru",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 255,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
  }
 ]
