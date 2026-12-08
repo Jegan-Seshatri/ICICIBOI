@@ -4,6 +4,65 @@
   "bank": "SBI",
   "name": "Compare current accounts",
   "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
+  "detected": "2026-12-08T04:28:58Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [
+   "Limited Time Offers - Unlimited Joy",
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "removed": [
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-08T04:28:55Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "917 Views"
+  ],
+  "removed": [
+   "883 Views"
+  ],
+  "fig_new": [
+   "917"
+  ],
+  "fig_old": [
+   "883"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "hdfc-ultra",
+  "bank": "HDFC",
+  "name": "Biz Ultra+ account",
+  "url": "https://hdfc.bank.in/current-accounts/biz-ultra-account",
+  "detected": "2026-12-08T04:28:52Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "RBI Trade Relief Measures 2025 | HDFC Bank MSME Trade Services"
+  ],
+  "removed": [],
+  "fig_new": [
+   "2025"
+  ],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "sbi-ca",
+  "bank": "SBI",
+  "name": "Compare current accounts",
+  "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
   "detected": "2026-12-07T22:23:26Z",
   "kind": "changed",
   "severity": "wording",
