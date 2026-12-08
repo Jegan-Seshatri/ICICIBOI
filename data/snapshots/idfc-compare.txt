@@ -156,7 +156,6 @@ Trade Finance & Services
 BXP - Online Trade Portal
 Loans & Finance
 View all Business Loans
-Professional Loan
 Business Loan for Women
 Working Capital Loan
 Inventory Funding
@@ -166,6 +165,7 @@ Healthcare Equipment Loan
 Tractor Loan
 Agri Infra Funds Scheme
 ECLGS
+Professional Loan
 Liquidity Management
 Startup Working Capital
 Supply Chain Finance
