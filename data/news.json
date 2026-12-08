@@ -1,5 +1,324 @@
 [
  {
+  "id": "2e42d9a12407",
+  "title": "Belagavi: KPCL earned Rs 445.40 crore from fly ash sale in five years: Minister K J George",
+  "publisher": "Vartha Bharati",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbF8tMHRyd1NRcTNFeEVTSWdtR2tjbWJNQkFOd1dMZlkyZEx1Z0dHX1VQV0RwZ0Rzbmc2Qk1vMXBRd1g4VTlvTmxKTF8yR29uR0Z2WmZKLXZHbU1XT0dSQjN0blo3ZkN3Nzl4aWxUTHhGMnpkRm0ydmF1ZUQ5Nl83andjaTROczBCejNDZGxfclEySEQxTm9IakRNZE9RVDJqeGVFcjh1MlhDVDFxQ2tPUm4weVlZMmYyZjVNXzNhM0hNejZRTkFVTmtEa3FlSUNWVkNCUtIB2gFBVV95cUxQbVFuREE1cHZRNURMYl9BZ3RhT0FaM3lyYzRpbG9GZEZobWNXU1lZR0N1R3ZfbDVyVE5HTm81UTlXMGkzQ1lKcGxrM3ZRaks5ODlKVE9oQXFzUGxFUzJ6bk9lbjkza0RqR2VEWmRPRXNYUmlBV2FDbTVpTDlxNllWdWoyaW1iTnFRYmxrd2pxdHVvS2NJZkxGYU5WVE9KNGhtdEhkNjVTdXhLNjFoNFlzSHVlSnVLbGE0S2lnVDh1ZXpCdndtOV9CM3NDQXhkRHlOczB6TE9MTmNDdw?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:29:14Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Belagavi",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 445,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "e3c2036c3faf",
+  "title": "Chennai Construction News 2026: New Secretariat, Metro Phase II Progress, Flyover Delays and Major Real Estate Projects,Chennai Construction News 2026: New Secretariat, Metro Phase II Progress, Flyover Delays and Major Real Estate Projects, Chennai",
+  "publisher": "LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZc3dCa0hiWHVoZlVFVTF6YW1QbURzWXVyblR3ak81T1Y2dThQZ1NrbHhwdHVYcDJEa25qYUV4MHdscUhZUVdmcXpBLU5US0dZSGhCU3ZrYnNpWmR6S2dNUWVab2NIQQ?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:29:14Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chennai",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "3bf3524106a8",
+  "title": "Aster Hospitals to open 454-bed Trivandrum hospital in February 2027 with ₹555-crore investment",
+  "publisher": "CNBC TV18",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONnFYeTdZQVYybU9Ic1pxaDhXbVVOTXNnN2hwcTlmY3dfXzhHb3E4cEVKUFJLQndHRk0xZlF6VWFULVBBQnFpNHItU2szUldFcV9lRVU4OFAxRlJlMl92T25wSDVOdG5BanNCemZ2cE9sRE9NZF9ESU5xSENqOGxsSnBZZ1F2MVlzWXNpMmxxMHJ3b2Q0ckNCLXNrT05vVks4TklmWjZTWWtJRVFqMm5hZE9VNENuS05seUFrTnBPanFkUDlhY2J2VUtWaDhuNDRwN2Ruc1lWNjR3Z0pnUWR2R0RyVEZwVDZCNTg40gHwAUFVX3lxTE1Qdmx1TVB3NTl5dkIxY0txbmVKZlM0UFAyUDhkcVRlMDk1elR5YWFDemJtZUtoUnlsRDZ6NmRrRy1BTEUtd284NG1pUjVMbEk3WmlPa2ozRmZDQzBKUzllTVhBeDZmaldqVE5rZmoyTzFXTGhUZFk3TWRIa19iNWVEMWdacFBWdFRxWkpzUzdKQWxENXg0SjZVMktGV21xWmtlaFJxUUZYMWJucVMycnlDaW9ncXhHUG55bkFsMXlBMnM3b09nVGt3b0pDNWJrS01NMmNLaGVyXzU1a2JRbk5sdGhFZ0UyTDNmR1ZHQ1RTdQ?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:29:07Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Thiruvananthapuram",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Healthcare",
+  "levers": [
+   "employees",
+   "vendors",
+   "project"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "64406d5c7319",
+  "title": "Four arrested for duping investors with promise of doubling money in Kushtagi",
+  "publisher": "Udayavani",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHE1WTNmM0dIUS11X1hIZjdsZDBOMmVEQ19iaXh2RWtsTnNGU2EtcDlMUU0weHBUbnd5Z2NfTTBIWkZVT3NJemMzdWpsNUNDenFCXzlKN0s4X09YQVBNWXFNODVzU3VKLWl0OVA5NWFsclFjYUZiYXJZZTlUOVBNbDZqYVdzZkdlSVkzT1ViaUVKTEg2SFhKbXdkWEJScTZXX0wyalJNTVRxaFNvQlhkMXZvam5KMldPNmozTEpnRHh6dw?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:29:03Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "04f72f398bb4",
+  "title": "PM-SETU Crosses ₹5,400 Crore in Approved Investment Plans for ITI Modernisation; Eight New Strategic Investment Plans Worth ₹1,769 Crore Cleared in National Steering Committee",
+  "publisher": "www.pib.gov.in",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqc1ptUEdZU0tmbG9QM01VazdEeXZQTU1BbEU1UEpPa184Ri04Nks4YWhiRE53VEVGYS1SQVBMRktQaUdKdkJBR2xMQUVncmFwRWZxX3pzWmFZQW41Q2d0ZzZPcEVZalgy?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:29:00Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 5400,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "8eff06030629",
+  "title": "Eight ITI Clusters to be modernised, Rs. 1,2769 Crore Approved for Industry-Relevant Training to the Youth",
+  "publisher": "Entrepreneur India",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVDd1TDZhQk9GMWt1ckVDV3lYMFBMY0lVbzYzUU9fMm1UVGVoelY0S0FVUnlQbUZxUmZyN19ucDNDbTFKZVFvak5XX3REMDRSMUtMR1o2UTJ5YkNmeXcxcEFGai12d0tsMldSTzZIS04tUHJSV2ZIdC1XTHBER1BJV0lral91X2JvcUxscTlzemUxaEZMT0Z0cmwzWkU0c2U0MFh2UHJWVDJZaFBmUE4zeVlteVJ3Z2xObmdXUGlNVnU3Z0Y5cUtJSGJ1WDdTdFN1Sk9xMTc1N24xNVVpTlpsTkM5N3hfNWpETmlzMQ?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:29:00Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 12769,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "70314414eeee",
+  "title": "PM-SETU ITI Modernisation Investment Crosses ₹5,400 Crore as Centre Approves 8 New Projects Worth ₹1,769 Crore",
+  "publisher": "Indian Masterminds",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWxwOVVMQWZDdV9mTUs4cHV1S2IxMTZxZmE3eGVuaXg3YzVFcWhZRjNmU0k5VUpwSF9qQ3JGN2VfR2xCWEszNUM5bXozUVVybTEwR0lkRk94SFRPRnFBWTlDWUV0ZjF2RDNBODNBTkd3OElyTE9ISS1YengzSjdKRzdCYU9BYkVmVEVNMzlhbXdXNktRUjk2Ykhqd3dzTEFYSHVn?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:29:00Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 5400,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "c28dc85bdd0c",
+  "title": "Telangana secures investment commitments worth ₹2.56 lakh crore, poised to generate 96,000 jobs",
+  "publisher": "The South First",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0VzTkJzNDR0WEVRZzIwUDdoMERfSWE0YVRPMy1icHpFdnNXSmRPSXVja0N2T0xmMUFGNnBqMk1VOENJNXZ2MUw5a2dvblB2OVpHa2hqRzl1ajFHNGdJaUlaRUM4QlZMenhyU19nZE01Qjg1aktJMGpSaXg4WHlENWpWOFVMam15eE1EZ291X3I3SDR1VWhWRHlIWWNPd2hETVNVZTljRlBrcHBNVjdMcDB3azYxN1E4UVFCanoxUFJBZG9wbTdfUk9UUmlPd3JlbHQtQw?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:28:56Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 256000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "1e281970b58e",
+  "title": "OroStar Labs proposes ₹2,000-crore investment in Telangana",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmN0akVIcFBmSV9rb3JKTVoteXdZTUFQX2k4RjIxR1BkaFdfaTdpTk1PSEl5SldWRGljMGRBVFRrWFVOMWNId2M0b0w5TjF0cEJlcXhnUXpvZkpjcmVlRlE0MC1keHlxS3d6R2xmMm9SZE9MclFNYlA1RFEwU1dSalVBZFA2aHdLbEoxbF9zT2hOZG96MlNNVG5seEw4aGVKbktDWG5KQ0hHS0dVbFM3bUhwdHdXWVBkWGliZXdIRmJ1OFHSAcoBQVVfeXFMT2tYVEtHZ2hKZTB4OWdJSzJoMzdWNEZlOUozTGJsN2FKQ1oteElYbFlCM1RSUEVyX3B3ZThhTWl1NkxWVXVndTZfNHNjeGNkWGtBTUZOZVc2SVlWQkNhWWp4U0ktano4NjM2T3I0MDJqRjVVTk9QaUN6azZ2TFRWOVRxaUF0bUpLWnpzQW1xMDJpbnZ1OGFwOURaMEFhNktuMU91R0o2eGFSOW1nVHhSQTd0RjdIT0xINFFuR2RpN1BWUTJYQW5wcHNJZw?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:28:56Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "62f31ad62e77",
+  "title": "Data centres lead ₹3 trillion investment push at Telangana Global Summit",
+  "publisher": "Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUFadW02aXFDWFpKZWpweV92UmR2QTZsRFdOM3YxaEJXVHJCVlRyekx5Zmp1UUhmVFpwSXM0WWp5ai1oTHFPaUlZcWZ3V1JsS0NtVHczXzluM1p6ZFJORWw5MlNOOE9jb2E3S0ZFQkgzZkM5QTRaNm93RnJnMmFHUC1uNnp3VHRDcUpsNm5ZMER3d1FMN3loeXctUU50ZFUwaDdKeWZCRGloOGFzUEVZQXJhT21UdWRTUkVDTm5lQkpwdnQ4U1dnczVxUmpnOFZwVy1EedIB2gFBVV95cUxQYjdxY0hmNXQteHJUUjEwSGR6eHE4RFcwODVQR2lqRmpub1pwbmR2SG5pRHlzRHJyNVZ6RXZkbmF2QlpNb2l5N1owbDhyWG9objJQb2RpYm9zLWJYM0t1TkFjbEhVbUpqRkROM05UM1ZSS0ZSUlYwLUM5UXE3QjFpbDc1ZWJrTnl2Zk5zNHJOSS1jX2xLUWk0XzlrcDRNTnpzSDVmb0wydi1JVDlzaDI3Q1JNS1ZFNlliX2hfVTZnZHg0MUZNSndXRkFqSms4N1FxYmF6a3BGOWc2Zw?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:28:56Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Data centres and IT",
+  "levers": [
+   "employees",
+   "project",
+   "contractors",
+   "vendors"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "a92d521b38bb",
+  "title": "Telangana attracts investments worth Rs 5.75 lakh crore in first two days of Global Summit 2026",
+  "publisher": "ANI News",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaWI3S1lCbkhiRWtSQVdKOXhfcXNLNDRDZE01NzlGWUVBNkxTOS1EdWE3SmdqUm1xMXF1NFBEZ3l2UkllaXZMa0FNQTFFaXRVSzZDazgzTzJBS0JqMEM1S2ZaQV9UdTF5eEl6cTdCa0xTSlZJYUYzSnFfZjNrVjNyY01GT2FLSkY3VGQ1bGN1dURxR0xDZEZVSnNpY2hNVUJ5YURfVVR0YURqYTZScFV4cktyUFBqbHh6cG40Q1ZPQ0VuYWZRRjh6VlBWQkhLbXJVaWg1NERyRUZHNHNoZ2RQbU1oaHVKMGFpYjBvVFFHWQ?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:28:56Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 575000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "b695113d5fe2",
+  "title": "Godrej Properties Limited plans Rs 10,000 crore Telangana expansion",
+  "publisher": "Multibagg AI",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa0UwaTZaRmZNeUV5TlhqMHpVc1BSZjhVU1RtenZYS0h0d2tRaGVqTjBfMVBVcmFScFZmTzN0X1Z3QmdGODNxb3NZNTdNTk9mVnVQcG9XSE1kUXZBVGh5cG9qSlFwZVVycTRTeC1GSXFrcjhTTzB4SkNER2pRVGZ5OFpTczQ1YlVyN1dOclV3MDZoTUcxblMzeVpOQlI5Mjl4ZUxsMUlncDNzYVo2b1l2OE9RdVg3dG1rV0tnYV9GWVI?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:28:56Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 10000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "7bca0b1c0e7e",
+  "title": "Adani Group's big AI infrastructure bet: ₹1 lakh cr investment planned in Telangana over 5 years: What Jeet Adani said",
+  "publisher": "Livemint",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPeEktU0hNaFIzeE05dHBhY25fbjl5NkJFSXRsS3dpMDdzN1hLMVdXOXRXUnpSd1h5TVpXRXZYWXJhWHlWZGNhb2JHX2dzenpiTTE4WjdickhzZFJ5dS1iQjZwVWotMFNhZkdmT3ZHWHM2TmRrMnIzb3NHRThKcFJNOVNLOWtGUmIzNkZXSUtRazY1d0QtM19QMFJTWHZkdk9YdF90TmpFdFFrTjRoY0JqbUlocklNQ0UteTlFXzlWNnoyRXNRdHdpakZpNDR6MzlSWmpWX1JzUkJsdy03YTB0Z1J6c3Q1R3BoRTNNcWNxSmpiRlU5bkRqRTBQYUwtNTM3LWt5WtIBigJBVV95cUxOWVhqeHV3OGMzcjA2YkpNa1g1S0k0U0dSTFQ5MkpuVEh0MUNZQmkxczN3WEdsRHNuWkl5aFRKNmQ5ZWtkZVFnM0tHMUtsRU9KbklKTzE5azVQRC1oT3ViT3FESU5yLXgxQlhud1RRUDktQWRVUFdJeHJYYlBSY3BQNnU1aWplc3hRTEEtbkZXM1ZyZFRmb29NVWs1R3EyOTFFQ0RsbGpTSXhjQ3hwRlprbzE3djB5OE5pZ3RFemx5TFR0a2tXc3dvaHhfWHdLSE1XT0NuZmxZQVBjeEt0T3Jfd2YwVmE1RWRqel91WmhsQmhfNExGNVFIZldOOWdnSjlVSnl0dTRDeVlmUQ?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:28:56Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "5f2e0c68eb68",
+  "title": "MEIL signs deals worth 27,100 INR-Crore in Telangana",
+  "publisher": "www.biltraxmedia.com",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmZjUEkxTTkzRGJZZVg5OUctWDdNT1NpNXdvOGM3cXQyd3B4NGdjYTBvdkthM3ZrakRONjhNMkVXOVh4cEtOVjNXZEhpRy1MZFFCcjRTVHdDLU9pTlhlNjJyM21XbHphd2FlNmZsUkIyV1BaclVjTG5mMUJ6SzlOQlZnY19tazVt?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:28:56Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "1de2d2e11b13",
+  "title": "TerraNova and AirTrunk commit Rs 79,000 crore in Telangana summit",
+  "publisher": "The News Mill",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMC1NYkh2d245dV9MeG96VXdfSnNpZTViNHkyWWJuRWhoMlVoVHBURnBOME9ELWxJdW5SV0JVQzhDOXdhQktROUpNOUVTaEdTVjVCbHNCU3lUb01zYmIzSXJxeTFuMFYwZHZianJMaWthVHFST1pPN3lCT0xRSGFXRUpvRnJ5blFNZVUwdDFRc2Q1WVNGbm5KNjZjOUhZdw?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-08T16:28:56Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 79000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
   "id": "84f9d21effde",
   "title": "Aster to invest ₹555 crore in 454-bed hospital in Kerala's capital city",
   "publisher": "Business Standard",
@@ -516,7 +835,8 @@
   ],
   "confidence": 0.65,
   "also": [
-   "Autocar Professional"
+   "Autocar Professional",
+   "Zee Business"
   ]
  },
  {
@@ -719,7 +1039,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.7
+  "confidence": 0.7,
+  "also": [
+   "Telangana Today"
+  ]
  },
  {
   "id": "02711edd9348",
@@ -1174,6 +1497,28 @@
    "vendors"
   ],
   "confidence": 0.85
+ },
+ {
+  "id": "afd829ff8d23",
+  "title": "PepsiCo India to Invest ₹868 Crore in Tamil Nadu Food Manufacturing Plant",
+  "publisher": "NUFFOODS Spectrum",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdzBSVUhBNTRaZTBOVkJDX1YwcWNzM2tVenBlSFFqUjM5YUJPb2oxUGFFd00tVUUyMk9oMk9wVjFlbnpTWWNjbVl2R0tyNWJZZ2pBTjFOYW1nQ3RYS2V6ZVdYMmxPXzhhYVVCS0wyZFV2MDduYWR2ZWhVUVhSMzZZV0JQOWp2bEtjM0d3RUhRVkRQQ256WmxEZFAwMjNMMTZyc3VXS2wwTVItMG5HMnk3Rko4SVJqYkFqbmZn?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-08T16:29:00Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 868,
+  "usd": null,
+  "sector": "Food processing",
+  "levers": [
+   "msme",
+   "trade",
+   "employees"
+  ],
+  "confidence": 1.0
  },
  {
   "id": "7a01894c72b4",
@@ -2282,7 +2627,8 @@
    "Munsif News 24x7",
    "India's News.Net",
    "Devdiscourse",
-   "INDToday"
+   "INDToday",
+   "ETV Bharat"
   ]
  },
  {
@@ -3534,7 +3880,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "NYOOOZ"
+  ]
  },
  {
   "id": "c1b645b174f7",
@@ -4762,6 +5111,30 @@
    "employees"
   ],
   "confidence": 0.5
+ },
+ {
+  "id": "525779f82285",
+  "title": "Patil Automation bags a new order from Defence sector",
+  "publisher": "BigInfo",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNnpqbHVqWi1FR3J6M0NGbGhNaGRZaUxEMV9oblZ4RDlKQlRDaW1XV212UFNXTjNsd0VpUDZmM3o1SHVrWlJ5TVRJeGxwTVZmZXBlWVN1c2x4SXltSUotVGotVmhtSDB5b2RtZ0VhT0o4QkFlek1KRHloYWxtWFFSeGFraWFtaTJZUkRtZVRTSlVWZDB3czUxb2huTQ?oc=5",
+  "published": "2026-12-05",
+  "collected": "2026-12-08T16:29:03Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Automobiles and components",
+  "levers": [
+   "project",
+   "vendors",
+   "employees",
+   "trade",
+   "ancillary"
+  ],
+  "confidence": 0.45
  },
  {
   "id": "2961e9e45548",
@@ -10335,7 +10708,8 @@
    "The Tribune",
    "Dailyhunt",
    "Big News Network.com",
-   "PNN Digital"
+   "PNN Digital",
+   "India's News.Net"
   ]
  },
  {
@@ -13002,387 +13376,5 @@
    "trade"
   ],
   "confidence": 0.85
- },
- {
-  "id": "e8c891437f01",
-  "title": "BPCL Clears ₹1.27 Lakh Crore Refinery in Andhra Pradesh, but the Government Still Has to Sign Off",
-  "publisher": "PSU Connect",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTJoU0F2OHRkeGZacnd1cUdjVUt2N1RKcjhUMTRTb2plWWtyV05ZRWhjVEdfXzBjdjl3Mll3NzMwRU80eE1IdnFROS03dmN2Y2lZWGQ0OUZEMGR3ZmQ2bjdKOVlNdDd4TTdOcndDenZCaVY0VDlQWV9mQ3RsOTJLa3ljSnRBbEVSckFBUlB1dzI3WmRZWl9F?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T11:33:56Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 127000,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "2950ebba1fea",
-  "title": "Susan Electricals announces Rs.19.39 crore promoter capital infusion to support long-term manufacturing expansion",
-  "publisher": "India's News.Net",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeHpMcFNSRWktd0J3TFBHbFlVd0Zud3Jtck02RmhuVDB3eDlSdVBmb0ZnTTB6djdTeTVwMlg4ODBnWDBpLWFHOEpaS0JrdkZsR1R1VHo5ZXY5c2hDcUU3b0JGOExTejBPLWpIYk4tY1p0eU84em9FMW5aa2JxbWpWOGRwM0R4QnVaRVBRX0QyZGZFSURmUzVaNXJjOFl0eUVWWFNlM1VURlBEa1JxTzBEeGVmNFlDZVhQTzRjMzYybjFOR3c5Q0VkOTR3Zzc4RjhlMjY4UWdzeTByQW5wb3VWR2I4Qlo0eVhy?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:19Z",
-  "verification": "unverified",
-  "state": "Puducherry",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 19,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "3c2811eb3b46",
-  "title": "ED Attaches ₹12.64 Crore Le Royale Palace Hotel in Karaikal Over Alleged France-Linked Hawala Transactions",
-  "publisher": "Sprouts News",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUtaWHB5QmctNUFHOTAydXpBVkVmZS1zaDA0d0VaZjNJYXJWb0pfMnQ1NUhxcGY3YUt0ZEY0LWw5S0JFeG9RZy1INVRIM2lMcVY5T0tta2gzWEczNUFpQ01fMm9fODNUVXlXdmNuUTlpVW8taF9TcmdWMGFEcFRfR3dR?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:19Z",
-  "verification": "unverified",
-  "state": "Puducherry",
-  "district": "Karaikal",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 13,
-  "usd": null,
-  "sector": "Hospitality and tourism",
-  "levers": [
-   "msme",
-   "employees",
-   "project"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "bb7cf60dc4e3",
-  "title": "Swelect Energy approves ₹9.27 crore investment in solar subsidiary",
-  "publisher": "scanx.trade",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX2wzcDhOb3Zqa1JyVlNmMjZOVHdURENjRzN3ckhTLWt6WjJTaGdfYnRkeDFRNVMwYjhWU3d5UDJSTHVJOUFTS0FMTDBidzVVblVKTHgyb2FzQTNlZ2VkcTN3TFlPX0J3bnZhRkhYd0I0QTZXcmJFRjdZRFZBdTZhM0JkZDk0OVlxS1lhNkxmUDJzaGI2aTZGcTRQLWtDa3NFS3gyYXE3VHNuaFh6WWpzdlUybmFoOS15UWNR?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:17Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 9,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.8
- },
- {
-  "id": "01ee18c2469f",
-  "title": "She quit her startup job to bet on coconut shells. Today, her business earns Rs 3.5 crore",
-  "publisher": "India Today",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMUZqSWMzYmRDemNzc1ZxM1JjeDNPNWlQLXJkQVBieFNLU3Jjb0xZMFBPMU1oTW9DU0NMUjBvdy1jTkp4cnhkeXJWZTRDWFBYa1lsaU5taGJaNy1adE1qalFoRGdxcEdoc3dQcDctWVhtZk41SUY3bmIzOU9PNUpQQkczcEVRN01BRGJWYlZkVGdLbkJBOU9rRzZBUkJINXBCU196a1NvSlpMYW93RFR2SDYwRW9PeGhuMUxsMWZPeUtBd1BJMThCOG0wTjRBQ1dIOXpBWmsySUNVR2lVN1ZwUtIB5gFBVV95cUxQQm9sNlRILWFxY0l1ZHV5a3NpTzBBN0xIVnlwVy1mM1BfLWtMMU9TVTkzY1M2S0dRV2cwb1pZMlVMbE5XRm5TOFdpTjQ5a0ZMcmlkUmdkUkVIdjAzeVpOY1BXRGIzRkFpdnhwc1hodmlCYk42WEgxYlR6YTgtRU15RFRXYTdaRlRVWkpsQ3NSRmM0amtmcWRBU21GZEJqRVNCd3llQVJvVF9hbEpEYkZ1ZXpHd2FsYzM4bmVfM0NBVGhPYldkSjU4cHBxaWRhRks3dEtuYXpFbVVmeF9DLXY3RVByZTFIZw?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:17Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 4,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "1e34a7a3e127",
-  "title": "Eloor Chowka-Cheranalloor bridge project clears revised sanction of ₹36.22 cr",
-  "publisher": "Onmanorama",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjJBdTNKRzBUclEyOVc1VUF3Z0I2S1BMb0JyTmkxZ2NTRUloSjd0YnhlOFdPQ1lJRlFBeV83WnR4SDhxcWZ3VF9rQ21BMWY1OHpNUnBpMTNqVHpUblpBR1dvYzN3MG4wazJVUDBDcFhhNmhWcVJsNXBYZmRjbUxFOXVwNTJRc3ozMzFFWkJ4dlEzS3J0VFhZY0ZnNW93V2Y0NWhUUDQzM0pibFpVc294dFdVUk42MDRDNmMtUG9aLWgyeURsSERReHRsSE9GWHQ1VUVB?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:17Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 36,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 0.8
- },
- {
-  "id": "b78057911c93",
-  "title": "SWELECT Energy Systems (NSE:SWELECTES): Why Did It Invest Rs 9.27 Cr in GNU Solar?",
-  "publisher": "Kalkine India",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FHWFlabEFrRnViVGZBSVFaV1ZmR1E1UHJpUk1BNnl1alcwU0hHZFlzQmtBTE9Wb2pmMmxCQkdiRTRpck5UNGh3SzdSMUJkVjV5Y0ZwSWc0ZGVHb3dJMEFVSkhMVXFuaXZBbDZwMkFhY2NWR2xvSk14U3diVmszVDdiWUU5aUdNRUNITWctdkhjeThFaDlETHlCNU9NMXUzbmFTMHpuVW9PMmVRRFhqeWl0TlRlazYtMGk1aVEtcmlodw?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:17Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 9,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "42d311f6e695",
-  "title": "SWELECT Energy Systems (NSE:SWELECTES) Commits Rs 9.27 Crore to Expand Solar Capacity via GNU Solar",
-  "publisher": "Kalkine Media",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd3RrNU44Y2laYjBBRWhDelc2QjF5YnhWdUFjdUNYSy1KQ0hCU25zc0ppc2NBMGhEaloxU0dGM1R0UzFCRGg1elBQS211SUJKWkNyV2dIZXJlcEtwTmp1NnlVcDBTZXQ4OE5fSU9Yd3ZEUjhWVTgycmRBOVFtNFFMYjNCNUdfSlBfOVA1eHMyOEJPd0RPeTM3ZkhlTk1qcS1uQnE4TDlSNEtscW4tMXJHVWJiQ3NZTURveTNsVFVNdjctRnB1WFVNUnNZNUxoWEM2cVJnRkppeGd2UQ?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:17Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 9,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "2d21ff9f1cc5",
-  "title": "Kerala Pooja Bumper BR-112 Lottery Result: How Much Rs 12 Crore Winner JC 234427 Gets After Tax, Commissions",
-  "publisher": "Goodreturns",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX1l6LVByMXlnQnl1NjJtY20zSjl3QXdISFhzQldGMDM5ZlZ5aGY0SjM1SWVEM2pub2hrOUJpeXdqakpGcWRmdWhVMUhmZjZ6SW0yTDdsOG9McFNYNEtjek1zcThUZ0wtVC1wcVdyeW5BN2ZRTVJ4b1NzQ09pTTVUUmhPT0VVNkNNdVlvOGFMaHFsUEN1WnptYl9LUmJDWHR2d2EyVk1jTk5qeXFHeFIyem5YSWdtVXEyYlZZZVJzMTZ3QmNxRnZTdGRGNzRHZDJ4WmtLYzlBTjdnZw?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:17Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 12,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "09ebd0bb7ab5",
-  "title": "Tamil Nadu Secures ₹58,214 Crore Investment Commitments Across 78 Projects, Creating Potential for 65,786 Jobs",
-  "publisher": "News on Projects",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHJFSUtSRUFTc0h0dzVvLWd5YlhXNjhWQ3FWUEpOYjhoazlTMlQ4bFdWaExUQmcxa1N4LW92ZkNXcExMOS1VTnI1T0IzSUxDbGRVNkxxOVZSOG9WeDVLaDFRVDVCZzdWNXNZY0FjLUVpWG50dDFLbmpKSjdPbjdBLWY1R2o5VUNNVkZQeUNDZW5aZEF3MnZaMXplODBvRE9xaWQ2TGoxQ05tNDJKeVc3WXFEUnVjUlBFcTRJZGdHT3NrOFpGMkVsXzc3QmlGVjFCaHNWRUpMTWFpY0do?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:15Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 58214,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "e14e598ba75b",
-  "title": "Senior citizen loses ₹4.28 crore after cyber fraudsters lure him with a lucrative investment offer online",
-  "publisher": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOODhwa0tHNl9lWlNQNUNKVm44TUlONTVnZ2Fwa2dOSC1kOFBwbExrNDB2aHAwOHJncEtsSl9xNHhKNERIVlVybkVYUGRCZi02d29RZmlwZFZnRnJ3YkhuX2V5X2FWYUJHWWhaWEstZEcwaXQ2RjBNazFJZTExdDlkOVZsNDAxeERwMWMwNkVrUUNxRF9qWjEyNHVNdVpKZmFBTVJtdW5yVEdtUjdkNXR4bHNlZ1JVZmlvMzJ0SDFwNTlieDlJcDQ3SExlMjQ1UkZqelczdWZ2WGF1Y0dodTk3NGdmTEcwUHB1OHA1MDM5UUsxTTJETUZGMm9aZHhvUGtPY09BdlRPM1VqUnE1b1HSAZMCQVVfeXFMUHRtVTJUWmtyTi1YNG1hUk9XekQzM3lqX1ZCMWM2ajlMdTdlSkczRDI0Qlp1LTRNZTZtdjFfODlTTWtxQ3BOQkZzazNlS0dZQ1FFZlBxcXF5SnllUFFFb1lDZGRTLXhGODIzUTdkQTFfaGRIRjZGVFdGc1BrUUhJaUdiVER6aklvRThOMG1ZUHQ0Rzlzamx2dHNsY1lLY01QeXhTZzkybnNlcVZSQmh4M0t1aEZGS2xBN2YxdjFHTHJvWm16UEw0T2dfajc3Y2I5NHZlS0pxWkZyb2pPeWtoZlZuZnJ3TUNmTEtCeVlFcmV4ckk0SDhTaC1NUG9HanFaU0pLeVhfS3h5UXk4Y0ZiN0hJeVE?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:14Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 4,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "c33955be35da",
-  "title": "Telangana HC impleads CBI in Rs 500 crore SBI loan case",
-  "publisher": "The New Indian Express",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcXlkaVZ2eVhQYWR6TmJOZFJzWUdjbnRMMExUajViY0c5R0hXbmFnU2lTc18xZDZtbi16RTJ5cVpIVXhMRHRtUTFodVFSWlE4QWhWZFhDaXBEN3NzZ2JVeXdyQ20ybE1TRlBtSVZsNlAxc1cyeld2VzZtWkR5VHM3VlhFREI4X1NTeU42dENEdFBSMTBqcDhaM0doOHJZTGNaNzVRajVUR3NRM2R4MHJ6SmpfMVVPUTJm0gHGAUFVX3lxTE5WNG9pUzF4azVJOW9wOFlsN3JEeUUyV2huSDNwMGowZDVxdWNfT2hrZG1wNm9lWWN2UFQzWEVUemk4US1QT2hmYk1kRUduQ052Q181STJGQmZsOGk3VlVnN1AzQ0hQVy1IQW9qOUh2TUhjLW1fdnByRnd4bXZSa01WU3ZDWXMzMkVHeDdPbXp5MlBaVVBlVWcxek1qNDdGWjRKOUIzNk5UQndsdDBUd2dHVlZtVWJGOWZaTzRWbHFaS3VuMkZqUQ?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:14Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 500,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "a0a4adafac61",
-  "title": "BPCL approves ₹1.27 lakh crore investment for 9 MMTPA refinery, petrochemical complex in Andhra Pradesh",
-  "publisher": "ET EnergyWorld",
-  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPamNvaXRBUXhRd0o4QmFWZzZVdEZHRThKbjBnckNYM3NUZW9VUXp6bkFJdkN6TXVucldNeE9zQ3BVSHZOY1ljSldhWVZKeVAtZ1lNUmNJdUwzaWJzTVM2Q3BaSVhxZS1kVkpFRzQ5UzAtMmd3ZzZ6eVh1TVI4aGMtZ3FYYkdCQy1CemRWUHJLdmEyUkJyTGNlTGpnN3E2Znc0RW00YXc3SEdPaloyOVQ1ZEpNb3pkb3hFVVRoRjZxVVNlN2ZWQkRzWUhMVUhCY2FpVFVKNEdrNmxDSUlOcmRDci03ekRrTmh6dmZ2WEVHSHBuZUtyQnUxUWlMT2NZLVBBUFHSAYcCQVVfeXFMTmJvcy1mUF9WY05fRzhnMlhKTldDU3hBeVNKY2FCZ3ZkOThVWERGdlcwajUtLWdEelRHM1hvTk96OXNQbl9GNk5DWG9kZzBEU282UUhyVC0tRlVoUlJ5OFVFRzNzMUVWWFh6UGxucy1tMEQtWThZWXFOY2hnaG9UR1JNX0k5RXllT3BZRkFaU2h6QTMzYVEzZmhYUVpib0o0RWhDN05wdFdJNDhzUERrM0dYQWpIYnJ0Zzh4Qlg1SFN2c19RYm4xcUVCb2VmcmpUVTd0eWlXSU1JbmtIa2dET2V6eUxkdFkxbVNVVl81TTNEOENaU0ZLTFZlOThmTHhWNThobV9aVE0?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:12Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 127000,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 1.0,
-  "also": [
-   "The Hindu",
-   "ETV Bharat",
-   "The Hawk",
-   "Indian PSU",
-   "The Economic Times",
-   "CNBC TV18"
-  ]
- },
- {
-  "id": "9ebc75128064",
-  "title": "Andhra Pradesh Cabinet pitches for investment protection",
-  "publisher": "The New Indian Express",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVWliR2JiMzdwTVZYampCWG5WaWlndW1pV25idHVEV2VGVF96Y2pMYl9sNFByelBhc05JWVg4TVc2b0N4VHNzVUJrbThpYl9EZVZpdkJaQ0oxcnlTWUxEN3l6dDNZaXJRY3EwYkE2Q2stMzl6ZFNXMENsQVlTT1ZsUUtjWU12TXFzSHdBQm1hM2M0b3FzTy14QkdTNlJCdV9mUkpNdU1POTN3XzhqWTlxSG80WlpqQU1IWkxVM21TTXXSAc4BQVVfeXFMUFlVQ0lUVE80MVU1MTEzU3RQLXluUF9PeHd6WFlTNjNmZURLYWpYTFhaNmJtT0hhTHF1S3BuNERxdW5tR3VwOGs0Ui0zdG1OMU90cU1vYlliM3UxSmpvSnU4SUZFaktzZG5XOGxaYjRDOW4zakZuajBPUVpFVHdndmdrQUxtZ0kwTFpJMXdBTkVjeHkxcDBwRGpJdnIya2dja3VIZzBHd1FuOThoZ0c4dFMzN21sMzNxa1NnU25OUTh3dFNxSFE5QTBxNEZZdFE?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:12Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "f71ac5f108aa",
-  "title": "Andhra Pradesh clears ₹1,800 crore Saint-Gobain glass plant as Yokohama plans tyre expansion",
-  "publisher": "Maritime Gateway",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWl9HSVRDazZRWmU3NzBDSFlSV1hKN2gtWU4tN1RoNTZUV3hZd0h1TjUtaFhVNXJRZG45SjVDVjU2YkpDdUZsXzJJaTNCa2R3LXV4TVNURnY2Y3Y0OWR5V3V2ZE80MXoxVjFIX0Q3UEtpRkZYYS1FcXR1Q1FlWXZmR2JrQTF5ejhVeThfdDkyVWtCY1liTjdzVzNnLUlFSTlicmFNQlhBU1Jkb1VpcDJVTFh5ZU5HNlJtaWFiS1M2bVRyb09QZldNZ2lNd2k?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:12Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 1800,
-  "usd": null,
-  "sector": "Automobiles and components",
-  "levers": [
-   "project",
-   "vendors",
-   "employees",
-   "trade",
-   "ancillary"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "179c0c31ede0",
-  "title": "Jai Raj Ispat’s second phase to bring ₹3,378 crore investment to Kurnool",
-  "publisher": "The Hindu",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRG5TazFyd1NpYW83V1VpZXJEa3ZaTURQNlJVOHpFVzM1TmdQRVRtYmRiYjNKZnB6RFlZbnNub19sMmVPWUc5LTNZSFJaNTFqMllsWExYM3VrYk1BRUhud3BicDdzd0QycFBqVzN0a2ZySVJHVmJuSkZ2OTJDM0pGOGZnS1QwdTNtcUdmbGhxMUxYTmhMZ05xMlZxV0c4aDl1U0N5MUdOdk9WdTVWTC1zMXV0MDZVUjRoYWJLWERZSEtBR3ZZQk9icFF1UTlGNFlLaEhVU21XbkdGVWPSAeIBQVVfeXFMTzJoZ25xckZRdmxWWW0tZHRDYmlUZENLVlNvTjhFdXluVE9Ca3hmVXVMY3dYa0NlLW1BVVl2Qzl1RlFKc05RUm1wOU82SG93dmk0WU55RWlwdkN1Qmd6OFFDTDNwSnVMNkFLMDVIYjI2X0xod2tua3I1V3dJdkIwbUhiZzY2X1dPRTJLYkU4MFF2eThmeXoyQy1tcF9LMzFBWUlUNnc3elRuTVc2Vkh1NEpRT2YyNndNTGxhRk5jYmRGT21MOTdmaTNrUUF2clUzdGQyTkJkQmRjSzI2MGd2d2tjQQ?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:12Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Kurnool",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 3378,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "158edb1ad3b2",
-  "title": "BPCL clears Rs 1.27 lakh crore Andhra refinery, targets July 2032 start",
-  "publisher": "The Financial Express",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbE01dmRlSG00aDBsUGNrUm14RWt6cWcwYlJJX1pOdzN2Q1E4elRiTWxULVNscEVzUDVxM2pDeXhSTUE5b1p3Rzc3MGw5cmlfRmtIVmlfT01ubk5TQktnWUtJOWswcmNqMS1sd3pZSTRDMDZrYmprZFhUSWpnUi11ZkRtSGNFY3ZmSXNrSHluX1lzM2VWZGVaWVdlQUhiMjhlVDNjSDZPM1hrbFVuM09CUEpsNjk1cV9rQndWYVBic2kzWDlnZS1GNXln0gHQAUFVX3lxTFBmejY5ZG51aHZad0hxQXJ2VXV0QlZpU2N5LXVodXBBWDdtWjg1TFl0bVNDVVJRN0dGTW5BMVh0cDVrWjB5TlZJVlotYldDUDdKTnBPd3podXFxdXBFUDc2VHNweVhnUVozaDFxOGx5WmRDelh5dVhTUGtXdk9ZM0xGMkVpZnhnU3ZKUGZYZDBrbDFVcnFMY05OTWc4aTFKTEZEaHY2eXE4cUdsd2dlNlJQZWpsMUNxV0s4TTNKOTdJX3VDeEZvWGE5dDZWQXk4U04?oc=5",
-  "published": "2026-11-28",
-  "collected": "2026-12-02T08:30:12Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 127000,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 1.0
  }
 ]
