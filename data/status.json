@@ -850,9 +850,9 @@
   }
  ],
  "run": {
-  "started": "2026-12-09T17:01:31Z",
-  "finished": "2026-12-09T17:03:35Z",
-  "seconds": 124,
+  "started": "2026-12-09T19:28:43Z",
+  "finished": "2026-12-09T19:28:43Z",
+  "seconds": 0,
   "sources_total": 47,
   "sources_ok": 45,
   "sources_failing": [
