@@ -1,5 +1,19 @@
 [
  {
+  "id": "83beff22f7bc",
+  "feed": "Press releases",
+  "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+  "published": "2026-12-09",
+  "collected": "2026-12-09T11:05:59Z",
+  "summary": "The Reserve Bank of India (RBI), through a press release dated May 25, 2026 , announced the constitution of the Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) Committee to assess the opportunities and risks arising from Quantum Technology for the financial sector and to recommend a roadmap for quantum readine",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
   "id": "7f4e45905230",
   "feed": "Press releases",
   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
