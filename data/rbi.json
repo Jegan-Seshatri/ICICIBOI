@@ -1,5 +1,19 @@
 [
  {
+  "id": "7399f2063649",
+  "feed": "Press releases",
+  "title": "Second Meeting of Payments Regulatory Board",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
+  "published": "2026-12-09",
+  "collected": "2026-12-09T17:03:28Z",
+  "summary": "The second meeting of the Payments Regulatory Board (PRB) was held today in Mumbai under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board took note of the major policy changes in payment systems, developments in domestic and cross border payments and the measures being explored by RBI to safeguard digital ",
+  "tags": [
+   "Payments and digital"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
   "id": "83beff22f7bc",
   "feed": "Press releases",
   "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
