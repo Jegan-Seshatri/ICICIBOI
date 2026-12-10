@@ -1,5 +1,112 @@
 [
  {
+  "id": "1081e8a51cdb",
+  "title": "Telangana signs 18 renewable energy MoUs worth Rs 1.58 lakh crore",
+  "publisher": "Power Peak Digest",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYzkzM19MbDZkaTNtMm12cjRWbFphQXN4Zk9RTzBZU0t4cWpwWGZhYkpOdWdoU3ZFRFo4cWVzWjR3SVR6Z3pVQ0ExdklLYkE0TnRCb0s0S0NrbnRlUmFwRkQ1M1hZZ2pQSTZjTXNYR0phUGRPY0VMS3JTWW9Ucms?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-10T22:38:21Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 158000,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "3011ff8b4dc1",
+  "title": "Endurance Technologies Approves ₹43 Crore Expansion to Double Front Fork Assembly Capacity at Its Kolar Plant",
+  "publisher": "Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9fVUprVm9oVDJZSTRvRVdqRzVmNzVQRXN5aDNWdndBVUdNYlh4ZWpRd3pKbXFPSDhjLThZ?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-10T22:38:11Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Kolar",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 43,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "3ac00d3c0f4d",
+  "title": "Endurance Technologies (NSE:ENDURANCE) Capacity Expansion 2026",
+  "publisher": "Kalkine India",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb2x1RDRpOWNxdDZ3aWNuMm9MYjFJcGhlU3EtSlRWRVNaN2NaOF9rMVNfekRjeFhZbWI1WGhvSHdjVHh2Tkxra04yQk1kOVl5TjllNWRRTC13bVJHNGpnRjUtT2ZaUWpnNzZRS0NodFljY2l0bnBBMTZ2a3VlcVFnYTBFWGhnX1RJc0VNdXcwM25SV2tCci1WbGNPejZyOUJVbTcwQ2IyUWpORml4UUtrNnRySW5hWGcwelI5Y2Q0YnVaQVNaT25Hc0F1VQ?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-10T22:38:11Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
+  "id": "a3c8541bb455",
+  "title": "Milky Mist Plans ₹675 Crore Perundurai Expansion and a ₹250 Crore Baramati Plant | EquityBulls",
+  "publisher": "Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvNVVldENLdUdTdEY2bWJULVZfMVY1Y0d4a3hEMldJZjkxeGhXWjktTWNib1NTVU4wbHBj?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-10T22:38:07Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 675,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "14252ba75cb5",
+  "title": "MTAR Technologies Ltd enters into MoU with Government of Telangana | EquityBulls",
+  "publisher": "Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE95cm9ycDh5NnNCNmxJSWp2X0xxazhTdTMxVVhKRm9rLXhiT0dmMWdnRmNqb0FUV3lGMlZz?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-10T22:38:03Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "2c73c439c207",
   "title": "NH 66 work: Keralam paid ₹5,580.74 crore to NHAI for land acquisition",
   "publisher": "The Times of India",
@@ -920,7 +1027,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "https://megaproject.com/"
+  ]
  },
  {
   "id": "52006123df85",
@@ -1198,7 +1308,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "The Hawk"
+  ]
  },
  {
   "id": "6950bde82368",
@@ -1333,7 +1446,8 @@
   ],
   "confidence": 0.85,
   "also": [
-   "Business Standard"
+   "Business Standard",
+   "https://megaproject.com/"
   ]
  },
  {
@@ -2340,7 +2454,8 @@
   ],
   "confidence": 0.8,
   "also": [
-   "KNN India"
+   "KNN India",
+   "MENAFN.com"
   ]
  },
  {
@@ -2646,7 +2761,10 @@
    "trade",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "Deccan Herald"
+  ]
  },
  {
   "id": "83df3e08112f",
@@ -5289,6 +5407,33 @@
    "vendors"
   ],
   "confidence": 0.85
+ },
+ {
+  "id": "5c915efcbfcb",
+  "title": "Triphos Power signs INR 500 crore MoU with Andhra Pradesh Govt for C&I battery storage projects",
+  "publisher": "pv magazine India",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSERZZlZPd2N5c0l5N2Z3V1EyUHYxckNCMkg2OE1zTTlDR3RZUlItbV9MOVU5bnVjZ2NZNmtRMUFRMjA3Vmd1RkMybFVCWE0xalF6a01XOFZGbXVmeFBET0NMZkk2NjVNVzY2UGZ1RXJwMVhpbEh2SnhMeWVYVXZlMmpVUzBTTl9TTE5iUWlwNXlCZ2U2Sy1GM1lRSVJaQW5VTmIwVXVYNlVwdmhDcWR5OUlraEktT2ZSSE1kWG1vUk1UdkhWT0ZBdUwzN1pNOG83T29raU1lNA?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-10T22:38:00Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 500,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 1.0,
+  "also": [
+   "SolarQuarter",
+   "India Education Diary"
+  ]
  },
  {
   "id": "e1ec04933c08",
@@ -13226,132 +13371,5 @@
    "employees"
   ],
   "confidence": 0.3
- },
- {
-  "id": "aef8d73a2a1a",
-  "title": "PM Modi to inaugurate major Delhi Metro corridors, launch Phase-V Expansion on March 8",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV2tVb0ZNT1ZYN1U4SzRuZGpGUmE5X3llek9hWEVPVTlUZVlqYjhxVHJPQTJ1ajg4Q1ZESUhReWxfVktUYm5oWFZWV3U2U0tSRHVwS0lDOEN3VWk1djZubGJXdFpoREE0S3lPcFJMdHhjcVhSZ3FmNTR6N3QtZ1NYQVM0VjZlZEl6ek9UUkJfOFFab3ZlRlZHX2tuUGdoMS1Qb0Z1R1FwOTVjZklHaUgwcmlMVG0wU1NEM3VucTB6Uno?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T23:06:19Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "operational",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 0.6
- },
- {
-  "id": "92daac2dec47",
-  "title": "V-Xpress Karnataka Expansion Adds 15 New Outlets",
-  "publisher": "Urban Acres",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpT3pNeG82SEFjZTRKZHVJUTMwa3VUeUF0X2ZrZEV5blhuYXRhNlRLOWlZTEVIQjJ3TjVoa2IxZ1JmMlhnX0Z3cG51NWFGcFJjTEQ4enRXUkJMWWxRbldDN0d2T1J3NmJ3TGp3N1kwMFlLUTNraWhWNWRB?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T20:21:34Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "aa42924de88b",
-  "title": "PM Modi unveils development projects worth Rs 5,650 crore in Tamil Nadu’s Tiruchirappalli",
-  "publisher": "DD News",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUlhVFpRdWxVMXFvV0JKYXVPRlVycF9ZQVA2QlJnVmZfclNnUVdRa2NYVUcyX1N0VzV6cXhKU2t6T3JkWE5BbXVUSERCMndvcGJJRms0NjExRWhxOWxwdGJReXdFYmlVXzlBR2g2Y21pQzYxRkRTNS1ScG5na2ZIRUYzV29SSjljUDlLbjdqY3Y0Y3pmcm82cmZqczZsVGJBcW5mYXpYQ2tKNk9rRXVteDBPSQ?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T20:21:33Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Tiruchirappalli",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 5650,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "240cf44100cc",
-  "title": "Royal Enfield Investment: What It Means for Flying Flea",
-  "publisher": "www.motorcycles.news",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWFiQVJxQkZYY1JhQnNFOHR6LTY4LTgtc3NpeWsybDJSQ1RuMERtOVJpZXQ3Vnc0NjBSU2FOLU4wMEt5cWpUNXA0VjhEanJtUGFVcV9KajRiNW1WY3FRbDRGRTNYTlRMSzhBSXF4ZzV4SzZTNlN1bmd6dklYY0VnZUZWUlhYd0FtZWtxbWlKWDRZbE0?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T20:21:33Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
- },
- {
-  "id": "c9e04541687a",
-  "title": "Tamil Nadu: ED attaches 21 properties worth Rs 228 crore in investment scam",
-  "publisher": "DT Next",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU3hGXzBLTmNyVFU1MHJhZ2NLNXgxeVpNMmRPSUlBeFBDQzBCdDV3b01BYlhxdWFPeU82RXowWjgxN2V1N3ktbmJleGVjNVJUUzdXVlMtNWNIaDlwTXNLeW5jbTE3cXJYSzBiZWVBM3dORDFmRFdITm5CSXdOQlF1MzByblpYY19hMFgtZzU3eFhyUkpwcUZQWXFDYkJNckNWRFFGVUVlLTdMUlctLU95T9IBvgFBVV95cUxOaWR2ak51M1UwelZwWldtYmMycmNpdWJTUjJHTXZ0R3U4TlNZalM3ZXk2MVRQR3VuMU5QNWtmNGwtRGctMXNWZ2xESk1oWVRaZ2FweExtTzZVSUJXZ3NBbm15TlAzY1FuM25MSzk3d1ViR3RYelhqODk4U3YxVjJ1aWV1OUdNeVNVYVdIam5sUHdMRGthVktqMVo2a0VmRWFXdWt1alNYX2o5Um96cWQ0bWlMT09HeEhMZk1ZSU9B?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T20:21:33Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 228,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "192d9e6858c1",
-  "title": "Cabinet clears Rs 3,175.08 crore for widening NH-167 to four lanes in Telangana",
-  "publisher": "DD News",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMWF6bFVQVlhqdnM3ZDRINDRQbm5vam9hRkVqUE1WQ2xOTklJRWpoTHV6VndkeEMtbWNSZjR0R2V1QXZYN19NVHFkWExac2V0TTVDRW1IdFZEbUM1eWJGMU9nOHNlNFpPVUVTa3hPMU85X1JseVJvWFJyYjFQVXpsQUJ1cjZFeWpvM3kxZUw3Ukd5Zmx2Qlp5ZHZSSW9lLUYzUkMyQ0dxdw?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T20:21:31Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 3175,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85
  }
 ]
