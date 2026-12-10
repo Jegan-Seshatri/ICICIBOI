@@ -440,15 +440,15 @@
    "name": "News: Andhra Pradesh",
    "url": "https://news.google.com/rss/search?q=%22Andhra+Pradesh%22+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-10T14:13:58Z",
+   "last_checked": "2026-12-10T16:55:37Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T14:13:58Z",
-   "items_matched": 50,
-   "items_new": 5,
-   "last_changed": "2026-12-10T14:13:58Z"
+   "last_ok": "2026-12-10T16:55:37Z",
+   "items_matched": 52,
+   "items_new": 3,
+   "last_changed": "2026-12-10T16:55:37Z"
   },
   {
    "id": "news-tg",
@@ -458,15 +458,15 @@
    "name": "News: Telangana",
    "url": "https://news.google.com/rss/search?q=Telangana+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-10T14:14:02Z",
+   "last_checked": "2026-12-10T16:55:41Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T14:14:02Z",
-   "items_matched": 96,
+   "last_ok": "2026-12-10T16:55:41Z",
+   "items_matched": 99,
    "items_new": 8,
-   "last_changed": "2026-12-10T14:14:02Z"
+   "last_changed": "2026-12-10T16:55:41Z"
   },
   {
    "id": "news-tn",
@@ -476,15 +476,15 @@
    "name": "News: Tamil Nadu",
    "url": "https://news.google.com/rss/search?q=%22Tamil+Nadu%22+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-10T14:14:05Z",
+   "last_checked": "2026-12-10T16:55:45Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T14:14:05Z",
+   "last_ok": "2026-12-10T16:55:45Z",
    "items_matched": 53,
    "items_new": 4,
-   "last_changed": "2026-12-10T14:14:05Z"
+   "last_changed": "2026-12-10T16:55:45Z"
   },
   {
    "id": "news-ka",
@@ -494,15 +494,15 @@
    "name": "News: Karnataka",
    "url": "https://news.google.com/rss/search?q=Karnataka+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-10T14:14:09Z",
+   "last_checked": "2026-12-10T16:55:48Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T14:14:09Z",
-   "items_matched": 54,
-   "items_new": 10,
-   "last_changed": "2026-12-10T14:14:09Z"
+   "last_ok": "2026-12-10T16:55:48Z",
+   "items_matched": 55,
+   "items_new": 5,
+   "last_changed": "2026-12-10T16:55:48Z"
   },
   {
    "id": "news-kl",
@@ -512,15 +512,15 @@
    "name": "News: Kerala",
    "url": "https://news.google.com/rss/search?q=Kerala+%28investment+OR+plant+OR+factory+OR+MoU+OR+expansion+OR+%22foundation+stone%22%29+crore+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 3,
-   "last_checked": "2026-12-10T14:14:13Z",
+   "last_checked": "2026-12-10T16:55:52Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T14:14:13Z",
-   "items_matched": 41,
-   "items_new": 3,
-   "last_changed": "2026-12-10T14:14:13Z"
+   "last_ok": "2026-12-10T16:55:52Z",
+   "items_matched": 42,
+   "items_new": 1,
+   "last_changed": "2026-12-10T16:55:52Z"
   },
   {
    "id": "news-py",
@@ -566,15 +566,15 @@
    "name": "Institution news: ICICI",
    "url": "https://news.google.com/rss/search?q=%22ICICI+Bank%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:07Z",
+   "last_checked": "2026-12-10T16:55:55Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:07Z",
-   "items_matched": 22,
-   "items_new": 1,
-   "last_changed": "2026-12-10T05:06:07Z"
+   "last_ok": "2026-12-10T16:55:55Z",
+   "items_matched": 27,
+   "items_new": 8,
+   "last_changed": "2026-12-10T16:55:55Z"
   },
   {
    "id": "fi-hdfc",
@@ -584,15 +584,15 @@
    "name": "Institution news: HDFC",
    "url": "https://news.google.com/rss/search?q=%22HDFC+Bank%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:10Z",
+   "last_checked": "2026-12-10T16:55:59Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:10Z",
-   "items_matched": 47,
-   "items_new": 3,
-   "last_changed": "2026-12-10T05:06:10Z"
+   "last_ok": "2026-12-10T16:55:59Z",
+   "items_matched": 45,
+   "items_new": 2,
+   "last_changed": "2026-12-10T16:55:59Z"
   },
   {
    "id": "fi-sbi",
@@ -602,15 +602,15 @@
    "name": "Institution news: SBI",
    "url": "https://news.google.com/rss/search?q=%22State+Bank+of+India%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:14Z",
+   "last_checked": "2026-12-10T16:56:02Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:14Z",
-   "items_matched": 25,
-   "items_new": 3,
-   "last_changed": "2026-12-10T05:06:14Z"
+   "last_ok": "2026-12-10T16:56:02Z",
+   "items_matched": 22,
+   "items_new": 1,
+   "last_changed": "2026-12-10T16:56:02Z"
   },
   {
    "id": "fi-axis",
@@ -620,15 +620,15 @@
    "name": "Institution news: Axis",
    "url": "https://news.google.com/rss/search?q=%22Axis+Bank%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:17Z",
+   "last_checked": "2026-12-10T16:56:06Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:17Z",
+   "last_ok": "2026-12-10T16:56:06Z",
    "items_matched": 28,
    "items_new": 1,
-   "last_changed": "2026-12-10T05:06:17Z"
+   "last_changed": "2026-12-10T16:56:06Z"
   },
   {
    "id": "fi-kotak",
@@ -638,15 +638,15 @@
    "name": "Institution news: Kotak",
    "url": "https://news.google.com/rss/search?q=%22Kotak+Mahindra+Bank%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:21Z",
+   "last_checked": "2026-12-10T16:56:09Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:21Z",
-   "items_matched": 16,
-   "items_new": 2,
-   "last_changed": "2026-12-10T05:06:21Z"
+   "last_ok": "2026-12-10T16:56:09Z",
+   "items_matched": 20,
+   "items_new": 5,
+   "last_changed": "2026-12-10T16:56:09Z"
   },
   {
    "id": "fi-idfc-first",
@@ -656,15 +656,15 @@
    "name": "Institution news: IDFC FIRST",
    "url": "https://news.google.com/rss/search?q=%22IDFC+FIRST+Bank%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:24Z",
+   "last_checked": "2026-12-10T16:56:13Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:24Z",
-   "items_matched": 38,
+   "last_ok": "2026-12-10T16:56:13Z",
+   "items_matched": 43,
    "items_new": 2,
-   "last_changed": "2026-12-10T05:06:24Z"
+   "last_changed": "2026-12-10T16:56:13Z"
   },
   {
    "id": "fi-federal",
@@ -674,15 +674,15 @@
    "name": "Institution news: Federal",
    "url": "https://news.google.com/rss/search?q=%22Federal+Bank%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:28Z",
+   "last_checked": "2026-12-10T16:56:16Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:28Z",
-   "items_matched": 16,
-   "items_new": 0,
-   "last_changed": "2026-12-09T17:02:47Z"
+   "last_ok": "2026-12-10T16:56:16Z",
+   "items_matched": 17,
+   "items_new": 1,
+   "last_changed": "2026-12-10T16:56:16Z"
   },
   {
    "id": "fi-canara",
@@ -692,15 +692,15 @@
    "name": "Institution news: Canara",
    "url": "https://news.google.com/rss/search?q=%22Canara+Bank%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:31Z",
+   "last_checked": "2026-12-10T16:56:20Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:31Z",
-   "items_matched": 25,
+   "last_ok": "2026-12-10T16:56:20Z",
+   "items_matched": 30,
    "items_new": 1,
-   "last_changed": "2026-12-10T05:06:31Z"
+   "last_changed": "2026-12-10T16:56:20Z"
   },
   {
    "id": "fi-bajaj-finance",
@@ -710,15 +710,15 @@
    "name": "Institution news: Bajaj Finance",
    "url": "https://news.google.com/rss/search?q=%22Bajaj+Finance%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:34Z",
+   "last_checked": "2026-12-10T16:56:23Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:34Z",
+   "last_ok": "2026-12-10T16:56:23Z",
    "items_matched": 36,
-   "items_new": 1,
-   "last_changed": "2026-12-10T05:06:34Z"
+   "items_new": 2,
+   "last_changed": "2026-12-10T16:56:23Z"
   },
   {
    "id": "fi-shriram",
@@ -728,15 +728,15 @@
    "name": "Institution news: Shriram",
    "url": "https://news.google.com/rss/search?q=%22Shriram+Finance%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:38Z",
+   "last_checked": "2026-12-10T16:56:27Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:38Z",
-   "items_matched": 6,
-   "items_new": 0,
-   "last_changed": "2026-12-09T17:02:58Z"
+   "last_ok": "2026-12-10T16:56:27Z",
+   "items_matched": 7,
+   "items_new": 1,
+   "last_changed": "2026-12-10T16:56:27Z"
   },
   {
    "id": "fi-muthoot",
@@ -746,15 +746,15 @@
    "name": "Institution news: Muthoot",
    "url": "https://news.google.com/rss/search?q=%22Muthoot+Finance%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:41Z",
+   "last_checked": "2026-12-10T16:56:30Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:41Z",
+   "last_ok": "2026-12-10T16:56:30Z",
    "items_matched": 17,
    "items_new": 2,
-   "last_changed": "2026-12-10T05:06:41Z"
+   "last_changed": "2026-12-10T16:56:30Z"
   },
   {
    "id": "fi-chola",
@@ -764,15 +764,15 @@
    "name": "Institution news: Chola",
    "url": "https://news.google.com/rss/search?q=%22Cholamandalam+Investment%22+%28results+OR+profit+OR+loans+OR+deposits+OR+launches+OR+rate+OR+MSME+OR+branches%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
    "every_hours": 12,
-   "last_checked": "2026-12-10T05:06:45Z",
+   "last_checked": "2026-12-10T16:56:33Z",
    "http": 200,
    "ok": true,
    "error": null,
    "consecutive_failures": 0,
-   "last_ok": "2026-12-10T05:06:45Z",
+   "last_ok": "2026-12-10T16:56:33Z",
    "items_matched": 12,
    "items_new": 2,
-   "last_changed": "2026-12-10T05:06:45Z"
+   "last_changed": "2026-12-10T16:56:33Z"
   },
   {
    "id": "rbi-press",
@@ -850,9 +850,9 @@
   }
  ],
  "run": {
-  "started": "2026-12-10T14:13:45Z",
-  "finished": "2026-12-10T14:14:49Z",
-  "seconds": 64,
+  "started": "2026-12-10T16:55:37Z",
+  "finished": "2026-12-10T16:56:37Z",
+  "seconds": 60,
   "sources_total": 47,
   "sources_ok": 46,
   "sources_failing": [
