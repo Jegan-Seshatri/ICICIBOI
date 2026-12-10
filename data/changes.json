@@ -1,5 +1,27 @@
 [
  {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-10T14:13:52Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "888 Views"
+  ],
+  "removed": [
+   "887 Views"
+  ],
+  "fig_new": [
+   "888"
+  ],
+  "fig_old": [
+   "887"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "hdfc-cms",
   "bank": "HDFC",
   "name": "MSME payments and collections",
