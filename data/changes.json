@@ -1,5 +1,21 @@
 [
  {
+  "source": "hdfc-cms",
+  "bank": "HDFC",
+  "name": "MSME payments and collections",
+  "url": "https://www.hdfc.bank.in/msme-banking/payments-and-collections",
+  "detected": "2026-12-10T10:59:45Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [],
+  "removed": [
+   "SME Payments Solutions For Business, B2B & Small Merchants | HDFC Bank"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
   "source": "axis-ca",
   "bank": "Axis",
   "name": "Current account variants",
