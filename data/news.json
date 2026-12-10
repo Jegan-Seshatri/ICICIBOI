@@ -1,5 +1,26 @@
 [
  {
+  "id": "7772be98b260",
+  "title": "GMCH plans robotic surgery expansion across three departments",
+  "publisher": "Lokmat Times",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGZzQ2RVcjVJZlhVTlZnVXVnaktmZzRNSTNySzNmeHNIRnJTd3RudkhQdG01OFBxQW55SlJSOTlwUGJuOG5LcEZNX08wX08wb1U5SmJHMW1kSUp2U0RERlVBSkRjOFY3d2RtRFhlT0NxYlJwVzVEVlVFVnBwNFhULTJmMVBLRklyd0Y1STI4V3pxSDJZSEdsRnlYaWc5OWN0Q01uTXZaNlNRSURSRjlr0gGvAUFVX3lxTFBMZnNDZFVyNUlmWFVOVmdVdWdqS2ZnNE1JM3JLM2Z4c0hGclN3dG52SFB0bTU4UHFBbnlKUlI5OXBQYm44bktwRk1fTzBfTzBvVTlKYkcxbWRJSnZTRERGVUFKRGM4Vjd3ZG1EWGVPQ3FiUnBXNURWVUVWcHA0WFQtMmYxUEtGSXJ3RjVJMjhXenFIMllIR2xGeVhpZzk5Y3RDTW5Ndlo2U1FJRFJGOWs?oc=5",
+  "published": "2026-12-09",
+  "collected": "2026-12-10T02:09:07Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
   "id": "68e4a1e79e9d",
   "title": "Zero returns after ₹28.65 crore investment: NRI investors demand cancellation of Jatayu Earth’s Center deal",
   "publisher": "Livemint",
@@ -1387,7 +1408,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "Bilkul Online"
+  ]
  },
  {
   "id": "11e8226b6fd0",
@@ -2981,7 +3005,8 @@
   ],
   "confidence": 0.7,
   "also": [
-   "www.metroindia.net"
+   "www.metroindia.net",
+   "https://www.metroindia.net/"
   ]
  },
  {
@@ -13363,26 +13388,5 @@
    "vendors"
   ],
   "confidence": 1.0
- },
- {
-  "id": "f280a4a772fc",
-  "title": "Awfis signs MoU with Andhra Pradesh to invest about ₹10 crore in Visakhapatnam, 100 direct jobs by December 2027",
-  "publisher": "Business Upturn",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRWp4YXVGYlFYZjN3ay1UUWJmbVMwb2dKSmxOZkc4bEVZZ21WWW5FcG9MLVBIZUFtRzJtRDBVeUJFNVRfMDRvT0VNWVFTcHlGWXhveGNURkZqMkJJTFpreUpVV3J4ZTFoSjNlRG5NT1BIMlVaTlZlYW9DemlmaHd2RWpodkhHN0k1RkNwNnJGTk5NQXRIUFJ6dWxGU2liR0JfWVlSWWQyU0Jud3B6RG9sUjlnTGp1UGZnSFJyY2lZUDlwRGwyN3U0LThoUUFkVk96NEd4MVAyY1l5UHdnZG1wSHY5WHNfSjg4M0pmTllad1V4UQ?oc=5",
-  "published": "2026-12-01",
-  "collected": "2026-12-02T08:30:12Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Visakhapatnam",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 10,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85
  }
 ]
