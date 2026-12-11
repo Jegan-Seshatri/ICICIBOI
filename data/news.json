@@ -1,5 +1,49 @@
 [
  {
+  "id": "1d91dbfda88d",
+  "title": "KSEB clears Rs 771 crore battery energy storage project across Kerala",
+  "publisher": "Hindusthan Samachar English",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeS0xQWtTaUk4YUtLNVV3SFJORmM1R3NpQ2NBRjEzUE1BWFJEbTA0STU5ZTJGNGdlQTgta2tnSXFSeFVLZDNrRXBhMlhpQWQ0V1A5UXhGTkNVODhqTFRLVU4wQzhZZXJQUHF5V1ZCWXVSSzBqTjFzTE5TaHRyLURiSW1ZNExhUlltVTV4eE1Lcw?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T19:48:05Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 771,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "f28652d687c7",
+  "title": "A Labourer Who Never Owned A Business Is Being Asked To Pay Rs 1.15 Crore In Tax",
+  "publisher": "ANI News",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNVg5TGtTcG9jaC1tVEd1SVg3UXZRS0N0dDlPYnVUTVpjSDNHblJmQjZ1Q3RLS2NFbEVxeExtbGNqMjV3aUo3QWFOR1c5Yk9KRWFMT2pIbTdudVFZVlZ1cHpZbG5nSVpiTVIxME5nek8zRTNLcnRaeWFCMU1ENENZZnh1a1I1NFlNdHNuT3RpelBUdVFhWDE1aUZLWk5qbW5NVERLbUhZaWFfelhXS05GU2J0R3hOclBvOUNPSHFZWlNhNGVMeUlLYnFsYkRmMEFLdTFJV3RFbzQ4dmRj?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T19:48:01Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "f2cc113aaa46",
   "title": "Bengaluru Garbage Tender Row: Corruption allegations surface, ED and Lokayukta move urged over 22 packages",
   "publisher": "Organiser",
@@ -81,7 +125,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "Lokmat Times"
+  ]
  },
  {
   "id": "641e27b39c62",
@@ -165,7 +212,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "DT Next"
+  ]
  },
  {
   "id": "35d04ce049f3",
@@ -346,7 +396,8 @@
   ],
   "confidence": 0.65,
   "also": [
-   "Business Standard"
+   "Business Standard",
+   "Dailyhunt"
   ]
  },
  {
@@ -3239,7 +3290,8 @@
   "confidence": 1.0,
   "also": [
    "www.indiagazette.com",
-   "Lokmat Times"
+   "Lokmat Times",
+   "ANI News"
   ]
  },
  {
@@ -13352,49 +13404,5 @@
    "employees"
   ],
   "confidence": 0.85
- },
- {
-  "id": "9594c9447158",
-  "title": "BPCL’s ₹1.3 lakh crore Andhra project to weaken credit metrics, raise debt: Moody’s",
-  "publisher": "ET EnergyWorld",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNGlfMEpfZE9BTXNSRmh2d3NOUkVDTlFRekg4S0pkRFR2QS1Yc2Y1SWdwZEgxX0xFMUxJTTVoOUtzY05wVHFMWHpkVmV1U204S0VYaDlwYTg5SmtXQnY2QzhQY29PZ2FkVGFObHROSDlmZTFrd18zY3JMR0VrOE1zWU5FRzk3TnVVQ2gxWk5KaUg4MHRyc3dGajZKMVBIc2ZoRXdvVENvZTQzZ3lTS0FJMXp0NXp5WjZHZVI0dmszVkNSZXN2WEE1S3hteDJBdzc0VHVCNG9MYVpnM3M4S1locVZSc9IB6AFBVV95cUxORy1hQnVJVVplVF9zcXV6aXpOT28wMy1kWUFSN1pJMDZlZzIxQmxfUHhDbmV3T2pHLXk4dURneURpek83emoyX1NtRlQ4MlRYa2hRZnpYX0VVcUR0NWNyczFnMmxyZzNLcENQbkFfbWJvQjBlclZaaGxXNlE3WXNwZXJ2SU43MTFOcEVhdGJmVVBVUlVHbi1KT0dqTFp3d1FUU0ttVnh4R1FPUjNVNUxVOGdDU3p5RDd4dzVjU3VQdTR6MVp2UHdIV3VndV9YOGxiSGtQUHR3SVFXbG9fTl9NY2hrZGFfRzgy?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-05T22:05:08Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 130000,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "1e0ec6688e97",
-  "title": "ED attaches 23 land parcels worth ₹203 crore in alleged Delhi housing fraud",
-  "publisher": "ET Realty",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUGJReTc0enNmc1I1T3NOVTJiTDlsRmM1VkxvRC03MW1WVzJRZXg4QTdfM3gtbV9rT0tod1hlYm02b0RUTzFtY2V0blB2bXRneDFwcDNjNGFpQ1lOSHVtOFZlUk12ZVctRUhkM2JNbkxPS2VSOGNPRUpYa3VacVNVQXVObWs0eEVlb1ktZG43RklPbThWdWRyWTNnWWdBMGtLY21wN0FaWnNRaXBxZWFDZ0JiMkkwQTNBY2E0TUxzWGtudkdxVlZsYkR1UlliV1pjOVotanN1MWRSMHpO0gHiAUFVX3lxTE1ISnJKeFBKbW1rdE0yUG1TT3d4SGd4ZUMtTVVhSFo5ZlFBTzBCVHF4aFp5Z2ZuYU93VXJjbURJZmZMZktMZTlRN29yRERTOGdfUkNSSWR4cTBMemlURTJHLUhsTC13SzVIU0JWS0FibUJlYkZ0VHp2LW5xOVB4MUhQcWhXdndEX1d0XzAxWHdWamFDR1BYaWwyU1Z3aklmNDdTUDlIOF9Vai13c0pkeFpKX1VGU0JZQkg2ZEkyUTFSS0lGaGxSVU9kWjFyd2JxQi01Q0l2dGRUa0lwNVpwanlsVlE?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-05T19:16:28Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 203,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
  }
 ]
