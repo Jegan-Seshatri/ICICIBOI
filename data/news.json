@@ -1,5 +1,28 @@
 [
  {
+  "id": "8c14af5735c4",
+  "title": "CM Chandrababu Naidu lays foundation stone for ReNew Energy Global’s solar manufacturing plant at Rambilli",
+  "publisher": "News On AIR",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1UwUWYxMnA2MkdfZ0d1emx3R19PZWhfbnY3RERyZFZxMF9GM2RSS3NqN0ctZDVhQUlyblVFRW5Ec2RWZVpCeTRoOWE2YjgwS0h3ZEVJMjdXLVlwNkpwVUQwNXZJTWpydUNVNFhDeXFwYnpNZmlnTlliWUo5TTlrcHBnZXZOSWRLLXRVR0xTTnBtcFdyZmFkNzNEUmdpZkh1eTZ4ak56Rmx1YnFxV1VvajFwZ1pqTmt3R0M2TWcwMUtuV0YtVUh6ZEtKTQ?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T04:59:28Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "construction",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.6
+ },
+ {
   "id": "3717967a7510",
   "title": "Keralam doctor loses Rs 2.52 crore in online fraud",
   "publisher": "The New Indian Express",
@@ -701,7 +724,8 @@
   "confidence": 1.0,
   "also": [
    "NewsX",
-   "Dailyhunt"
+   "Dailyhunt",
+   "The Blunt Times"
   ]
  },
  {
@@ -5481,7 +5505,9 @@
    "SolarQuarter",
    "India Education Diary",
    "ET EnergyWorld",
-   "TradingView"
+   "TradingView",
+   "Energetica India Magazine",
+   "Machine Maker"
   ]
  },
  {
@@ -13359,27 +13385,5 @@
    "employees"
   ],
   "confidence": 0.7
- },
- {
-  "id": "7e9f622b5983",
-  "title": "ED Puducherry Hotel Attach: Rs 12.64 Crore Hotel Attached in Gold Smuggling Case",
-  "publisher": "theopenpress.in",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmZEWkJObzJ3RkNkaFp1MEplY1pDTHczazJ0UjMzaVlOR0N2aTM0bWpnY0JrdnRRZzdNRWMtandEY3p1SHFyM1VBOEdVNnNCRHctSHhMRU9KeHhqWmttcjhPMTI1M2x2d096dy0zYjZxc0FxcGxoa3c3ZDBnWHRWNkxjalRYbk1RQ29XeUNOaTdVbEk?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T23:06:25Z",
-  "verification": "unverified",
-  "state": "Puducherry",
-  "district": "Puducherry",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 13,
-  "usd": null,
-  "sector": "Hospitality and tourism",
-  "levers": [
-   "msme",
-   "employees",
-   "project"
-  ],
-  "confidence": 0.85
  }
 ]
