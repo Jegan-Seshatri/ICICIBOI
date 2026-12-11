@@ -1,5 +1,137 @@
 [
  {
+  "id": "16769f8fafcc",
+  "title": "'Locked Out’ Of A Rs 28.65 Crore Bet: NRI Investors Demand Scrap Of Kerala’s Jatayu Tourism Pact",
+  "publisher": "NDTV Profit",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRDBLUUhBWHU0TUQzZi1lellNRy01aWR1Y0stWXlLUWJ0Z1JiMEdWMkwwM21XR3J1U1BTVnhuOTRHVW5BcUJjTUV6Q21kUUpvdjhRWjR5ckZsNFRCckNwekZEWkhXM2xSQ1lHbWRCdnlZa0wzdm5zV01UMDBrX0lxcFdUd0ExQzBfN0Q4TEp6ZEd0NlE0YXpjbXI4MHZHdU9keG1MMktrcDlUcW5CRmJpNzFlajJoZU9CR2VKd1h1TXpvOEVTQ3BvYUM0YzloVEdieDBjNdIB3AFBVV95cUxNOGZZSVlCV2k1QkdUX1Z0UnNVQ0FURzJSN29QMS1KQjJyVHZHZHZ1eHU1ZFR6cjFreVFkaERqZDZUU0xESWg0RUJIYzZXamlOUnZuNlZOV2ZjNllFbzlCbDZoLWx3cDVaaWV2aEU3ZTI2LVRLTXQ2bjdOamdON3RHTmZiSDQwS3NsdWhVaV9BQkNkeXdYamwwQlJJSnlselpBYW1HSDJaZk1GZEctcm5Dc2c3c3VhdC1sb3F1ZjR6bnJNalhKaldycVF1RlNPTXM5QmJLOUx1NFFEN2tv?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T14:01:21Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 29,
+  "usd": null,
+  "sector": "Hospitality and tourism",
+  "levers": [
+   "msme",
+   "employees",
+   "project"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "8018f75911e2",
+  "title": "KSEB Approves Rs 771 Cr Battery Energy Storage Project in Keralam",
+  "publisher": "Mathrubhumi English",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXhOLVJZRVJ3bjZZcEtPYkl0RzlLWnBrOUZfM3Njd3NOM2lxOGMybGxIUm1VbXB1WVNhZG1WelUxOHB1STdVV1ZKeXc5Z0FiZ0tHckJ3b3NrQ2Z0ZC02cXZ5bGM3RTVabktDM2lPcVR1RERVNDUweWE3OVllSnFJZFJscHBpMFNQcUNDQ1N6WHR1cDNsVHp0QnlOejdxYlM3V0pQaVdR0gGmAUFVX3lxTFBNeE4tUllFUnduNllwS09iSXRHOUtacGs5Rl8zc2N3c04zaXE4YzJsbEhSbVVtcHVZU2FkbVZ6VTE4cHVJN1VXVkp5dzlnQWJnS0dyQndvc2tDZnRkLTZxdnlsYzdFNVpuS0MzaU9xVHVERFU0NTB5YTc5WWVKcUlkUmxwcGkwU1BxQ0NDU3pYdHVwM2xUenRCeU56N3FiUzdXSlBpV1E?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T14:01:21Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 771,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "id": "920db6b4cdaf",
+  "title": "Sankara Eye Hospital adds 50,000 sq ft to Bengaluru centre with Rs 40 crore investment",
+  "publisher": "Deccan Herald",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRnE2TGgtQ0UxalBJemxvQ28tekFFMzhLTGJ0dkFrcjdvZEtqUHozbXlBdjFMUVQ4S2NMVUV5WUpKZkkxYkJLUDhsYVNzVnltWU5scWcwVWxEcEppc2g5NF9jVnNfU1Z0Ql81Y3RmV3VGUGx1SjVsNWVRUUFKcEdZMjFsMzhtT205NFU4MmRBMTFFWHMxZzI0NFRrSnJrekNGVFdUYTZHRjdmdzB5MVNTZEdsaF9rN0Q0dXN6TmU1bUx3MThiUHFhX214YkUxV0NKN3I3a19yTHoxSVEzRWtGYmV3?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T14:01:17Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 40,
+  "usd": null,
+  "sector": "Healthcare",
+  "levers": [
+   "employees",
+   "vendors",
+   "project"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "543a1192ddb6",
+  "title": "Telangana records nearly 69% jump in investment commitments, says Deputy CM Bhatti Vikramarka after Global Summit",
+  "publisher": "ANI News",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUDUtbEFZNlp3cHloZWs0UWh2UU9aNFRPZzVYSFdDTFdoZWJBdEdMNFFvRDVLM0paeTJFNW1RR1o0a2xxdzhQc19BZVBaODRncGpkTDd5UkRCM1RaQllTRXlBbUFjdTVsNDRYY2JpVDZieVh1WHNHc29ZT2pGQVdTQ2o5VDNscjRKZG5fejFuSDVmRndOVUtyTmZtWHFmeVVwRE1DOTh2SHJFRC1HbnpfdnhiS0d2UmR4bmN6NFRFRkFsVXlYLWZsaG9hNmZRVWpHQUV0aENaRVR3TEZxVjdfMXhCOHJHczN1UWo1ZmNFeWJ6NUs5ZWtpMEpRM3VKYzBCdndDWXJxbm9iNEU?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T14:01:17Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "7a73e5f4b37f",
+  "title": "Amba Shakti Steels Hybrid RE Power Plant to Commission soon in Karnataka, To Enhance Share of Green Energy in Steelmaking",
+  "publisher": "The Tribune",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTm5Ga0EtV01INmVfVUNtUWpOc3ZsQzdiY2xNak9xc0tJYVI2WW5JLW5xNlVVSl83MThGNUNVU096aFV3XzZNSGZKb3gxZXllYVo1YS0zblhnQXZFSTlMd2h0UnE3V0ZvOU1za0Y2OEpkU3BpRExnUm82VDI1N2FKVmFheldpc3ZoSEtfamdpNkdEa3lDUFZMZmM5MmhXNWt4d1drdWtpOE56SFlDZFhZVmNocWxPN1RrZURDbV91cjh6Q0lJUGJYX09NS1VXelp4eU55aXZxVlB4aUI0MXpfNEZwNVJEY19XV29aQnJCWUEybUg4VDJ3UUptY9IB-wFBVV95cUxOTm5Ga0EtV01INmVfVUNtUWpOc3ZsQzdiY2xNak9xc0tJYVI2WW5JLW5xNlVVSl83MThGNUNVU096aFV3XzZNSGZKb3gxZXllYVo1YS0zblhnQXZFSTlMd2h0UnE3V0ZvOU1za0Y2OEpkU3BpRExnUm82VDI1N2FKVmFheldpc3ZoSEtfamdpNkdEa3lDUFZMZmM5MmhXNWt4d1drdWtpOE56SFlDZFhZVmNocWxPN1RrZURDbV91cjh6Q0lJUGJYX09NS1VXelp4eU55aXZxVlB4aUI0MXpfNEZwNVJEY19XV29aQnJCWUEybUg4VDJ3UUptYw?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T14:01:17Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "ffbf1b9cbc57",
+  "title": "MTAR Tech plans ₹1,000 crore expansion, inks MoU for 60 acres with Telangana govt.",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOS03RFJEaEFxcUtYUXRKNGZJd3VheVpYUHZIYUtCSnJVcVhERzVhYXB1RVFVSi1MZkxKVXB3NlJzMUxaSjJmZUtZbURKU2FkOEVjSmliQzlFU05FaXcyWER1a0NHT0lMM0JKRUxoLTZCbkt2bTl3SEVHZWQwSVh3NDMxVTJjTUsxcVh3OHVCRDlQLTBlQk5vQ1NfcWVVRmlubDFDOWlDLUtVX1FVNVAxc3hVZnlrOGZ0bDVJVDdzZXpZM0ZZQkNpWUd6eVFOZFBIQm5TZ1k1ZXJKZU5WOWfSAeQBQVVfeXFMTWdTVHR6NlpzZXZfcnF5RGUyc25yVVRXVWNkTEk0X3FoRDVWQTJkSld5LVdvTC1DZVZTRm9MajZic3JlYmNNZkhKN04tcmROMEo5U1JPOVNsN0l0R3NYQXgta2o1eFY2NC1obktfeUxwZTNJVDkyZWdWbVFiS2pkVFAwa05FUnMwRURlR2VTMHZfOGlfQ3U3aWhxenlzNmZwZmNCaHhYQ3hmWVFxYXM3Y2xUMEVfVDJQVXI1Qkh3bTN3cTVYTmdsUUpZZDlHLWhWcE9oYVNreFdrMVBmY0w5TFBtaTVL?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T14:01:10Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 1000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "4d46fe67350e",
   "title": "KSEB Plans Rs 771 Crore Battery Storage Project At 50 Substations",
   "publisher": "Ommcom News",
@@ -20,7 +152,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "Social News XYZ"
+  ]
  },
  {
   "id": "5a545489639a",
@@ -13263,135 +13398,5 @@
    "vendors"
   ],
   "confidence": 0.45
- },
- {
-  "id": "cc99b12b6ca3",
-  "title": "Coromandel's Kakinada plant expansion to complete during FY13",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjVYenNCUjhHcnBjYUZYaEppY25mXzBvcjhTaFhaaUtGRElQcXR3RDNRYTh3YjQ4R1VKWUxnRV9VQ1JWZDZKVmdadFlJczlLMTRZVGtUM3JEbjZrMVJrbm9RQVJ6dXl3ZWVDenJiRkZGVUZaazU4cGtnQlVUcnRPbkFfbmZfZmE5R3h3MTVfX0N3LUN6TWJ0TWRBZ2xZN28?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T11:43:51Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Kakinada",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "b307720d60e7",
-  "title": "Emami plans to invest 2,000 INR-Crore in Compress Biogas (CBG) sector",
-  "publisher": "www.biltraxmedia.com",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmlSN2M4R0NZRGY2dUhXdVh1bzhETzJ5TkFKQmQ5VkxzUzBMcWxLbDkxTy1pWUZha0ZOdWZMVnYzV1hBc2k3dFVPNi13YWJIcFUtZFdGdHJEWk5oVVdnT3lHVER2WXRURFNXQU9BNFNHR09SMm9DUEZGTlJNb0Q0OXlmS2EzV1o3cldjUXZmdUJhNGVoa3huR2dHRFc?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T09:01:27Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "4e1b2b834d82",
-  "title": "Sintex Industries plans Rs.410 crore capacity expansion",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMHNNSVVNeExWZ1BNT1FxWnFyS1U0dFJaa3laOTBxOWZCejJ2c0hJYi04a0FKU09GVFhxMUVIRng4YW9lZ2xTaHJ0d3htSkVSdUVDTGRhTjBKOWxFY05ZM1BGZWZILUM2R1lDMmJSUWV6ZnVEZWphZWFVa05VWFA3QWlxX1JRRjM2RFVfdW5fZWpBNDJXRHhr?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T09:01:25Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 410,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "cc5cf72a940c",
-  "title": "RAC to convert coal-fired plant into clean energy park",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2dxR1NFQkRLdFViUldlc1VrazFxU2ptY0EydldXSGdSaUVCdHZKZnFiZXVYYlVTaUd1M1gyaEVWOGlFdklkZnc5dURmZmZCQVFlcnR4NWZfTkdHY2VLUEVBVUQwMHJPV24zOHNnRUFCUGtBRG40YzFsMjY2LUNMNENMSTlkVTYxTWlmcm9DaUpwNjR1aHRJ?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T09:01:25Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "1d4bce8f4960",
-  "title": "BHEL seeks bidders to float solar project for NTPC in Kerala",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzV5bnNoTFlyWTZXWEl1RWYxdnZvWUM0czVRdEVadEk3T1hxX0hHX1ZCZHY2OVotakRiNVJUdERqdEVocDdqRHdwTkNrdE9TVldtZkJpWl9MbW9HRWNZUk5GZjhkSkRydTB5R1BSaXFwZ3JmQnk5RGc1cXhDYldfaTdpekdVUzlnb1YxeW81a2JuTGhWN1dqUEY2LV9rWUk?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T05:38:52Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "3719ea4c8464",
-  "title": "NH 66 Kerala works face fresh tender crisis as contractors retreat",
-  "publisher": "Urban Acres",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGYzlxb0l6SFprVTRwQ0x1eWJoTWhvQktoaTdLVG81YVB6ek5zbGhuMGpYWnhjWFpUQ3VDbDhwUEhiQ3plWkJyN2F6bWNKNW1ERGdVX1VJaUV0YVNhRVJQRzZNNVVrSFFNLWd4R2hkSUVqRnE4azhzaFNR?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T05:38:52Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "tendering",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
  }
 ]
