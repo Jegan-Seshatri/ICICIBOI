@@ -1,5 +1,61 @@
 [
  {
+  "id": "8566db3135d5",
+  "feed": "Press releases",
+  "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T16:54:05Z",
+  "summary": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the",
+  "tags": [
+   "Selling and conduct"
+  ],
+  "draft": true,
+  "source_tier": 1
+ },
+ {
+  "id": "da5674506a93",
+  "feed": "Press releases",
+  "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T16:54:05Z",
+  "summary": "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 lakh (Rupees Four Lakh Fifty Thousand only) on Globe Fincap Limited (the company) for non-compliance with certain provisions of directions issued by RBI on ‘Asset Classification’. This penalty has been imposed ",
+  "tags": [
+   "Penalty on a tracked institution"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "f5568d9e5a14",
+  "feed": "Press releases",
+  "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T16:54:05Z",
+  "summary": "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 Lakh (Rupees Four Lakh Fifty Thousand only) on SRG Housing Finance Limited (the company) for non-compliance with directions issued by RBI on ‘Asset Classification’. This penalty has been imposed in exercise of ",
+  "tags": [
+   "Penalty on a tracked institution"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "13ac33f913fa",
+  "feed": "Press releases",
+  "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T16:54:05Z",
+  "summary": "The Reserve Bank of India (RBI) has, by an order dated December 7, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Consolidated Finvest and Holdings Limited (the company) for non-compliance with certain provisions of directions issued by RBI on ‘Governance’. This penalty has been imposed in exe",
+  "tags": [
+   "Penalty on a tracked institution"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
   "id": "ac143057483a",
   "feed": "Notifications and circulars",
   "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
