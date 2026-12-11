@@ -1,5 +1,49 @@
 [
  {
+  "id": "c3234a117cf2",
+  "title": "Bihar approves Rs 871 crore for land acquisition, infrastructure development to boost industrial growth",
+  "publisher": "ANI News",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb0c5ZnJiV3lUTGk4NWZRdHJqOXY4cUhPN1ZmcXEyanduSXR3SkJINV9pUkVHYmVnSTRJSlNBU3QyWUV5d2pvTWZWMENfRlRTZEJsNkJYVmxxYkZoNC1oekt5SzU0bGU0V2NqbExTYk5BM3h6TXpBd2pvVUZxTi1XcE1BOWhYS2ZkSHJybkd0MTVTb2ZoRTJTdTE0emVYYWhnWEFyQUxuSGxKVEdwNHlUS3U0c1NCcmRlcXQxUHdzVkFHQUw3SXc2bGNmUXV4XzJIQnFES2NLcTFaNFBlLVJ6d3MtTTBFYjJ2UUUxbE12OHg4LXhnZ09HazZ3bw?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T22:28:35Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "land",
+  "stage_guessed": false,
+  "inv": 871,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "5c080be5db05",
+  "title": "Cleantech Solar Signs ₹8,140 Crore MoU for 1.1 GW of Solar, Wind and Storage in Tamil Nadu",
+  "publisher": "ESG News",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0R2VHaGdZVkZJUTAtaXFmR1FRc0hsN3NKQUZRbkZmbFdyYUxETlR5VTd5bTRGLUdLVkd5TnJXQUIweXcyVnYzLUF5LWhPcDFHV3VaYlp0VlZXaEd2UmJWcWtfbklMMWxZYXc?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T22:28:31Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 8140,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 1.0
+ },
+ {
   "id": "1d91dbfda88d",
   "title": "KSEB clears Rs 771 crore battery energy storage project across Kerala",
   "publisher": "Hindusthan Samachar English",
@@ -13362,47 +13406,5 @@
    "vendors"
   ],
   "confidence": 0.8
- },
- {
-  "id": "66bcc4f6ced5",
-  "title": "High land cost forces Tiruppur knitwear exporter to plan Rs 266-crore unit in AP?",
-  "publisher": "The New Indian Express",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd3Y5eTBrR3NKSjB2MWY1bUNYT2ZsMXZjV0FWZEtvYUd0eGI5NmlUVllWR1ZwS3ZROFhQVWpoUG4xdF82bDQ0NlhsS2hjWlJBLUMxeGJlblVFWXRHQ3M1WDR5ZnA0dDhXbXBNLWd0UDE2S3JRWjlOWHNaU1hIejNpMEdQWmdBYmthRE93X09zRnpGV1g4VE9WUmpZalJUYXlqWU1oRUxrbEtaTk83enNzLXRNNDNTTHExS1NRQ1F4d2YtVlktd2lYcmktVHpPN2xPbnFhLTVabUE3enfSAegBQVVfeXFMUDlIVkZ5N2hzNWRJLUExRzUxZXpuVzBWaC05SnNQZjN4WnQycjhEYmN0aXJwZXBVVkNVTFpOdmNnU1ltcHlNYlA5S0RnN3NxNzl4RU83aWlObkhBeHFTVGxrSjYtR3FGRlR5eWJGTV93SlR4VFFMQlFsY2hKaHNROXV0TEdSZUZBbFBOQ0k1bHJabExPMFhSc1FWenFOaWxGdUtIUFo1all1dDdadDZQZmRWdTM0QmZMcDdRcUlLVXg3RW9jU3BBTGJBUVJlRHhiY2pFcjlucmFkT3dvSXpfMng1anVjZ3VIeg?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-06T13:24:12Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Tiruppur",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "5e2b01d0d44b",
-  "title": "Reliance to invest ₹43,000 crore in Andhra Pradesh, 40,000 people will get jobs",
-  "publisher": "Speaks Media",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWFiUEZBRGtTeHdVQjByOENuVHdBSlZKMUN4dUVzakJyWEJMeC1BRFAtVXdNd0s5bFBHWHV5SnA1VnVwNklmMEttQlZhU3Fzcl91WUNkRWo0SG1wTi0xTHBJeTRWRjkxdlRCMG5lOU85anlDOVJsd2hCbmdnTTRydUR5OFlFWlpQWkNXcjljaTZFckNvTVBoQU9GMDA5azF1SVZEMXVrQkNWek9BcDAzajdpQzJxZw?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-06T07:36:38Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 43000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85
  }
 ]
