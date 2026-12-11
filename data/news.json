@@ -1,5 +1,26 @@
 [
  {
+  "id": "3717967a7510",
+  "title": "Keralam doctor loses Rs 2.52 crore in online fraud",
+  "publisher": "The New Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGdUb0I5d004cVE1Q2hPZnZncU5DV0QyaUNyUl9DeUdJTDlzWFZJT3d1ZmVRS3lVS0lDZktQdzc0UlY5U3BkOHRqNS14WFhzdkVackxzT0V6SExHNWk0QVNjSmg3OVFWeUhlX016VGplakVRcmhOMTVVeHBTYUszdmd0aDJ6aHRxSEZnS2JXcm1aT0xFOWFhVTVaenc1UHViZnJiNm9aTkctU3Nx0gG6AUFVX3lxTFB6eS1FaUY3aGxRdFFZSTlYZG1FTXctekVxX19Rcml3UkhkXzUzMVNLUlRBU1U2ZkxaWTZ5ZXcwQmlIX0NfNG1LVmZleThVZGRhYVVOTDhXc1ozcnZHVTZ6Um10WDFVTDUyMzZUeUt4Z3N2QTBEaTA0RWhESUhySWV0RkZDV3EzNnRPM0xqYUpEaFYtd19vZUM0MVNTNmhfX1FaSGNMa21VVXVwQTdpcG1ETWlvYXN4aHVYQQ?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T02:03:04Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 3,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "1081e8a51cdb",
   "title": "Telangana signs 18 renewable energy MoUs worth Rs 1.58 lakh crore",
   "publisher": "Power Peak Digest",
@@ -960,7 +981,8 @@
   ],
   "confidence": 0.85,
   "also": [
-   "Sahi"
+   "Sahi",
+   "LinkedIn"
   ]
  },
  {
@@ -1652,6 +1674,30 @@
   "confidence": 0.7
  },
  {
+  "id": "1ceb0a992c3a",
+  "title": "India’s First Rare-Earth Magnet Plant to Open on December 14 – Big Boost for EV Manufacturing",
+  "publisher": "Autopunditz",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcU9ubWNsakxLYzNiYTRjQlhVUzl6SEUwWDJXcEFqbTJzU3pHcS0zVmxuYkRsTDRlYjJhQkl2M0N6UzRJSGNvWmVudGVtdWFVNUhVekQtZXJMVTJ0RmdKSTVxMHhEMlFRdnBPdTVhSnpmY3RTeDZUeXBtZ0Q3TjdaVnBBMDdHWm1FeE1ZdlBWY20xV3VLNHlsY1NRVURWeGVyTURnaDljRGR4M1hJd1pMZHktUFNOWXZabFQ3WklpYW1sUQ?oc=5",
+  "published": "2026-12-09",
+  "collected": "2026-12-11T02:03:04Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Automobiles and components",
+  "levers": [
+   "project",
+   "vendors",
+   "employees",
+   "trade",
+   "ancillary"
+  ],
+  "confidence": 0.45
+ },
+ {
   "id": "36d067ef6571",
   "title": "Over Rs 2 lakh crore investment projects to be launched at Pravasi Rajasthani Divas in Jaipur on Dec 10",
   "publisher": "ANI News",
@@ -1907,7 +1953,8 @@
   ],
   "confidence": 0.85,
   "also": [
-   "Press Trust of India"
+   "Press Trust of India",
+   "The Tribune"
   ]
  },
  {
@@ -5432,7 +5479,9 @@
   "confidence": 1.0,
   "also": [
    "SolarQuarter",
-   "India Education Diary"
+   "India Education Diary",
+   "ET EnergyWorld",
+   "TradingView"
   ]
  },
  {
@@ -7449,7 +7498,10 @@
    "contractors",
    "vendors"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "Projects Today"
+  ]
  },
  {
   "id": "c1f9ab61ae47",
@@ -8285,6 +8337,27 @@
    "employees"
   ],
   "confidence": 0.85
+ },
+ {
+  "id": "304ec39f807e",
+  "title": "PepsiCo India to Invest USD 93.5 million in New Snack Manufacturing Plant in Tamil Nadu",
+  "publisher": "PotatoPro",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1BuTmIwT3FBbjBwMzRCeEtZaUtmVTF2Vl9wOEJ0dERoM0w2VzF3aW5mQjdBU3hONFRjV2FJYlo0ZjhlaVlneVFLdURjSUxEZTk1UVFZTjJZWVh5bU1CUjdrUXp4MFFkSzlWdVI0Yk1YMXNiNkZkdld2a2dOMUFlUWxLbUZlRUhPdXVJZzZNamlDUC0tZ0R0SENBVEdXTkJLdHI2RUFHR2U2bWVESUVCbGtSSQ?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-11T02:02:56Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": "$93.5 million",
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "25e98ea403d4",
@@ -13308,68 +13381,5 @@
    "project"
   ],
   "confidence": 0.85
- },
- {
-  "id": "02531a79ed1e",
-  "title": "ONGC board clears three investment proposals",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdF9TYnlNQnQyaEZUbF82eExKbkxaYVFSSUhQd2hzSG4xMDRKVVRvS1BhTEVXNjczVDlnb2Z5TVJLOHhfTG9JX3AyTy1vRFNFS3JnT0xtbDluTnNZUHJtSmRQQkVody1iY3gxTmRWLUM3Sk11d1RINTd5M243amR6YUFlMnhsSXJhakE?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T23:06:22Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "f14a0905b8f5",
-  "title": "Cauvery Stage VI project gets Karnataka Cabinet approval",
-  "publisher": "Urban Acres",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zbFhGd1JvcjJkMHFKektEaDRJRjVVVmFhLS11S2J6WnZPTXlQS2pzZWRsVUc0WGZkc0dnZndCdktBdnB1UTA3Z1E5S21mVG1ZWjd3S2Q3TWJRZncyTjVVTHhRUzdFUVJldGJzOWRKTkpicm4wa2Vteg?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T23:06:22Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "5b2edfeb72d9",
-  "title": "GSPC ties up funds for expansion",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01amtkRkJJeEVOWVVzaDB0T0lYZGtQYnlwYXdOOE5EeXlVb0xiNWswNDR2dk9MTzZTVXJDdWJ0M3lRWTZkYlk1ZXk1cEJJUXg2eHJBVTYwU09VOERHNUpZRWl0bGJUVFRBRXQzMFFsWEJmeFZoS1JPa0pn?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-02T23:06:19Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
  }
 ]
