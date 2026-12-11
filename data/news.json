@@ -1,5 +1,70 @@
 [
  {
+  "id": "4d46fe67350e",
+  "title": "KSEB Plans Rs 771 Crore Battery Storage Project At 50 Substations",
+  "publisher": "Ommcom News",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmZicnRfUlFwZnFSTVpLQlZNelU2YUFWc3c2NjZpekZHZm93WUE4WHYwRnRTcERnNVhKSkp6X3h1VUZxYjA3aTg3MEQ4eTNBRzdaZjVtSnhCMzNsNlA0Mzd1SmFqVEM0dGRTSHRpZTFLM3pMYzV1cHYwTGFwZG9zcDZWSS1ZMU9iSV9lLUoyQ05nRW12SGNZTUc0UmJ3eHJQX2c?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T10:59:09Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 771,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "5a545489639a",
+  "title": "Assam eyes major share of Japan’s proposed Rs 6 lakh crore investment in India: CM Himanta Sarma",
+  "publisher": "The Hawk",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTFU0U1JzV3VvMEVQVi1UeTB1VTdBc0EzTVhLaHZtWDU5czRTUWZHOXdPbmlYbkdiaG1RQ0g1MjFCOEE2X25jTzhXNlRKQV9BQ3g2OUp2b0VFOTFtR1g0akU1TkJ4dEpjNmhHT016aDlhZWVMNHBoRURiTGNUQVIwZVd2ZWlUWnhscF9taFhzdFdlc21uTVZsdXZxT3Z5RDdFUEw2SkczT1NBcHVWeURCSW1kS1I2MzFiNWFPU0ZoeVNJTFBDVFAzRjhkcWJia25Fcmd4UkZscVIxMU0?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T10:59:05Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 600000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "5f8cd406a1c0",
+  "title": "Telangana investments may create over 1.3 lakh jobs across sectors",
+  "publisher": "HR Katha",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0tBVHVwMGFDT2NDdDkwU3dtTUotbkYzQXR6eE1IWTJfUGZjWWdydmozTzFGVm5oRlc4RWQxX0dHcTlPLWxxQVFTVy1NOGVxYlk1Mjk5b2hkQUJPd2hxTWhTdGItMVpzU3I5bHVXWk1HOWlmNWp3OG9ial9LX05QTFZwYnNtdklVcEk1YTNKMGZ1eDNDTHJfN25NVVgxZm92YmlXQ3FR?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-11T10:58:58Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "3d02ecfe4ee9",
   "title": "Apollo Green Energy's solar revenue surges 14-fold to ₹776 crore in FY26",
   "publisher": "ET EnergyWorld",
@@ -190,6 +255,69 @@
   "stage": "announced",
   "stage_guessed": true,
   "inv": 3,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "093a6431cfb4",
+  "title": "Sandbox expands Kozhikode tech hub by 40% with ₹40 crore investment",
+  "publisher": "Adgully",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjFVS0hBOFd2cjNqcXQta0NqTXV4aVVpZTBYMlQ4bjlBa1NTeTgwY0VraGxPM0JCM1dQVTQzSlNCWnp4VmFPcVliTE1POU1aUXdfaUs2el9xV04wSUdTWDJ5czRnY2JRbmg5TmZ4VWhoMTktZ18wVjFla2xQYmJvb2s5VG4xZkdqVnhyS201MmV6MHhrWTBZdW55S1dka1h6M2ZtYURB?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-11T10:59:09Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Kozhikode",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 40,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "3f334a006db5",
+  "title": "Cabinet approves heritage PPP policy, targets Rs 10,000 cr investment",
+  "publisher": "Inshorts",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVktOZXlQblktVldUeDhTNWlqeFVBWTg5WFVLT3d6a1g1M3pUSmF0dTJGOFMtQ3V3d3FIR3RRT2lOX0JUdHdFenZ5Q0FJcWNrcnh2X3BPcVk5RDRuYVdReDdOTk1qNVRndnNORUViWTVEM3Npa0YxSjliNEw2elJCRmEyRXVHbk9Xd2llbktjU3hER3BZMVlIOWQyaFFQSnhlNVU2RTljaWtubG5hNnVKclJn?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-11T10:59:09Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 10000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "6b6629334fe1",
+  "title": "BPCL advances Rs 200 crore PNG transition programme",
+  "publisher": "Manufacturing Today India",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hZ0RqOF9Jcl9vU2g2bkQ3TUg3S1k0OFAyOC1aY0pGejdNLU5YZlp3dW1UTzdzLWl6SFM0MjNFMWZmNkZVY2lwSTdVNEtsVmJ5bzlDajdmYVAzWXFlc0hIZHJOZC1CcmhPN0dsVkpFZEFfTGMxSFNMblFB?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-11T10:59:05Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 200,
   "usd": null,
   "sector": "Other",
   "levers": [
@@ -3157,7 +3285,10 @@
    "vendors",
    "project"
   ],
-  "confidence": 0.45
+  "confidence": 0.45,
+  "also": [
+   "India Today"
+  ]
  },
  {
   "id": "c84c41ac2558",
@@ -3453,7 +3584,8 @@
   "confidence": 1.0,
   "also": [
    "BW Businessworld",
-   "Urban Acres"
+   "Urban Acres",
+   "GK Today"
   ]
  },
  {
@@ -3476,6 +3608,27 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "3a5a9ebb00ba",
+  "title": "Karnataka seizes over 1 crore kg of stolen PDS rice; godowns lack CCTV",
+  "publisher": "The Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUVWZnMwcElnR1RNdjEyWTQ0RWdOQWdtTWozNHQ2cHhPZUs0ODc1TU0ydkV5bldnSHMtVXNDUnR2Z2QteVkzdEtoSEdkOWxsSHRnUWFmb2JZTXNROFNPYTBVSlZWZnBVRGx1Mm5wMEE4d0hsTlhWQmVpMkhuQXpYZTNLWjZGcVpUUEZhbHFTOTJvaUhrcmJNSUhXUzFjRVhsYXlodzltQ1FxcFQteWfSAbQBQVVfeXFMT2RKVGgzY2lMclpLcXFrcWNWS2x4YlZjRkVYM0d1bzRhYTY4QklEeS1HWkRTVDZybUpDV2NqOFNIdmxsZXd4WkU2S21ybDhnMkNWRWpIVk0tTFJjOUdaLXhrZEl2QWoxWk1teHM4MElhWkJmbnBXX0V2LXEwejVReGphT0xaamx4M0VSNnRvbjhvR3M2akw1RG1DS081RVN3d2UwRTB5U3pnT1dsTjh0enBtR3E1?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-11T10:59:05Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "a897e7ba2041",
@@ -13240,152 +13393,5 @@
    "employees"
   ],
   "confidence": 0.65
- },
- {
-  "id": "d57817da360b",
-  "title": "Telangana Approves Tenders for 2,060 EWS/LIG Flats under Indiramma Indlu Scheme in CURE Areas",
-  "publisher": "Telangana NavaNirmana Sena",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObHdDejdRbG5jVDhucXdYSTgwb0xpRjRWY0NJRHhMdEpkQWYtTXdvNDRocHdYUm5hWVdNNDdkQV9XRGszX2Jwbm5qemJFWEsyNlFQcHhvYlUtLUtwQUpvRjBRQjdjWFdnVmJMRERhdlBETER3M05PbTZtYi0xbjk5a2R4OHFvVnFMTy1kYl9BT2gyRWltWGN4YTFwNFNCbXlROXhfeGpKQm1fZ25yU1ZQcw?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T05:38:52Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "tendering",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "58d5d0dfb579",
-  "title": "BSNL downsizes WLL tender",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16TmtWVDZCblB2MV9hSi1Wc0Rpa0JINF9scHFMcjdzYXpLZml5QUpBSFp3dXJmblVOUHg3ZUlVckdyY3lOR05JZjdNc3FfQjRRQmU4dVBfWUs0ZXMyN1JnV2NremRkeWNOZ2ZOeDhmckk?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T05:38:51Z",
-  "verification": "unverified",
-  "state": "Puducherry",
-  "district": "Statewide",
-  "stage": "tendering",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "07226f70a8da",
-  "title": "Nagarjuna to start work on two new orders soon",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmF4c1RVM2gweDRwQzhyd09fT2Vwam1tMy01U3RUc0l5MzN3ZXg0eVAzUDlqNDZRREpzTFVvWXA3ajdUM3pwOFA5eDJFVWpPX1VaNEpuakFzUS14c1pmczRadnRCdUNYYTdOQ0ZzY3lURm1SZFJTSGNUaklOR2Qxd0kzVWxWYUl2MVdGZg?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T05:38:51Z",
-  "verification": "unverified",
-  "state": "Puducherry",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
- },
- {
-  "id": "da7585c923f8",
-  "title": "L&T Construction bags orders worth Rs 2,215 crore",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjBObUlud0l2YV9UR0wwNE9SbThQRHBiZ3VzVWJ6Wm5GbE1BS3FxaWZPLVJTVjhJcmRzMXJfTVdkVnZvdFVWdVpEQmRTbUNSNTZpZFBXaTRDbjNwSkw4MXVzV1ptUTZidkVJam5NY3hUX3UtQTdPNm1OSnU1TENLbERsRUhXLS1ZSEg3RUNB?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T05:38:48Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "tendering",
-  "stage_guessed": false,
-  "inv": 2215,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "a0b144bca70b",
-  "title": "Karnataka clears ₹12,020 crore urban infrastructure package",
-  "publisher": "Urban Acres",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaDdCOVR4Rjd3aTdHTzU1T090b0hwMHFaQzdTa2JwZk5COXBnbXpjT0dqek54TU5haE11bUlJRUw1MHgyWUpTUHFTSmY3OGtmWWRfTTRNbmEwYUdQaUxZMVlHcHNSN3VqbjNLdy1KLWVDN3htbVQxRkRmTm83b0pNQ1lVV1g?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T05:38:48Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 12020,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "b4ee7d337a73",
-  "title": "Maxvision to fuel network expansion with Rs 400 cr in Tamil Nadu",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0gtZlMtN0JHYWtURGwwYUltQThzdTZNQzFKQ2NuMXdjR0lvUDdva2ZmZExyclZZOHY2Z0UzdHNnYm1TLUhPSGV1T19IanZmT19OT21MWmNlTnB4WjFZaWQ1b1FwckJrV2hwWENDbWt2UDZlZGJMMkh6SGhtVlBGN3o3WmRvUjZUdGVON2x5RlBSZlBfemJfWHl2SEV3Y0drbkVEbQ?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T05:38:46Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 400,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "42767a993ecf",
-  "title": "DCM Shriram plans to set up epoxy resin plant with Rs 1,000-cr outlay",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHY1UUcyZ0lTTDhBcGVIYi1sTDFzTjE5TEFEdV81Ml9ISDM5dURjaEVBbVVhdi1EbW9JdHMteGlZc2hCY3RPZGIzQXVnd092bzJuQzhFbjJNeEJwSnZxUVNhTXhEZGZmaGZTLTFIQnUwUnd1VXJ6OTN3dUFSb2pDZzZWNHJScGpyekpkc09KaXpRekVsQjJkcEwxcGppVE4weHdfSTM3WmpOZw?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-03T05:38:45Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.45
  }
 ]
