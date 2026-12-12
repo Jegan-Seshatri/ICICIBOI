@@ -1,5 +1,51 @@
 [
  {
+  "id": "cf5467492b1e",
+  "title": "Rs 771-crore battery storage plan gets KSEB nod",
+  "publisher": "The New Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzdCZ1F0eW42X25ad24xR1FwS0swNGtoTWtkQ0VldGtoTlpJck9RenI1RUJWVzQ2OHNhNEE2aHozdTVhZ092S25ON0JOMlc0d3RxQ0xaRW9RV0VoVTVwOFlicXZ0SEU2V1c0TU9DUmlPeWE5b21sLTF0TklZNmtaT3NFWHlzdGR3SXhTZTRlemJ2QVB3NDItUWFFQlZNcE80OU5uMllxei1aUdIBtwFBVV95cUxObFl4OFZ6RXlab3dlNjJUdUFtOE1ZY280b2dCN2RFMS1ZRFR4Qm9iaU5Td0xVdm5hRFEtOUdMcnpyZ1hVTTYzLXJYLWU0dVkweFpEWW1jaDlYUnEtSmdMLVozeFgtVzF1eUVWNzFzbUhkdzJxaU9MVWhsaEwwUXVCVFJ3NHM4S2U4LTRfeWhSMEV4RF81Y2I2WEpYQ2tlRnlpX281eHZhXzR6YmMyOTRtZUthUFkzckE?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T02:00:40Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.6
+ },
+ {
+  "id": "e6cb9376a17f",
+  "title": "Abu Dhabi's ADNOC joins race to buy stake in BPCL's Rs 1.27-lakh-crore Andhra refinery project",
+  "publisher": "Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORXVtRGdkWHprMTl2WjlDc0RUTk9DZDFfM3hBM3lPTUZxSjVVTDdlLWNEVE1YYl82NU5Kc18wVnZzZDRkTTNSV1ZKNnpueGp5RmxnNFVRRnJtcnlmOXhHaWoxVnNhOU54MnZYMnFFbThpaTlDbG5wU19IX3UzY0tfLV9KbzduSVpiUzIyVGxYRnRFTS1oUHlld2lRbzN4dEVwbElFeU54dzE2YW4zSmozUUpJUzR6X1NfZnJYclZtelFKSUMyR0FiQlJJSWE3R2hLWmlPaWp6ZzBCVXhSaGV1cV9DQXlld9IB6wFBVV95cUxNRnBOS3FoVklaODZ4aGpqUnNEeURVdVRzazE1OTVseFpGWkdTYlF4OHVmNjNXOFViT2IwbmctNGduZzhKeWVQT3lCcmdyM0JXWjN6RkJfVkhiQVJnNklIVEgxTzZtcGZqRGtvT3hlUUt2dS01TklBeDZWLXg2OGhFNE9FcWxRWXdCSmd3Qi1jNFdndmJtXzBLMl8zSVFWbkJiZGJ0dDczaUJzV0lLX1dsNjhYQ3ZaUUdkMDFQQ0xaZWZ3S3EzU0R0R2E2UnF1c0VqRGwxX3lJRXFaVHNjQzFoZl9Nc20yRm1RZExz?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-12T02:00:25Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "c3234a117cf2",
   "title": "Bihar approves Rs 871 crore for land acquisition, infrastructure development to boost industrial growth",
   "publisher": "ANI News",
@@ -13359,50 +13405,6 @@
   "levers": [
    "contractors",
    "project",
-   "vendors"
-  ],
-  "confidence": 0.8
- },
- {
-  "id": "d30ad55d90ed",
-  "title": "Urban Challenge Fund: Projects worth over Rs 6,100 crore approved at sixth National Apex Committee meeting",
-  "publisher": "DD News",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdExuNDAxWWRwMHdmZlZGTWJMMzh1Z2FETHJHUnBsV1JNMVg0QmZRVTZYdWhNbURBeUxOMG8yWUtramxQd0pscTVoUU96TjNneTNkVzZpWUZYcnBuWkk0S2xIN19jMjZnR0YyRVJPRFpGS1hDdHVIWmFnSkwzc29RRzBTRFNuRkluZGhuNnNiQ0NfOFpBZmttWlBXMVJMeDVEdjZYNnhDdVdZY3d6cnliZ3pjVEJ0UEJ6V3hrSVNxVG1oejBaZlZtSk93?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-06T19:17:32Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 6100,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "95c63e87efa7",
-  "title": "Softa Technologies plans INR 150 crore data centre in India, eyes four states",
-  "publisher": "PropNewsTime",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV2hickF2dlRFeWRkTFZyeWx1NEt5VUdRUk90QXVTaXEwb0RHVzVYWjE0Mmt2VFk3cG9JV052SmpOelA1R1Z0MmFLUlQzNnpFOGl6YkFkVGhWWlNmNXBxWHd5VnBZWFQtY2MwN0s0VlRnOUpUMlgtaTBDaHp4dmlvU0hQekVhblFZUnVwZVM0QUlUZGpvY3ZNQk1OUTN6LVpFRzdJM3U4OUd1T2ZpMFI2Y3lSY28wVWNEMjlrSkpib1FoNlFITWhR?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-06T19:17:32Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 150,
-  "usd": null,
-  "sector": "Data centres and IT",
-  "levers": [
-   "employees",
-   "project",
-   "contractors",
    "vendors"
   ],
   "confidence": 0.8
