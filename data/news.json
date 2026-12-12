@@ -1,5 +1,26 @@
 [
  {
+  "id": "7387908be0eb",
+  "title": "GUF, Telangana government seal Rs 2,700 crore deal to build research hub",
+  "publisher": "The New Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObEdPeFYyTUVlQWpaM1pJRTVndDVNdkNpaDVuejBSVkt3bTFNQnFGYURScEZKNTFzNnhLT0xic0gzLWY0ay11b3owMjRZNmt2aEpwTXRVNl96WXp5SXE3VFRkcFNLY0gyR19WME1PRjk5dElCeFNOZk9NcXhYQ050Z3VMV3czWElVenJ1LUNiOTU5QW1jSnVJWnpJUTFmNl9UWDEyNU1yWDJha25IbFEzb2NsWEtsSjVMaGEyay1FVjZMb1dmMVBZTVkxT1LSAdoBQVVfeXFMTmVLS0ZpdHBOZkxOcHNaSkxFY0dTRkhWT2hGdWFwTlNDeGE4OWo2VG81SjBfaW1aLTE5T29Td2lvUkFGN1hYMGFscHNnbGtxNVk5MnFkZXNDSUN3M1NlSUk5ODBHMzRpSE93S3haa0o0RUN5NzVmMnhEODlBMkhXcEhnUDEzZy1zRlJCa1ZabnpLNXY2TnF0Z1pZWHlDdEViOFlpd2tfdFN5MnlzTDlqeXoxOHAwRDdqM0FzSVU4aF91el81enJoSG9kVHRjRkZkX3FhLU5CUjlpaVE?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T04:51:52Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 2700,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
   "id": "cf5467492b1e",
   "title": "Rs 771-crore battery storage plan gets KSEB nod",
   "publisher": "The New Indian Express",
@@ -21,6 +42,27 @@
    "trade"
   ],
   "confidence": 0.6
+ },
+ {
+  "id": "5df5bffbc2ab",
+  "title": "Mounted Police Rider Silhouetted Against Evening Sky",
+  "publisher": "Prokerala",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEtOWHk1bElPUlZxLVFYYjlwS0VvSjllYTRxU3JfSG5nemJ5UXc0QXZ4aU10MEh4c3hMSUNRQU1qVVljMVduYVJVVjJKQWJmanFuc190eC1JYm1uWFNWdzBFd3dIUHNTRVVZZHUzVmZjWDFkbkxTNlpDa1RJcHJ4NkIweDhzQlcwQVd5bHNYU1o1MWp4QTdmQkJJUDFlTGdPOWxBdFVGNFEzN3Vrdnc?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-12T04:52:03Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.45
  },
  {
   "id": "e6cb9376a17f",
@@ -3640,7 +3682,8 @@
   ],
   "confidence": 0.85,
   "also": [
-   "Deccan Herald"
+   "Deccan Herald",
+   "Apparel Views"
   ]
  },
  {
@@ -5989,7 +6032,8 @@
   ],
   "confidence": 0.7,
   "also": [
-   "Big News Network.com"
+   "Big News Network.com",
+   "Awaz The Voice"
   ]
  },
  {
@@ -13364,49 +13408,5 @@
    "trade"
   ],
   "confidence": 0.65
- },
- {
-  "id": "bc4f3a85241a",
-  "title": "Madhucon arm may bag four laning of highway stretch in Andhra Pradesh",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUzlxc1piNm02ZjRzeXJfekhqVU5oalpiajF0ajFHOFdwVVRHT3RfZ1FBNWpNWlozVzVoX2RuUXNQVHlpT2RLQ0xrREw3ajhiRkxFUUhHMFluVjVfNWpPbnhNTkljZGVHbTZqLUgtcGdIUGUzWjZpSmRLS3VxT1VZN0Jvam1JZF9ZSHZzSzVzNkJ2UlROTVFSNDhxWGRPeU1CMFlfQUV6Q2J5QVU?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-07T01:43:28Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "6c2172ab4575",
-  "title": "L&T Wins Major EPC Contract for Bengaluru Airport Terminal 2 Phase II",
-  "publisher": "News on Projects",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcW8tZm9iejZKaVlFSnFGUmtZOFlxclVXUVZzNEdzUERjM1BMODBXZnptSDN6XzI5Q1MyTHY5cFQtd1JtWGYxSm93TmhRYzdkSFI4eGFMRko4LUZZREM5eTZacWZqZE9ZQjJfRk03cktTX01FcDlUX25iSkxiMzdYUVpUNE0zS0dqdnFncWdZY1dBZVRGM05oTXQ2TE95X2twOW54MGMtWQ?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-06T22:07:40Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Bengaluru",
-  "stage": "tendering",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 0.8
  }
 ]
