@@ -1,5 +1,26 @@
 [
  {
+  "id": "9836d4ca655e",
+  "title": "Special operation, SITs to crack down on investment fraud",
+  "publisher": "Kerala Kaumudi",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeVBRQV83OEJOQUFvNE1jXzVsdVpIOWdwRUdsY2dFQUZZNmJYQjZ2YXcta3RBNlNJMHozLTRRcW9rVXRjV19MUEw0c192cGZjRG1UNEw2UzducEpRWUd4RUtpQU82THhRYmI4ajZRZzFSZGR2aU9TLXNxd3Fpd01FdGN0WWRtaUYwdENDWlVaNDBtZ2l4YzByZkVYLUs4U3ExQ0ZteG5HTDZvbGNpOWlJdmZSWVBLN2M?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T22:31:18Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "fc68c988af4f",
   "title": "DKS launches work on Rs 11,400-crore Greenko renewable energy project at Karlakatti village in Savadatti",
   "publisher": "The Times of India",
@@ -20,7 +41,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 0.45
+  "confidence": 0.45,
+  "also": [
+   "The Hans India"
+  ]
  },
  {
   "id": "6adbb75b6ad2",
@@ -65,7 +89,10 @@
    "trade",
    "employees"
   ],
-  "confidence": 1.0
+  "confidence": 1.0,
+  "also": [
+   "GK Today"
+  ]
  },
  {
   "id": "3c982d9240d6",
@@ -1564,7 +1591,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "EquityBulls"
+  ]
  },
  {
   "id": "14252ba75cb5",
@@ -13392,27 +13422,5 @@
    "employees"
   ],
   "confidence": 0.7
- },
- {
-  "id": "0c9b9a151058",
-  "title": "Hyderabad commuters face uncertainty over metro expansion amid PRTS plans",
-  "publisher": "Telangana Today",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkRMYTRFb2w3dm1vN25nWFpnLWFEYjBlWlhEUkRFcjNlQmlmVEZsVFNpR3dyT0VLT05BcEVoNHc5a3cybHBJY09ka2FRUHlMUmd2NmF4SGh0amVDWDk1Ymllay1fSXlJREl1aE4tQ2k4OHBob2FDR3E0dVd1aEI0NVl0MGVjOFBGUFNBNXRtSXBvNzkyUjgzdnN3NDJoYzFDdXc?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T17:24:17Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Hyderabad",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 0.65
  }
 ]
