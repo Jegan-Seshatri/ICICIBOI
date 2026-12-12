@@ -1,5 +1,27 @@
 [
  {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-12T07:59:33Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "891 Views"
+  ],
+  "removed": [
+   "889 Views"
+  ],
+  "fig_new": [
+   "891"
+  ],
+  "fig_old": [
+   "889"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "idfc-fees",
   "bank": "IDFC FIRST",
   "name": "Current account fees and charges",

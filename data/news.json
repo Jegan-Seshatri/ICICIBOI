@@ -1,5 +1,28 @@
 [
  {
+  "id": "0ba5a0d5cdb4",
+  "title": "Chandrababu Naidu To Launch Rs 550-Crore Solar Power Plant For Farmers In Kuppam",
+  "publisher": "Swarajya",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWhrTjVCS0ZLM1FNUHZfWUh0dmlwbzF6UGVHbG5yQkxjdy1JSlRsdmRVMU5sME41VkFkUkF5dUVDbGRFUWpYbDhxRGk5Z0E3ZUlpVnAzX3pEUXBUSGs5b2Rjb2ZIWWNMWUs1NEZUN2FVYmRUZG1YQ2prV1VrS1VTVmZSbUEtdGhRdS1oZlJQeEFzbkJ6eDE3X19tU0VCdllieFJTRERJUm5Ya0E1THNKZmlNeWhuZ9IBxgFBVV95cUxPM2dCQnhWQ0xyY1JnV1llRUNWME1aMzJrLU1ieWdWUGdlZk5LazdfWUtUVWN4T0tUaGZRRjZQWUVZcy1lY2gtT1JRMVdkSDQ0VWJBbm93enI0RENRalh6UEVvOXI4NFo5cGd5aEcwaWxqWklCWElGTDlnUUNyYkgxNTNVYmp1QlJrNEdhUWNLZ0FVQVFaM3NrOW9qTHZhRHJEbGh5MlJLcU5EbVYwZWdrNGdxZ1VIOFBaTUhMbGR1Z3k4azJBZmc?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T07:59:40Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.45
+ },
+ {
   "id": "7387908be0eb",
   "title": "GUF, Telangana government seal Rs 2,700 crore deal to build research hub",
   "publisher": "The New Indian Express",
@@ -42,6 +65,27 @@
    "trade"
   ],
   "confidence": 0.6
+ },
+ {
+  "id": "b0ca40b60779",
+  "title": "11,400-crore Pumped Storage Power Project To Take Shape At Karlakatti Near Saundatti",
+  "publisher": "All About Belgaum",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSW16aS1EZUl1SDJmR1l0S1I1MW1kVE1zcFFyQUx3czZzV2h6QmVlQ20xNTF2b3dNblZVQTZuOWVGRFpPYkhaNW5yOUdyajV3MTdFQXBRNXBrUWc2Z0oxUGp1WEUzSXBIdjBvU2UwZDZLTEJCc3RxX3U1SzJOLUc2YmdxX3BSOC11ajI0VEV1TTVMUExoM1E4WHltbW1PQm12akcyaFlERlUyR3dlV2dPTkpKcHowckhl?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-12T07:59:51Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Belagavi",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "5df5bffbc2ab",
@@ -819,6 +863,27 @@
    "employees"
   ],
   "confidence": 0.5
+ },
+ {
+  "id": "96e22e5f047d",
+  "title": "IOCL kicks off process to set up green ammonia plant in Tamil Nadu",
+  "publisher": "BusinessLine",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaEV2TDNEZm9PcWoxWng5dEJaVnlrMEFnYl80Vk5LdmZkVWtpZERFdU1aQzlEUUVIMTQyQXRRZm00bnZpSmlJRWxRUnp5U1hUSDRvWmFFS0ZsdTRiMFRqeTl1QmtIX3lFYmdxaHpfSGRRRVlidHRhU3N2N1BtU2VMMlRMWGc5cE5jX1p0V3djbEs2U0tjVDdVNzBnaGVGQzd3dTYzajg1ZWtXUy1XU2lqX2hxRmJCTG01cG9XUjVDc1NJNnZWMnhrRFVYQUo4QdIB1AFBVV95cUxNSHNQR3haTGc5Q0JoS1lueWVES2hqTGdiejFuRV9QaHhoYk5nYm1oRU9wNG1DdVFtNGcycWxwZUVOTjBaNmMtTzhELW1jdmpDdkpNUWU3ZFlzeFNwb3NZbHlIWTRFNWhBS25SUEplYVROQXhyMzdCTV9xbF9TNXQ1YjZuaTVGZ0gxYkhsNFB5NlI3X0lCUHcxV09WcDRIRXZMMXpGSHhOZU9vbmJON2YxUXZ0Q3V5ZE5RWVFJNkZOOWFGMUMtQVFUMmF2NGRJWFd3ZFQ4Rg?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-12T07:59:58Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "093a6431cfb4",
@@ -9243,6 +9308,27 @@
   "confidence": 0.85
  },
  {
+  "id": "3b93c48b0d7e",
+  "title": "Minister seeks Japanese investments in Puducherry",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYng1N3IyUFc2ZFdSZlNpNTVUOEQ1YThCNGE2UERCUnQtZ2xmbTBKYVpzcmQ0V2FWYmlTS2hPTWlxTVR4Ym5YTTRWa2JBa0lNMUhwMEJwTUNwNXh3NEUybVRySEV1OFZqM3AxTk1VUlhxdmVmX1VOV0hoejZFVWNhLU9VaFhfbkZ0ZE9JaFp5WEsySm9naUVCYnh0dDFuYVV1ckNTb3hULVA0MV9MLWNZT3gxVjhKRUc50gG_AUFVX3lxTFBfdFQwdUl5N0ZJZ2k5ZjJQNWY0c2kwMEcwaXBSWWRobVZNQWdtRE12OEpMX20xQWNQemUzRUFRSFdDOHczSFJWN05kLTRJSEp3a1Nwd0xPN1FNMlF0UVY4MjBEQmJRNXhPQU5wWDhaNlh6RlJud1ZQNHdwMFUzZHM4TlhBUmZzakFLcDhReGpadlV5RTk0MVNJVk1SZUpLWEFIOEFpVXdOQzN1SlgtRHNKcjRQREFzOEdkZHI4YTZv?oc=5",
+  "published": "2026-12-06",
+  "collected": "2026-12-12T07:59:58Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Puducherry",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "304ec39f807e",
   "title": "PepsiCo India to Invest USD 93.5 million in New Snack Manufacturing Plant in Tamil Nadu",
   "publisher": "PotatoPro",
@@ -13318,95 +13404,5 @@
    "ancillary"
   ],
   "confidence": 0.45
- },
- {
-  "id": "029c54c20d60",
-  "title": "NASCAR envisages to set up track in Bengaluru",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRFZOSjZqQTVJWklCVThENUZ4bUM0LWxYelRTbHRvNEo1a3FhbHRSUmNHTHhzRXl0RmFOd1JPUVFuUnpzQzdYblFkSnhuTngwY2RBNmpFX0o1QWJnZ0FSSDYzYURVcnhEaWJ4SUVDcnpHdW0xaENrNmZpUWJMZHJpRURNTFhYNG9XMzN3?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-07T13:45:41Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Bengaluru",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "50de84340c3f",
-  "title": "Telangana policy targets ₹30,000 crore for GCCs and more than two lakh jobs — Hyderabad",
-  "publisher": "NYOOOZ",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRFVtN29WN1RuVE0tTnpQWTJ0d1RrbVVzeFFLY1ZrVmVhNUQxTTlET2RkQVhCWV8zR1ZOUzhWM3NTaFBHMUNmNW9WU3VpN2NMdmdUX3VzQlFHNndpUzZDNS1uZjlrRzRkemRMdGNSVmp4bXRVWHhfb0FwX3BkTmR4blE4aEl5d1Z4YXEzY29KOXNSOGtycWNBeWhGalRPS3phRGw2Mg?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-07T10:41:17Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Hyderabad",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 30000,
-  "usd": null,
-  "sector": "Data centres and IT",
-  "levers": [
-   "employees",
-   "project",
-   "contractors",
-   "vendors"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "fc150a1104bd",
-  "title": "BPCL explores sale of 40% stake in ₹1.26 lakh crore refinery project with Saudi Aramco and Equinor",
-  "publisher": "ET EnergyWorld",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOalhTVXlNM1F6cjFqaWMtRXdVVmVYUXhaTk90NEFLWGpFVHN3YlQtOS1Pa3ZzaEt0UkdtSUx5VGJDNV9jTmhXTDhQRmlWR3plcXdOM2dkN21LTWFXLWNJZFVsRDRDUDZsTnNNQUFCMTBEZHhMSkJ0Vkp6bnRvZzRjRm9wTU5vNnhiTHRhWEFrTnRjWjBTYlM2WXZrenZ1QnJ5WjFhMkE2WHdrRzVLYklqdXk1THU5VUJwNlpvY2llVk91SXhjZkRqSkRJR2F3UzRMSHBjdk53SDlKVGJ5MnVtb1FYdm5JaFNOMWNfT1laVkw5ZHdmM0JUbVMyTdIBgAJBVV95cUxQLTBSUFNpNzFHZFEwR1pwM3pzQ0xSM0FjNUtVMFRGeEMyUjhFR083V3FfeXJVYXVEZmpTME5jRWxVYjQ2RGtNWE5YOExQODVsMFh1blpSbm8zTVc2U1ZCVDNOcUZ4VjRzTTh6dTNoUnF6NkpPTk1sOWJLazlJOWllOVFjOHZld01TcjQzcWdsNXJ3RXZ3bnhvUlh6UjgxaG1Sa1NsX0tWVFdIOHI4emwtbVpub3dwemdSRERXOWRGcWhUdTZaclJwcW9VQWkzVHVhWlZGRkU1YWdoZTdMblgwZ1IxQldiRm5EMkRtdnFNeXAtU215UTFxQ2dxS3JFWk9m?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-07T07:59:12Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 126000,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "9c2a39993703",
-  "title": "Andhra Pradesh solar park sees lowest bid at Rs 2.7 per unit",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS1VJY21UaGxrOEc0Q3U3ZEhWVmpXMVV0WTRVbVYzWDFoWVdlczJlTUpJNXdhVDlRNmtOOGcyczlwYk1NR2lFQ0hEZlVXUnZPQTRtS0NXYXh3OEk1OUcxdkZnYkNROGM2aDVTLTJOQnBPUmxIWF9acHduWDRTZkNfRUNFRlc5LUN5RWtaUlEyc2R4SWdENXcwLTM3TjVOZw?oc=5",
-  "published": "2026-12-02",
-  "collected": "2026-12-07T04:38:50Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.65
  }
 ]

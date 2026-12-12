@@ -1,5 +1,61 @@
 [
  {
+  "id": "585793aec57a",
+  "feed": "Press releases",
+  "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+  "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+  "published": "2026-12-11",
+  "collected": "2026-12-12T08:00:05Z",
+  "summary": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the",
+  "tags": [
+   "Selling and conduct"
+  ],
+  "draft": true,
+  "source_tier": 1
+ },
+ {
+  "id": "d15ff2b8cba3",
+  "feed": "Press releases",
+  "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
+  "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+  "published": "2026-12-11",
+  "collected": "2026-12-12T08:00:05Z",
+  "summary": "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 lakh (Rupees Four Lakh Fifty Thousand only) on Globe Fincap Limited (the company) for non-compliance with certain provisions of directions issued by RBI on ‘Asset Classification’. This penalty has been imposed ",
+  "tags": [
+   "Penalty on a tracked institution"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "d850f42eeaeb",
+  "feed": "Press releases",
+  "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+  "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+  "published": "2026-12-11",
+  "collected": "2026-12-12T08:00:05Z",
+  "summary": "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 Lakh (Rupees Four Lakh Fifty Thousand only) on SRG Housing Finance Limited (the company) for non-compliance with directions issued by RBI on ‘Asset Classification’. This penalty has been imposed in exercise of ",
+  "tags": [
+   "Penalty on a tracked institution"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "a7dbeda64131",
+  "feed": "Press releases",
+  "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
+  "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+  "published": "2026-12-11",
+  "collected": "2026-12-12T08:00:05Z",
+  "summary": "The Reserve Bank of India (RBI) has, by an order dated December 7, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Consolidated Finvest and Holdings Limited (the company) for non-compliance with certain provisions of directions issued by RBI on ‘Governance’. This penalty has been imposed in exe",
+  "tags": [
+   "Penalty on a tracked institution"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
   "id": "8566db3135d5",
   "feed": "Press releases",
   "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
@@ -1185,6 +1241,63 @@
   "source_tier": 1
  },
  {
+  "id": "8e27c9c1764c",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
+  "published": "2026-11-23",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RBI/2026-27/307 DOR.STR.REC.259/21-04-177/2026-27 November 23, 2026 Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026 Please refer to Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Directions, 2025 . 2. On a review, ",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "eec7b4921800",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0",
+  "published": "2026-11-23",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RBI/2026-27/306 DOR.STR.REC.258/21-04-177/2026-27 November 23, 2026 Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026 Please refer to Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Directions, 2025 . 2. On a review, an",
+  "tags": [
+   "Lending",
+   "NBFCs and competitors"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "ae3bfb0db55f",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
+  "published": "2026-11-23",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RBI/2026-27/305 DOR.STR.REC.257/21-04-177/2026-27 November 23, 2026 Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026 Please refer to Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Directions, 2025 . 2. On a review, and in exercise of the pow",
+  "tags": [
+   "NBFCs and competitors"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "ce956c3a870f",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
+  "published": "2026-11-23",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RBI/2026-27/304 DOR.STR.REC.256/21-04-177/2026-27 November 23, 2026 Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment Directions, 2026 Please refer to Reserve Bank of India (Commercial Banks - Securitisation Transactions) Directions, 2025 . 2. On a review, and in exercise of the powers co",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
   "id": "282682768262",
   "feed": "Press releases",
   "title": "Reserve Bank (Securitisation Transactions) Amendment Directions, 2026",
@@ -1264,6 +1377,93 @@
   "summary": "",
   "tags": [
    "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "e838b5959657",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Domestic Money Transfer) Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0",
+  "published": "2026-11-11",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RBI/DPSS/2026-27/476 CO.DPSS.POLC.No.S843/02-27-019/2026-2027 November 11, 2026 All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks / Authorised Payment System Operators and Participants (Banks and Non-banks) Madam / ",
+  "tags": [
+   "Payments and digital"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "209bf116806a",
+  "feed": "Notifications and circulars",
+  "title": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
+  "published": "2026-11-05",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RBI/DPSS/2026-27/475 CO.DPSS.CSD.No.S825/01-01-078/2026-2027 November 05, 2026 The Chairman / Managing Director / Chief Executive Officer Authorised Non-bank Payment System Operators Madam / Dear Sir, Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators The s",
+  "tags": [
+   "Payments and digital"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "06651bf17f76",
+  "feed": "Notifications and circulars",
+  "title": "Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0",
+  "published": "2026-11-03",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RESERVE BANK OF INDIA FOREIGN EXCHANGE DEPARTMENT CENTRAL OFFICE Mumbai 400 001 Notification No. FEMA 23(R)/(2)/2026-RB November 02, 2026 Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 In exercise of the powers conferred by Section 7, Section 8, sub-section (6",
+  "tags": [
+   "Forex and trade"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "ccbe2387d050",
+  "feed": "Notifications and circulars",
+  "title": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011) Taliban Sanctions List: Amendment of 05 Entries",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
+  "published": "2026-10-30",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RBI/2026-27/303 DoR.AML.REC.255/14.06.001/2026-27 October 30, 2026 The Chairpersons/ CEOs of the Commercial Banks, Small Finance Banks, Payment Banks, Urban Co-operative Banks, Rural Co-operative Banks, Regional Rural Banks, Local Area Banks, Non-Banking Financial Companies, Asset Reconstruction Companies, All India Fi",
+  "tags": [
+   "NBFCs and competitors",
+   "Payments and digital"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "5d81ec2ad9b6",
+  "feed": "Notifications and circulars",
+  "title": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 03 Entries",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
+  "published": "2026-10-27",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RBI/2026-27/302 DoR.AML.REC.254/14.06.001/2026-27 October 27, 2026 The Chairpersons/ CEOs of the Commercial Banks, Small Finance Banks, Payment Banks, Urban Co-operative Banks, Rural Co-operative Banks, Regional Rural Banks, Local Area Banks, Non-Banking Financial Companies, Asset Reconstruction Companies, All India Fi",
+  "tags": [
+   "NBFCs and competitors",
+   "Payments and digital"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "7b1fdb4a84b0",
+  "feed": "Notifications and circulars",
+  "title": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Removal of 03 Entries",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
+  "published": "2026-10-27",
+  "collected": "2026-12-12T08:00:07Z",
+  "summary": "RBI/2026-27/301 DoR.AML.REC.253/14.06.001/2026-27 October 27, 2026 The Chairpersons/ CEOs of the Commercial Banks, Small Finance Banks, Payment Banks, Urban Co-operative Banks, Rural Co-operative Banks, Regional Rural Banks, Local Area Banks, Non-Banking Financial Companies, Asset Reconstruction Companies, All India Fi",
+  "tags": [
+   "NBFCs and competitors",
+   "Payments and digital"
   ],
   "draft": false,
   "source_tier": 1
