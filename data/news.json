@@ -1,5 +1,70 @@
 [
  {
+  "id": "3c982d9240d6",
+  "title": "Karnataka CM lays foundation stone for Rs 11,400-crore green power project",
+  "publisher": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc2R3NDhKQmdEaWxwRlVxRlppMUhNUzhlZFRkN2puSUgxR1huZ1h2UWNMdE9mZEVyMjZhTkVKUVFUa3pLb1FBSFo4aDVMRGpmT3ZKSktlTjlqdG9obkN0Q0tDRGRmRHlKbmgxY0ZGZ2pBczl0T3dFT1B6dk9HLWhEcUY0VWMxaDJaRVMtVi1aZmtLLXpQdkpESGYxUExYUFg4WWY3TGlCNlJPd1RqYVlHM0htclUzOXVGWWJ6MFZpNFUtbGtnR0400gHMAUFVX3lxTE5rSVdkcnNLOHAxMXVraUhhMVNsRFk4c1lfcm1QWlVPZnhENnByX05XemZZMkxjS3AtbV9CZlY4U0JkM2I1VWxRN3g1UEtCdUdDNTZHdVFnWDgyeHZBdExoX2Z0YS11QU1PUm5WVEpNMXZlZElVOWozcm5SUXNER2tmZzBhQjJtSE1sWWJIeGs3b2NfUEFaUGRJeF9yOWJkTjB2LTBBLVJVNzlvZ1pJOEpGS0tvc241eGhNbVM4eUdnamxpODlWemYtczRpdg?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T16:29:05Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "construction",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "5b53f7e32c7a",
+  "title": "Karnataka CM launches 1,600 MW renewable energy project in Belagavi",
+  "publisher": "The News Mill",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHpodXdwWllGOVZ4eWJjaDVOVkhXVGc4aXNUcFZJVUtxZzNlZkZwUk9kYVRyeDVXRmp6MHA0NEYxWGRGcURyU09wdHI5and0UkZ2VVliX2xSTndueXcxdHBKZTc1REFqT2JvYUllN2d1c3pjYlBtcHFQWWgwU29qMVJQaEZrTGV1M0g0TGR1LXp1VWV5TGNtaTBRNTJSU2NG?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T16:29:05Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Belagavi",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "6e4289539f4b",
+  "title": "Andhra Pradesh CM lays stone for three industrial projects worth ₹2,314 crore in Kuppam",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZVppaUM3OUlJaWtsWG9Fd3ZROFJOOUVDWEpBUU1VSTltR1FJaERKcDVkSEFXd3hZemxnaENCYlBrbXdua1Fwa1hFRzhHdjN1aDhIbFNCS05kelJyd2dCSTNtbGlhQXJITUNEYjRjZGVjOGVWbTM5R1RnY2g1WWZVcU5yUzZQeFNTanBWMTA5OUlyWF9BRVYwd2lVcVhGeWc4TFpJUVlsSGZ5YnV6MU02SjhXbVN3Z0I0WFdDTmRLdV9aaURNQkw3aFlwQjZOUlNaOHFfQlFzcElGQkFVOXZLeDZPQUJWWGZUWFZRT2NoVmLSAfcBQVVfeXFMTmFtYkFGNW5xMEMwa0lEdVVEUVlnOW1WTE9SaVBkdlRtM3E2NTNLMXJtR0FBV1ljV1VKSnM1ZUhvM1lTWFRXcFp0Ukg3M2IyV29HTTloOWtDOHdFWTVaZjJtSEE0eEFUMnFOaVl2d0cyZGpJR2NCNDVJRm1saExFWV9HUzlOS2stZkFGcTZub19oN3BxZzBydkI4YTdkSVlJZG5KdnZ0NXpFRF9nMUM4YUltajR0c1RJb3RVYmt5M2ljeXp2UjJzcVZWcS1IbWxQQzdmbmVnNFRrQS1jVW1sYVpxcDRDdWFiZXU3Z09pVmZvLW9JTzZ3VQ?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T16:28:55Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 2314,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
   "id": "ac8e651132a5",
   "title": "Nashik-Chennai Expressway Maharashtra Tender Date Delayed",
   "publisher": "Urban Acres",
@@ -126,7 +191,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 0.8
+  "confidence": 0.8,
+  "also": [
+   "Dailyhunt"
+  ]
  },
  {
   "id": "df21cb669841",
@@ -392,6 +460,49 @@
    "trade"
   ],
   "confidence": 0.6
+ },
+ {
+  "id": "f2675a3c58fb",
+  "title": "Milky Mist CEO K Rathnam eyes ₹10,000 crore FY30 revenue, bets on protein and dairy products",
+  "publisher": "CNBC TV18",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFVMalQ0Xzg5WUU4SFhoWlhhZjJTdEM4N0tscnlpcTluLXRnWWxyMnplUEpoNXBjWXMzdDJPOWZFWldkMnZocDVlcmswQUV6QURMdXo1MUZsMVU5M280T1p0UktoVHNBdnJyLUFEcl9IS0dHVFdkX1lINW83RDZiV3U3clhEaU1tOXRwT3dGVDEzcnlhcDQ5RVlpaGYxSkRUYjk2UkVqUUg1bmFGQWw0QWtiSHZreUJLQ1VpbNIBwgFBVV95cUxQS1UtRE9QQWx1Qmg3Z3AteEp0eEUxTDNUbk5uODl6M0ZHSk1KVDl3cWU2aThmMXpLd2lvRmE4WEdmejZiVi1jcWFGZ25DOGxaWWpDNVBXZjBBaGY2YnNza2pTWVVNbFdzUEpGYXprQnRJTWhkSFAtamE0Q0xIdlFQWF9kbU9sa1FkcHdqWkZxcVRoQXBIXzlnRndQVkthRjJlVjh3S1VpdmZZNHNfVG9DRzVlX0FqQmx3VldUNTQ2dW9Hdw?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-12T16:29:02Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 10000,
+  "usd": null,
+  "sector": "Food processing",
+  "levers": [
+   "msme",
+   "trade",
+   "employees"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "id": "7f0e4633a9fc",
+  "title": "Mazagon Dock signs ₹15,000 crore deal for Andhra Pradesh shipyard",
+  "publisher": "scanx.trade",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNEY0T2t1a3Nrb0Y4aVdUaWpZTEFPYzdWd0xTRWJ3TExFNWp3dDhXUGdabEV6R091YkNieS1DZHlNYmJxZTJHT2NYcjNjY0FENGV4VzRjSEtCc2JPck43LUNDdnVrQkNRZVhLbVhvTkc2UDV2ZHhJLUVsM2ZxU25CTWZUVnZVMUFIQnlldmtOSlU0QThGc2g2RWdJYVRVa216Q053YkxfMkFXZHRVaHYtaFl0ZmVpcDlvYWhQbGFtU3c?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-12T16:28:55Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 15000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
  },
  {
   "id": "7f6b0bbbfcaa",
@@ -2963,6 +3074,48 @@
    "employees"
   ],
   "confidence": 0.7
+ },
+ {
+  "id": "ad508edea947",
+  "title": "India’s ITI Modernisation Push Gains Momentum As Approved Investment Plans Under PM-SETU Cross Rs 5,400 Crore",
+  "publisher": "Swarajya",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSWJFZ2VTR0FDTVQ0aXNldHQxTFBtT0NqcjM4a3pTVDVTRHF2Xy00WGMzOEZoRk0tRWhzRmlWZDJrM1JlWjVEZS1hNV9xcktSem53X29BSHZNV3BwTGE3dmlwX240ZUNfaE5jMTRwd1FxbXhKLVpvSEIzYWdqQmVaNXNMM1BnbjZRdTNQYTQ2SGkyeFFZbVIxaC1DSjV4cVlaRGtWV2RhYW9jbnNQbFhKZEwyNHd5S1RmN08xNUFDNmJsR0pOSGUxSkVHcUVuc3E3bVHSAeIBQVVfeXFMT1p1RnJwUGVBUkVWNWRjVHRhUXdiZlBUQ29qMUdwcjk4X3ZVZzFqZXRPR015X0xJNzFfN1BfZmNLbG9sbjhIeU9LN1dCdXJJYVh4ZWRlanUwOG1qdzB3WGNDWmdTOW1CTTNhQkkxVmRfZUlXN2R1SWRDbm5pZEMxalBYTnBpdXFPcHl4a0NHbUlBdm4xQVRORTltejNlOEFkSDc5QVBLS1dYcG9EVjc3Z0RqYm10T0VmTWQ3Z0Q3cmN0SDNxMlJZRWxVeDlySkJ3UVBEMXZUMFpHZ1NMV3RPZHdYUQ?oc=5",
+  "published": "2026-12-09",
+  "collected": "2026-12-12T16:29:02Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 5400,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "6b12233cbe35",
+  "title": "PM-SETU investment plans cross ₹5,400 crore with fresh ₹1,769 crore approvals | India News",
+  "publisher": "Hindustan Times",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGZOVFN6N1FQWkJMZzBiRVppdWUxeFNObG5EYUk2cGxVWGw1emYzcUlicDZXVllBQk1YWmphVkhWRkpIQ1lqYVdDREpXOHF0MHVld0hrb2htUjNSa1VsZUowcC00a3NIODZwOWxHRTdIQkFNVGZ0TnQ2ZWJHUXN3LW5HYzVLYzdHWjVqc0VqcHpvbFFhemZQcnF2ekRZcDJEcTJjX3NxTGlRWVA0QVh4Zm1NMmo1S2RrOWNfcl9GVGd4aFEybkhGVzN3M0pweENlcWhV0gHYAUFVX3lxTFB0TGU2YmtuZk9wN25SMWhXTUNDbkhsY0JZTG5JUnlxZVJMaVZLcWVYQkJjLXZicWpsRk1FTEpsTGI3d2NubkF0SzFUejhQUEtaNlpUZElheEk2M0h1SlJiMUxycnM3ejBnUkVyWWNtTUpfd0M5SmVKNWdNZEJ1RGZwVl9rSTJVTmtPTlNJd19tZDV5SG9MSTBUX0xFUjlRT3dDLWpOUjdRTzVEaGk2V3BrVDljN0lQVUtDTElzZmx4Y2w2ZlBaa3dXQ2RndnBIZWJxRlcwWkVqTg?oc=5",
+  "published": "2026-12-09",
+  "collected": "2026-12-12T16:29:02Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 5400,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "1ceb0a992c3a",
@@ -6774,6 +6927,27 @@
    "vendors"
   ],
   "confidence": 0.85
+ },
+ {
+  "id": "9f7e899435e1",
+  "title": "Indian Oil Corporation Limited (NSE:IOC) Board Approves ₹16,649 Crore Project Slate",
+  "publisher": "Kalkine India",
+  "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVUhyQTZTSXFSWU1yS1FHRzY3RHBvNXktamU2RWRmN3hrdlRDNDBLVGJyV2VjR3E0aVZaLVZQb0VaRkc3emNGSi1JWmEtQXdDMjBnUmtvejBXdGZCbjdmcGNTTE9VRm0xb21LQnZGb0JiM0pIcGw4eUVFdzZvNVJOWFBKclVwaWNCX1BpWHZEMEl1NUsybzZ3aHFCTU1CVk44THpDWVJLQmRvVkp2dXhZWE1OVjlQbE9od1RaSWlOOXhqWXBGSzhqT21famlMMm80R2tOY2NTb1NaRExLS1QwZDFCc1U3MEtzdWtwTlptTFV6Ym5STkRJT09DbnhJODZvd1d6UGEtNl9Xel9yR2F3SmVHRDNwLWNJWlJ0dEtoeG42NnVQUE1OUXRoTVZ2TzJWT1E?oc=5",
+  "published": "2026-12-07",
+  "collected": "2026-12-12T16:29:02Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 16649,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "5c915efcbfcb",
@@ -10936,7 +11110,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "BioEnergy Times"
+  ]
  },
  {
   "id": "41b2b7e58cfb",
@@ -13233,179 +13410,5 @@
    "employees"
   ],
   "confidence": 0.7
- },
- {
-  "id": "f8b6122a064e",
-  "title": "Karnataka AI University 2026: State approves Rs 200 crore investment, check courses and expansion plan",
-  "publisher": "Education Times",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNekRJUGV6amZ6eEp1WGZQWEw2OTNNNHRtbkhJUWg5by1oZU5ERl9XZDliWG9kUGlVY19JODRrMllnV0JKUHBuSFlZWFhuVEJKTFlTNzhvZVo0TUYxWTVQTDZiUmxCZl9xZzNUZFBrVVFKX3lRdl9najIzMzF4UXRrcjcxbF9hUEhSVjJ1d2JLdkZTR1hUcHRkRndEVzh2bzFXUDl4LTFNZ2FrYlFRUUpfNjZGRkVJanZESDJlcGZWU21wUktnMXhUODVKYmptT3J4VUl3bmdLRXZpRU5mZ3N6alBXWVJwX21FeWpjQ2xZRXZvTE81?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T14:43:33Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": 200,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "852d61dbdc35",
-  "title": "PM Modi launches projects worth over Rs 13,000 crore in Chennai, highlights jobs and connectivity",
-  "publisher": "DD News",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3hSa2hNcTc0UVNmTi1ZR2R5NVUtNUw5T0ltUWxQOFRGRUlfR1NGSlBvd0dvbzFsTHkwQ1pGY2xwOWp4MndZYUxrU0V1MUJsOTlEek9nY09HLVRwa3lUTlNud2NTRk9kWjVrUDAzS004QVJKZ29pVFgycFBmYUpJVGFnTV9qcjVvTDhabE1QWnpGNHFGNXFYS2tTVURBdnU0SXo3SnRrX1F6OFhpZm1tNTZiaDNRRG96dGFZN2xB?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T14:43:29Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Chennai",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 13000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "591e1c35cb48",
-  "title": "Telangana’s Rs 4,851 cr alcobev dues raise concerns over investor confidence",
-  "publisher": "Telangana Today",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZUFNZM2tHcUNvQXFQZE9Db3Z6ZEp6WnItQV93bWEzUThLa0FCTi1IZ0RNR0NxNFFBSUJYbFVHYlhhVHR4ZjJNeTc0S0k2dDhyVkVuTUlhWGg5SWlHMWFmTUpqd3cyeGlKNVNyejFtRHo1LVBx?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T14:43:26Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 4851,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "11b938f95171",
-  "title": "Three alcobev bodies urge Telangana govt to clear ₹4,851 crore in dues",
-  "publisher": "Business Standard",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORFQ0SmY4U2ZaMXZTdGIxNkFOM0lLdl9iOVQ4OTVXQnBGbmRwVVFid0tzNVVzZ3k1ckgwSDdpbFB5WXlsNnJqWml0SUd3NTh3Y1hiUlRzWGFQeWRNdi0zei1jTkEwZk52N0h4R1pmZUNLZG5uUkc1LXA4ak40cEQ3ZFd6aU5rRGRzWXRYV0phcXVNcHdZZkpfSkZ6UjNpQ05wTC1JWG5tZ3lYdWVKekFqMFU1dVhGVGtkbEctMV82MFpzakVyaW1EM2xmS0pXTGlYZkdN0gHYAUFVX3lxTE15ZW5yWTdGTGNRYm5ER2JLWnB4aFRkRktIUFYwUHVpTGNBNDZJM0ZOUHRNbG5EOFNzRURzYVlUQnhLOG5KSmE5ZFRTRW1wZzFHbGxoQTQ2QXhsYlU3SkFOcThQVzJpQ1dnTUIzTFQ0VGhRaWhDVUpwYkJVb2VsR2VPWFlTMmlXdlBFNXpGbFljZ0Z4dEVpY3R3bnJBRTVlWmdoYXo2Mm9saEtpeHBaUHNRRDNFbjYxZlIxQTRpOUtfcEJlaGM4LTA2V0JrdWxiMk0tQ3ZVcnBtRQ?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T14:43:26Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 4851,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "52c1761148c4",
-  "title": "RJ Corp to Invest ₹1,400 Crore in Solar Cell and Module Manufacturing Facility in Andhra Pradesh",
-  "publisher": "Chemical Industry Digest",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEktYi1IMjdNdjdFN3I4N2pxWEF4M1JFV05iaGJCT3BTT3NsMWVONTA2cnQwbzhXcklCQkxQcUJsN0NzRmZlZUhKbm11SE5SeXNVNXJRR0g4WEdVNVY5UGw0d3Z0T3NrQURkUlpsZHJIaVFSc0RyMG1qVlFvb3R3eXE0YjkxZm1ZbXhIdnRuVnFCbHdyM3gycWFGS25INkpNYjhtel9uajhFUHk1WlNaZDNvdFVhbmJ1ZVJnNmVnbw?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T14:43:22Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 1400,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "a1e5dfc08b8a",
-  "title": "Karnataka to establish dedicated AI university with Rs 200 crore investment",
-  "publisher": "ET Education",
-  "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPR1lWX21HRmxTZnZoNjdleTRCUFc3aHpYTlpLT3piYUluc21WSGZmdnowbUhFMUFmbUpxVjl1aG9sTm00dVJhcHZ6VjJMRDhWbEJMSVlKQ3pQaEVlN2w4QTBkek1UU0ZUUzFDazB2VzU3RmRMVjcybUdiMDZ1Q3pyTFJkMmhISmlvMHY0cGo3R2dKZFczZGJRcE1uM2wtY3NxQ2xOSEVxbW9Xc3JqRW1Jd0w2VUpxd0NZNVI0dzdvREE3dlhjNTBzeE5aMnJFSHZJeTFJQ21kWmxuQ2p6a19SY1RsVHEtTnpBcmtma2FoOUo4ZF9qN0dYVy1KaEVnbVpmbFE0dWFOZC15OHRiUnJ5YVBoUktEUmtuVlc40gHkAUFVX3lxTE5LUS00bXpnZHd2T295WUVFWjI0Yjl4empieUk0TWVLYTlacWh5NDZ0VDVTdXl0N1NpdF9TX1hjc1RzMWV2M2dSczJGT3JnbU9GQTl2STYwR0tjX2dfZlpMZGU4NjFVNVE4UFVWNDY2VHEyNVhkM1hycmh2TVdYMVdyVDMwVkVMaE5sT1VQREFJSGEzNlFiaWI4NHZoQnhLbXg0OXdRZEY2ZUFiMzlPT0lLcHozZ29vRUhPT1h3dWtWUlhMWFkwMTU2eUp6c2wxc2NfdWdrWjU1Y0szWlVlZ1hHM1hydQ?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T11:43:54Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 200,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7,
-  "also": [
-   "ET Government",
-   "ET Infra"
-  ]
- },
- {
-  "id": "0a70d2c47ee6",
-  "title": "Suzuki Motorcycles plans Rs.150 crore capacity expansion",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWEh1dTh4NndsWk04WTJ5NDREV09COTZvUm1TYkptU2xXNGRCTXRrVlRJNnpFdXRxNHhpemJwVUg3Tmx0VnYxTm9ObzRLbVJVaEE2X3JBMndHVnNOUTJ5ZThXV05qS3NCd183MEw5X2FFcWZrLXJ0ZDQzTGNyZTM1cDhjVlhXWVBqaks2NzhfT3FnTmJTN0tMNA?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T11:43:54Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 150,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "762b00e78ec7",
-  "title": "Sowparnika plans 15 million sq ft expansion beyond Karnataka",
-  "publisher": "Urban Acres",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VZG9CQXlyVWZaY1hTWGFVc0hZeVN6bHE3aklSVm9rME9aWkc2OVp1NUZrejN1NXNVZVducGZHcjNGZHh5UzRVWlV5YlBJTmhGNHRnUGhJem56bF9zZFRpNjFBek40NGM2VUN3RUpoQzNYMGJSdzJlTg?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T11:43:54Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
  }
 ]
