@@ -1,5 +1,73 @@
 [
  {
+  "id": "fc68c988af4f",
+  "title": "DKS launches work on Rs 11,400-crore Greenko renewable energy project at Karlakatti village in Savadatti",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQTXdnaVdDM0NreU1XQ1ZnUl9Mb2kzQVZEdHlwYXAtOWliRGIyQ3ItV2FJMHVrSXFKaThTbE1Kb1I2SXFvckFWMzdHUWhINDNNanFKb3ZXTFI2R0VvQ0dET2tZd2tYSmVha0w2MGJGakpaYVVwWmVxUlV2c29vR3ZKREZ0bDZMTnlzOEdLU2pjT292SkFfUk9kSXhtX3VRbFo3RmV0TUJlU0FidTJ3NWRXRDk2YnB4UUd3cXhmaFRsMlNaaDJ2T1FIR2J1RXQtdkNHa3M4anBEWnl2d1NqU1VHLUl1NE1NUlJDNE9XQ2lybFRfV0dWUktDSTU4NUNpUUNYYXFOYzFmcE91R2d1YVZxX0NxbXdxMURPWGlhUFpYTmJ1RHZYd2ZLaWRWcDRHM1FEUkhjN296bXBpc1Z6QzE3M2szOVhVczZ4Wm9xbWhKa0pLQmhYejh2OHAwUktoV0VBdko3aVU4dHlIa3puVnV1RnhoenfSAaoCQVVfeXFMTk4ySW1fOUgtYlEwbFBwNVZQXzdhajVnaVA3X2pIR0NRTGEtQmt5NlpJbmVBOVcyYWlER0VmNjV6Y3pGcVhmeG5fTzFrY0tpeDNGYWtQcUJqWkJTRktseDBsQ21yemJMcmxWV0RUREl6bTlhTjJoTGZKaFFlUWRCY281T1Q3SmQxRzlwZklhSU1nQU0yVmhMNUgxa1EydHRJaHBCd2lSY1pvQndWdEc5T082Q2M4NmhvVHpkV1lKSnkwc3NKWktoMHZ5MlNsSnUtUVkxd0ctaWVyYW5XUW5GY2Q0enhNMk1memFBWTFYdU9hekdrZkVrdXRpc1RuYm5UQ1JaOW1GNl9iTlZjWVAwT1NhM2JGU2pxb2QtU2wzYTV2NWliNjVuNXJIUQ?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T19:36:54Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.45
+ },
+ {
+  "id": "6adbb75b6ad2",
+  "title": "Karnataka CM Lays Foundation for Rs 11400 Crore Greenko Power Project",
+  "publisher": "Asianet Newsable",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVHplV2FKV0EwbnZVQVdmbUtjcWxxMTJGZUN0NkhVZS15MU4yeDI4ZHVTNUg1TlNvS0JlOTR4S1VnTndTNE93UTJpWHRWTU9XQUNaOGNVLUxFQUR4RXBrcUNBSTNZUUpxVmFTbVFMSDdEUlFzNk9mby13NklIOW1uVnc2T1d1cnpueGl2YjNlZUZOWW9WekRkazNlTGlZS2lsMTlzLWUzNjFGSmlKUGNjZklOczMzY0xDXzBSWVc5RXAtVG8tLW5ackxUR3XSAcwBQVVfeXFMUFR6ZVdhSldBMG52VUFXZm1LY3FscTEyRmVDdDZIVWUteTFOMngyOGR1UzVINU5Tb0tCZTk0eEtVZ053UzRPd1EyaVh0Vk1PV0FDWjhjVS1MRUFEeEVwa3FDQUkzWVFKcVZhU21RTEg3RFJRczZPZm8tdzZJSDltblZ3Nk9XdXJ6bnhpdmIzZWVGTllvVnpEZGszZUxpWUtpbDE5cy1lMzYxRkppSlBjY2ZJTnMzM2NMQ18wUllXOUVwLVRvLS1uWnJMVEd1?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T19:36:54Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "construction",
+  "stage_guessed": false,
+  "inv": 11400,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "75da12e3ae81",
+  "title": "Steel Exchange India announces INR 5,194 crore 1 MTPA steel plant in Andhra Pradesh",
+  "publisher": "PropNewsTime",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVUJGdTBxbWxVLWo1Y1VKczM4TXNueHRXRzRJWWppRDlPY2s3VnF3SUVLbzU3ZzFLUE0wYmlQXzBvZk16VHdOcUl2QjA2anZZNmpVZ3NycklIejZfclg2Rno0YndNdzNwT0Yxa0tLdHVERjJPVTM3Mm5GaktUOVpOM0xVWHBhUWJuYzFCdTR2RjI2aE1XelppTTBNdHZsZC0xbm1rUzhrbjhkblFvS0wwTk5EQUhaTm11ckZzeVNIS3AxNEdlcmJlWWtsLUdKWDdf?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-12T19:36:43Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 5194,
+  "usd": null,
+  "sector": "Steel and metals",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade",
+   "employees"
+  ],
+  "confidence": 1.0
+ },
+ {
   "id": "3c982d9240d6",
   "title": "Karnataka CM lays foundation stone for Rs 11,400-crore green power project",
   "publisher": "India Today",
@@ -193,7 +261,8 @@
   ],
   "confidence": 0.8,
   "also": [
-   "Dailyhunt"
+   "Dailyhunt",
+   "ANI News"
   ]
  },
  {
@@ -3076,6 +3145,27 @@
   "confidence": 0.7
  },
  {
+  "id": "23cd36fc198f",
+  "title": "Telangana summit: Rs 5.75 lakh cr investment, 1.31 lakh jobs on offer",
+  "publisher": "The Siasat Daily",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVpJM0diZmp5YnlCbnN0OVlLWENfZGZrMkVZTkhRakM0ZmowUDNmMlY0ZkNEcnd2TVZ3LThfUXJFMVA1Rkl1VXpOTmlMT3YwLXE0NG5HUHpUU2hHV1hEYkE0OVE1U2h0WXRDRnp2QkFOTUY1Zi1wYm52WV92VlJvYW91eU9LdXg2Q0pPLXpSbXBGRDBnR1pvTVF1NG14bFFV0gGmAUFVX3lxTFBhajNFc1VPZVpaeTg4TGdYdGtzU2o3YllWdjFUdmJoZ3hiTzZGSnZCNGYySHJGUEVyTnFBcVg0aHRSUUh6cmlyODZQQjUydnhWUE4wU25aSTNzRGFaZ21fQmFKdDg1Wi0teGxrQlFFZEVyNGVYTnZKUGNYU244alVQUExWNXNnR2U0QU1qU0FPcWhrTlFOWU50RWpva2hqU2FxYnRPcHc?oc=5",
+  "published": "2026-12-09",
+  "collected": "2026-12-12T19:36:46Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "ad508edea947",
   "title": "India’s ITI Modernisation Push Gains Momentum As Approved Investment Plans Under PM-SETU Cross Rs 5,400 Crore",
   "publisher": "Swarajya",
@@ -3399,7 +3489,8 @@
   "also": [
    "Press Trust of India",
    "The Tribune",
-   "NewsX"
+   "NewsX",
+   "Lokmat Times"
   ]
  },
  {
@@ -6419,7 +6510,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.7
+  "confidence": 0.7,
+  "also": [
+   "The News Mill"
+  ]
  },
  {
   "id": "c4dea1c41c71",
@@ -13320,95 +13414,5 @@
    "vendors"
   ],
   "confidence": 0.65
- },
- {
-  "id": "455a79b1cd3b",
-  "title": "Ahead Of Invest Telangana Summit, Alcobev Industry Calls For Resolution Of Rs 4,851 Crore In Unpaid Dues",
-  "publisher": "شبكة تواصل الإخبارية",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByLTVlOTFrZmtla0I4eEpjeWpwejR2T1hzeklrYTdsOWdueEtWdFZRUTk0WFc1Y21VYWRPdnNacEREVm5GbzlxakpsTjdPYzFKdHZz?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T17:24:17Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 4851,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7,
-  "also": [
-   "https://www.metroindia.net/",
-   "Outlook India",
-   "NDTV"
-  ]
- },
- {
-  "id": "eb62b9bb045b",
-  "title": "Vigilance finds ₹3.20-crore oxygen plant at Chattanchal in Keralam’s Kasaragod still not fully operational",
-  "publisher": "The Hindu",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObEJaNHFxNXpZX3BDRVpGRW1nWUJ6bzFKZy1IeS1maHluMDh5eGI0Tzh5SVlvYVJxbzFyX3ptaXdVTFp6WXNuQTVnS2t3a1JxcmFzY0ctTjJGckxwazBreDNTNnpsaXhib2l0bTc3MWg3NldoZ01LQlNINlgwM0ZRZGdNT1FzZFN0ZmJXdnZlNm9qaE1NU2Y5RDNQcUhFQXJaWjA3VHpsazltQWJ2cngzd3VHX0Y5Y3k0eE4yVDJPY2E2QTA4VnlROWloMW5sa3RYaFVWeVdVVFA2QUx6el9TOG1reHhZWGk5QVBJeVJ4UDFWZkg1MDFGTUNNbkhjd9IBhAJBVV95cUxPandtYnh6cHdYdUFvbGRweWJIRjJBSGZ0c2M1dXAzU1VxTXVmcFk2aHM5a3ZmWVlGX19ZeXpQNTBCbkVuZVdEd0FJX0tFY0hZbWZ6b1BKMTZMSlZDZE5FRzJQcko5OEstZEhPclIwMGRrWXJ5MEY2NWdWb3lSaEFZWnh1b0k1VTZQSVZfNUxSSkJuSlpHazNNUXcyM2tZQTRBa0RJRktOYWFLbjFqeXpIRVpPVlc1YTFiQVcwcnZpZVJ5bVdNMS1tUlNHcUtYV2psY256ZHFZbjdsalBCbDdxZFdPeGIxOXhHUl9iX1pKNWM3bnVGcUEtQU1NN1NGQk4zeXpIZA?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T14:43:36Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Kasaragod",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "48e51d77581c",
-  "title": "State to seek early vacation of HC stay on Cherukolpuzha-Ranni-Maniyar road project",
-  "publisher": "The Hindu",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdUMtcGp0MnRkanppOUIxRFo1MU9NcU12aDF4UUItdzk5TlBqOUtHMmxrVWNsMjVJaksxbnUtRkpDTGgtWDE5dzExcTNObGkwYnp1Z0ZwZmVjdllzNGxxM3JVVGx6akYwQTZqUkwyb3JpQlBaZXFKenJ0M2JhbmszbXNXTW1pTjFBbmZ2SzRCLVdDRnEwQnRWNnJJZUFIVnc5cVZSbV81aG9EQlRETk5sUkx4NVFoQlNVTXZmeEpPNnZLcWdCMU5ZWnE1QnVUSHZFRXdhbS1lZjU2WHVTYThvV19LRdIB6gFBVV95cUxOclNxWlljMmJwREtZODBES0R0Wnc3OTdDSm54NmdISGdQUXJ3S3FCTXcwWWtjXzllbDlHOUtsenRrcWVTU19EVGtCYjFYZl9SeEVLOUJYTlp0dUJ3UGhxNWRJOUpSNnFhNTJMSzhrdlVMekh2X2J1YzJsVklPdVNKTllxaV96ZjlSZWdHZXdzSm42ci1nRjJWRHBKN0ZHaVZvZm1fLUg1c1BqWVpqOHFhS0NJTHQxNDNDTG1GblJkV2ZXNjljZnI5LUlPT1pMdldEcmNiWlBmSnlCY0ZjY3BZMVZjZnJ6LWVuM1E?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T14:43:36Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "9c314b217ede",
-  "title": "Kerala Records ₹2,288 Crore in Cyber Fraud Losses Since 2022, Recovery Remains Low",
-  "publisher": "The 420.in",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12a2FxRzBfTWszc1gtZVo4ZWNyYl9JOGxuQVVUQWVZNFdsSTloWGh2dFAwb1F2aVlsOFlyOFNGSzU2TzdRSHVxbkZXRjdLNEViWXo4eG1yck40Si1ManFlZndjMUkxZjQ2elE?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T14:43:36Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 2288,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
  }
 ]
