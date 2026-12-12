@@ -1,5 +1,59 @@
 [
  {
+  "source": "idfc-zfm",
+  "bank": "IDFC FIRST",
+  "name": "Zero Forex Markup current account",
+  "url": "https://www.idfcfirst.bank.in/business-banking/current-account/zero-forex-markup-account/application",
+  "detected": "2026-12-12T10:39:03Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [],
+  "removed": [
+   "1% Forex"
+  ],
+  "fig_new": [],
+  "fig_old": [
+   "1%"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "idfc-trade",
+  "bank": "IDFC FIRST",
+  "name": "Trade and forex solutions",
+  "url": "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions",
+  "detected": "2026-12-12T10:39:00Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [],
+  "removed": [
+   "1% Forex"
+  ],
+  "fig_new": [],
+  "fig_old": [
+   "1%"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "idfc-compare",
+  "bank": "IDFC FIRST",
+  "name": "Business account compare card",
+  "url": "https://www.idfcfirst.bank.in/business-banking/Business-Account-Compare-Card",
+  "detected": "2026-12-12T10:38:56Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [],
+  "removed": [
+   "1% Forex"
+  ],
+  "fig_new": [],
+  "fig_old": [
+   "1%"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "axis-ca",
   "bank": "Axis",
   "name": "Current account variants",
