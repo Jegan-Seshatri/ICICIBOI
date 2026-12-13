@@ -1,5 +1,89 @@
 [
  {
+  "id": "88ff79252de1",
+  "title": "PepsiCo India Investment: Company to Invest Rs 5,700 Crore by 2030, Aims to Double Business in Five Years",
+  "publisher": "theopenpress.in",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDcxRGFfSWpiaFRydnVoUFhaOVpMQzI1UHJ4eVE0aTJ5a0wwYzVHTENibHk4c3VvR05IM1hNSlYybzlwemYwd1ZyRndsOW5QaVFLNzZwUjQ1aWFfelZjWVFlOTFWYmdYajY3MWp3OFJhUm9OWjkyd3JxMzdhMDRmUE5XTEpOVGdxdHFMeDJuSGJqdw?oc=5",
+  "published": "2026-12-13",
+  "collected": "2026-12-13T13:48:11Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 5700,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "dc9a09a40b63",
+  "title": "PepsiCo aims to double India business in 5 yrs, plans ₹5,700 cr investment",
+  "publisher": "Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT0lQdFMzOVp1YmxxcmdwTEQxQTVlMjZOOHJaNzY0OEpwd1Itc0lKY1ViUC1VT1ZBbFAyUGZvd085bExYNXVaTjNyX0ptNXU0aWFKa1NGbWl5RGFpaWtKbTNkWUQ4cmVGU0hLSjhMaHpzZE1CMXlET3Fza09LQ0tkYVZyUEM4cmZkSWVqNXByZThPMERoMVRBdGFQUlF5YzdUeGNIZEl5akctYmhwWklsMVBheXY1NjhZZU0zOTFSVmZFeC1mOEpWNnp2WUJCeXI2Z2djekFQWWTSAd4BQVVfeXFMUGI2YktnNFJJVmdsRmthdjFuTmlnVFZPVFVxalBZcTFGWXhFTzZ1NjFSVkdtTXZpMEZkYlNNLVFKbEZhZXdwb29PZmptMTdtaU5IbnNBcGNNU0Y0LS0tY21xbWtGcmdNY3FKYUNSNzBwZnhTS2pBVmtYUnNFRGxXcS1YTHo3VXZFdGpGRWRuRk5jMlY2R0NTNnJ1VjdaT1ZJVG1oX0pobWEzOTE0c3pmUnNBLTdNc0ZQMExTLVZLSDhZclktcWlPZzlkMXZTNmtIV2ZhYzZrU3QxVlZVYWt3?oc=5",
+  "published": "2026-12-13",
+  "collected": "2026-12-13T13:48:04Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 5700,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "c135d7711631",
+  "title": "11 companies sign MoUs for Rs 1,279 crore investments in Andhra's Kuppam, 16,000 jobs expected",
+  "publisher": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYmtHTUJwNTRtYl83X2dDallzTmJnYzFHVzg4RnNqdFo1bGJmWVp2ek44eGp1M29PLUpPNkhvV1NwV1FTY25OMkJ4bWlCT2E4LUNseThLLXRVcmo4MGk0ZjVwc0IzcENFQmoyQUJfT1h0alhmV2FfSGI5Q2xlaVdfelE4Ty1sSDE4UFQ3WVk5a2M0emx0dW4zTXNyb0NyeW1ZR01NSEV1c2pXZWZOdHR1S1ZtdXZ0OFIxMjFreXIxT2JVWUlCY3Z2ZlVRc3N6T2tQb3lqR3Z0QVBDM05ZRndMRGw5Y2F6cXdtWDF4YldqNVZUSWxLWGVwM9IB_gFBVV95cUxNMHNjNE9iRmNWQ0tuQkRZbnJvcHdHX0EwMlRCZEVndmdYeHZ4NFNscDl6OWVLYk9GV0lYa1NiWlVNb3NZc2N6NFZLRU5PWVQydEJ4dXNaampBbHN6SFMwSml3ck93RmJtb1NUVUVrUFBMWS1OcEJPbjFOTm5qbHRpYWIzWnQ3UXQxY1U2LVR5UHpMZS1mSkRQQlZiclRFTGJSQWxLX2tJb2E2U0dETzB2RDlqNDAzeXNfbnd3LUJWNk1ReC1IbFF0Ty1uc2JMSkhQZmZ3WWlUZ1lleDE0alRHOHRsQjdlMWRZSG1kd2Zac2R2NlRjTlphaEt3NnZPQQ?oc=5",
+  "published": "2026-12-13",
+  "collected": "2026-12-13T13:47:56Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 1279,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "87e8859d0f7c",
+  "title": "Eleven companies signed agreements with the Kuppam Area Development Authority to set up industrial units in Andhra Pradesh’s Kuppam region with a combined investment of Rs 1,279.09 crore, Chief Minister N. Chandrababu Naidu said. The proposed pro",
+  "publisher": "Instagram",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BbGtwMmhCR2FBbno1VFhKQVJNSUg1aTZzYnFxNnZKOWh3NEhxNG5NeHQ5aTVFLVdmUGdmTno5cXhtdW50TGFLb1BUZTYyWERpUWc?oc=5",
+  "published": "2026-12-13",
+  "collected": "2026-12-13T13:47:56Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 1279,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "1d19007e38a1",
   "title": "PepsiCo plans ₹5,700 crore investment in India by 2030",
   "publisher": "NewsBytes",
@@ -645,7 +729,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 0.6
+  "confidence": 0.6,
+  "also": [
+   "Metro Vaartha"
+  ]
  },
  {
   "id": "7ff049a4678f",
@@ -1556,6 +1643,29 @@
    "employees"
   ],
   "confidence": 0.5
+ },
+ {
+  "id": "31675ae275f6",
+  "title": "Chennai Port Invites Environmental Consultancy Bids for ₹17,700 Crore Outer Harbour Project",
+  "publisher": "News on Projects",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGNMWXg3RzMzVVhDOVhQTHd3N09jb1ZENWtrZ3AtbkNIVUVoZ3NGZ2hoSFNfeVN6Z1Y3akdFRjl0bkl5c2t5blZWenM5OGhHVlQ0VmdXVExjSU85a2tnbDQ0SXozQjBUQ3FuN1BoTV8wU215N09oTTBCWmFjdlhJVV9ySklwVFoxRTBzTEoxWkRDemNTeWQzbTdyNC1MU0NhcXREbEJvSHZ2a0xMdW1HdFFHYXRhekljTUFzU3ZxODFjd1VOQlE?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-13T13:48:04Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chennai",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 17700,
+  "usd": null,
+  "sector": "Ports and logistics",
+  "levers": [
+   "project",
+   "trade",
+   "vendors",
+   "msme"
+  ],
+  "confidence": 0.85
  },
  {
   "id": "c51d16089fa2",
@@ -7286,7 +7396,8 @@
    "ET EnergyWorld",
    "TradingView",
    "Energetica India Magazine",
-   "Machine Maker"
+   "Machine Maker",
+   "PropNewsTime"
   ]
  },
  {
@@ -13330,115 +13441,5 @@
    "employees"
   ],
   "confidence": 0.45
- },
- {
-  "id": "fe774dad6c67",
-  "title": "Kerala man receives Rs 7.26-crore Lamborghini Aventador SVJ as a gift from his two grandmothers, with one",
-  "publisher": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQUjYzNVVHTi1PaFl4STdDMnZzVUxoNDc2M3AycHRuam1IWEZoT0NpQnFQbE5PMnZaYkJlNTZXbTlpTkNNUTIzbW5ReEhIZDVZMGRXajRGT2ZMdnBTVnZ1enZpVzMzb2dQczhKUktEeDVCQ0VNMHpNZUU4ajlWQm1sU3ZnRGxnZVMwVzc4cUNObk5zUnV6eDZkVFkzSVQweEhETG9xb0Nsbm9kaDFfbkhUMVpXSk53ZHhyMVp2TXNjZlZVTlFZYVJYRWx5UDhqNURfaUJPRW9SWUZncTFoa0tYdjYzTDBFR2U5bWlEazlTMFlzaTloVDV0bWlRN2dzWS1CLVRPbWY3OEFQTl84UjkwN0tiampSRnJiSHNwU3FzX09ya3Uzc1RiZXg1MTA5Nk9ha1FLUWVxLThzSWpqMXMyeGtvTTgxZUVZSWRjX19ycFEtM0lBMUVmcHZWQnYyVG1hbHk1ZjZVMDbSAe4CQVVfeXFMTnlvOW9CYnFXWU5rbHhCM0I3bTQtamJzdW5fSWZwb0xJa0RibGpheGdUVzlzNFVGR1JZUnlHT2VQNXlTRE1PUlhZNWNMLWs3R2Q3enBnSTRzX04yMlBqUkJ2X3Rzeld2emNaaEEyaWFndHR5VFRSTXdtLXNFeWxyYzZvUkdIUlBCSTl4LUlEbURra3MtWFZxeFpNUlZCWU9YVlpKU096ZWhma1U5ZVZCNVpxSjZ0UDhUeW1jMjBoMmR5S0gwcUdtOUdBVnlWR2hIQTFJT3djLUozYV9wNGc4VkstV0JXWUNKU3VkNVR6MTk0SWRzR0Y3Rkk5N2E4Mnc1SlB0TTRyTmdlRUNLSFRuYkUwWFA4YW9UXzdLSFRjUm9oM2xhSl82bnJfektGWmxiMmx6NVJHam1seE9nMHBvNnZ6UzBtQXJKRGFLczNEMWlJUkFDekw1OFhlRzhCZk84dE9PNWFqblljUkJLY29B?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T07:48:36Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "c5329ff540df",
-  "title": "Aerospace, defence firms propose to invest Rs 2,464 cr in Karnataka",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkdEWnBKZUZhTG5ER2QzTXNzdVpfZm91cFRvSWtLbmNjZXVZY2tiTzVHZTd6OWJDNjVwTzR5dF90YlV1aW03VE50WFNqMThheEhQaWU5UXdLQVB0QWh3eG9XRVR4S1lQUTNPUTJMUHZNTFl3Yk1DVXdxZ0NRcURWUUdXNUVzYnMzMWdCVW1GNU05NXd5d2Z3Y2d0b00zSkYzNUZYRWxB?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T07:48:33Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 2464,
-  "usd": null,
-  "sector": "Aerospace and defence",
-  "levers": [
-   "project",
-   "trade",
-   "employees",
-   "vendors"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "992a3db341d6",
-  "title": "\"Traitor, sold out for 150 crore\": NSUI stages protest at BRS headquarters after party's support to Delimitation Bill",
-  "publisher": "https://www.indiagazette.com/",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb2tPS0ZUajEtTXlSNEJybHBXQzUyVno2b2xmQ1lzYnpHeEZiZkRWV1UxWngzZUpCaFVmOTBjaWlHX1dhVGNqNEFmSDRqazZaZHZrSlNpeVdWeVV0Y01TdzQwemNxbXVNdlJkN2RkTWVzN09sOEdQMnI1d09XMUh6dzhBOHpoTjY3bV96Z0kwS1dFd1N2TllnYUg1Y1BvRnM1Q0xDMkdfWGp0cHFSOURvZ1VUNDBLc0xHOFVGcnFwd0NXbkpLeHBWeWlTYV9IRTlYRlgtUFJhY3AyR01Ycjk0TGJOeS1RbkJwcVR3?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T07:48:26Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
- },
- {
-  "id": "489240788d78",
-  "title": "₹1,236 crore defence cluster to come up across 1,000 acres in Nellore district; Andhra Pradesh govt allot",
-  "publisher": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPcUxwcUlVXzc5cEpzZG5haWREWnczeEhRajZweDE2S3BzajdFbmJBYlk5SUZvU1hlaHcyaFctVGowdF8ySVNrenVmZWlYeWVHNGhFNktLZFFQU0FLanZ3dDFtTHZ1dm9CMlJaVkJXZ09mUzJ4U2pUYTZYMUhPOGgyVW9Qc0U0LVpUT3BMb0RjTmV5MjhUNGF1WkR6QjJUSERxSmtSUVFWVGl5a0lhdzZrQm1XNjZUN0w4UmF0WUdfLXF5NlplRzJ1QWNqTlVhM2c3Sm9TSnAxdmg2YWJvaUwtWVRZdm53Q0M2NmR5OG9wNC05aEk4TWJsN0VHV1BBdWhyZ3REeV9QMEZtR2NOd09jWFFoSW84TTl4V2NHdEZZX0RZaDJkdFp0OGZSYVhDeVU4N3fSAbcCQVVfeXFMUGpnYjVVTmt4OUtvYWMwbk1XanhtMGMzWFJIcElSZUktbS1aN0R2ODI5bGwxWHpSaV9qQVY3c1FHUi1NN3RGcHVYT2EyQ1hpdml1SHZlNV9OeVJJbUIyLU9ianZvSkE1Nzd3ZzBkMzBGcmFGT0xIcXd6QWJPRWVMU0xHODY2WTNWbFNRb25FUG8yZ2thRXh0Y0Y3TmFkTFNCR09sQ0F2Y01ZdC11SVMyMU5tc2U1eVZ4WjJwWkdlZ3UzX2paS3VXZEpjVlZkakp1R0hVS1lpVVFzazhFS3JzV3JHbWpwS2RTNllkT0ttR2dGRHpNUFB2S1ItZE9WSjZXZ3J1VFAtOWFPd3l6N0xlZlg0MXNYTXEta291djBWaGZFcW5CMjJCbS16UlJyTXdfM1dTQ0ZveEk?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T07:48:23Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Nellore",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 1236,
-  "usd": null,
-  "sector": "Aerospace and defence",
-  "levers": [
-   "project",
-   "trade",
-   "employees",
-   "vendors"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "cca200cc1ffa",
-  "title": "Karnataka Cabinet gives ‘in-principle’ approval for Rs 19,000-crore Tumakuru Metro days after Qatari...",
-  "publisher": "Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZk5Xa1JxUW5OQ1BIdnQ3dzZPMVR4UkpsV0hKblZCVW5NS1hKVUk0X0J6VE1JMnJ2Yk9fMzRfQUxORWNTaGNPRVR6SjJ5dkowYXExZURzQWhweFJEeV9hdnE5eGRUV1Z3STRNZ2FiMzVSdEpxYVI0NUMzaWh5REplVHpjVFlTVFZ6MlRNRW16dFhpQ1oyREV2UUVSWnlic0EwYkI4c0tRMEZtOGhuWDVKNkFsUWNHampHZ3hJcEdaRVFGNzZVMzl2SG1oYm1WUDJrQXF3SDh6T1FDTHc4Tnh3NkhYejhhMHpBSE9tR1JvT0NLNEtGNF9jS2V5T2U4SW_SAf8BQVVfeXFMTmZOV2tScVFuTkNQSHZ0N3c2TzFUeFJKbFdISm5WQlVuTUtYSlVJNF9CelRNSTJydmJPXzM0X0FMTkVjU2hjT0VUekoyeXZKMGFxMWVEc0FocHhSRHlfYXZxOXhkVFdWd0k0TWdhYjM1UnRKcWFSNDVDM2loeURKZVR6Y1RZU1RWejJUTUVtenRYaUNaMkRFdlFFUlp5YnNBMGJCOHNLUTBGbThoblg1SjZBbFFjR2pqR2d4SXBHWkVRRjc2VTM5dkhtaGJtVlAya0Fxd0g4ek9RQ0x3OE54dzZIWHo4YTB6QUhPbUdSb09DSzRLRjRfY0tleU9lOElv?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T02:42:42Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Tumakuru",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 0.8
  }
 ]

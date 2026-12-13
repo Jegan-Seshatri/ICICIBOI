@@ -1340,6 +1340,104 @@
   "source_tier": 1
  },
  {
+  "id": "5544d19f3b7d",
+  "feed": "Publications",
+  "title": "States: Madhya Pradesh, Maharashtra, Mizoram, Odisha",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24121",
+  "published": "2026-11-19",
+  "collected": "2026-12-13T13:48:14Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "7feb7589f116",
+  "feed": "Publications",
+  "title": "States: Himachal Pradesh, Jharkhand, Karnataka, Keralam",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24120",
+  "published": "2026-11-19",
+  "collected": "2026-12-13T13:48:14Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "e8e37bab1a15",
+  "feed": "Publications",
+  "title": "States: Chhattisgarh, Goa, Gujarat, Haryana",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24119",
+  "published": "2026-11-19",
+  "collected": "2026-12-13T13:48:14Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "2c1cfa976955",
+  "feed": "Publications",
+  "title": "States: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24118",
+  "published": "2026-11-19",
+  "collected": "2026-12-13T13:48:14Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "2db0cf86fc48",
+  "feed": "Publications",
+  "title": "States: West Bengal, All-India",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24117",
+  "published": "2026-11-19",
+  "collected": "2026-12-13T13:48:14Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "6b712aab6e26",
+  "feed": "Publications",
+  "title": "States: Telangana, Tripura, Uttar Pradesh, Uttarakhand",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24116",
+  "published": "2026-11-19",
+  "collected": "2026-12-13T13:48:14Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "416ae3915e4a",
+  "feed": "Publications",
+  "title": "States: Punjab, Rajasthan, Sikkim, Tamil Nadu",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24115",
+  "published": "2026-11-19",
+  "collected": "2026-12-13T13:48:14Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
   "id": "327a8f03b107",
   "feed": "Publications",
   "title": "States: West Bengal, All-India",
