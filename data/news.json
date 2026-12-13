@@ -1645,6 +1645,29 @@
   "confidence": 0.5
  },
  {
+  "id": "bcc0f4981571",
+  "title": "NTPC Invites Bids For 2.4 MW Solar PV Module Procurement For Telangana Project",
+  "publisher": "SolarQuarter",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYy1xTWZSNVBPLVVvTFB5akpsMnpiQktOVTktT1ZTQnhhUVh0S05LUnBfMGlhVmc1azVMbTI4WHpmZ3NxTDlWeFJLQThHN0JxWVhja2VkSlZGV1EyMXA1YndZUDN1XzJCdnltdjhHenB0UGhOOTJpZkRZRnVOa1llVVh0SXZMdWZ0YUFIOVVFWEJIMzFTdUtVdmVlMUNqSEFpZmY3UHBwMTJqTWRTd0tYRGZBLXNWZw?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-13T16:25:53Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.8
+ },
+ {
   "id": "31675ae275f6",
   "title": "Chennai Port Invites Environmental Consultancy Bids for ₹17,700 Crore Outer Harbour Project",
   "publisher": "News on Projects",
@@ -13418,27 +13441,6 @@
    "employees",
    "trade",
    "ancillary"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "b097a77bbabe",
-  "title": "Paradeep Phosphates' Phosphoric Acid expansion on track; Board approves AlF₃ plant",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMHF4d20xTElPclFZVEllNWxxNGVkMmxLbzhIS0ZHeFZvQUI1c0RkeTlBSnZxWWhZMXdiSnVJWWNvaW85cmxLOV9iOGZ4WnhTZkhRZjJ4cGIyemlUX2t1dUtxeDhnQUlqQzJZbTVwdVVZOThLY2cxb2tqU1U5aVNCTU50bUVmR2JrOHdENnRtS3RwdnBvcURzSms2MkpVTl94WmJJNmozZ1JmY1JpbzRiQXJINWtpX0R2?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T22:11:55Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
   ],
   "confidence": 0.45
  }
