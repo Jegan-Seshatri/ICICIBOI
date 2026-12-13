@@ -1,5 +1,26 @@
 [
  {
+  "id": "d70e256f7967",
+  "title": "TN to organise special sports competitions for transgender persons at Rs 2.50 crore",
+  "publisher": "The Hawk",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY0pFbEJGenV1VldfZE0tS29JczdhblhNaGREQmoya0doOF9KLXR3Uzl2aW5vRzlOSlVuUzM1ZlNUOXpwUzBqNUhxZXRnN1ozMkxSWWpabXpQcXBGbHVfcW1DcjdMSllfNkpiUlV3VXpnd1VSUUl3ejNRUWc4MGJVMEdsdXk2TGNqUzNtTm1NS2dod01XYnZLS1R2ZTVFWFR1NVdRYWgxZklybEdzWF9PRWNoVy1XZklnLTg3OG1yQ3BnRXhVTE1QX3B0V2NUQUVKREE?oc=5",
+  "published": "2026-12-13",
+  "collected": "2026-12-13T22:29:13Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 2,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "88ff79252de1",
   "title": "PepsiCo India Investment: Company to Invest Rs 5,700 Crore by 2030, Aims to Double Business in Five Years",
   "publisher": "theopenpress.in",
@@ -132,6 +153,29 @@
    "trade"
   ],
   "confidence": 0.8
+ },
+ {
+  "id": "9f7dcb9728b0",
+  "title": "Chemplast Sanmar Ltd to enter into PPA under Group Captive Power Plant Scheme",
+  "publisher": "EquityBulls",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlJzLVJQUDRiZzEyWUtBU01meTByWmdBanlGdUFQY28ya0x3M3g1M0s5eUMtSUxhMVdINlRrS0I2NzlsNl9RV0trSlpoX1JLYXNiSGh5T3phUVdBbjU0dXVwVkVhUkpWMC1hMjBqMlREN1pGWVNCUGM1RlVtYU9wT2JZSHQyREI2V0M4TUxHdlg?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-13T22:29:24Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.45
  },
  {
   "id": "c40960bc7a18",
@@ -1687,7 +1731,12 @@
    "project",
    "employees"
   ],
-  "confidence": 0.7
+  "confidence": 0.7,
+  "also": [
+   "Telangana Today",
+   "ANI News",
+   "Moneycontrol.com"
+  ]
  },
  {
   "id": "bcc0f4981571",
@@ -3663,7 +3712,8 @@
   ],
   "confidence": 0.7,
   "also": [
-   "NDTV"
+   "NDTV",
+   "شبكة تواصل الإخبارية"
   ]
  },
  {
@@ -7411,7 +7461,8 @@
   ],
   "confidence": 0.7,
   "also": [
-   "شبكة تواصل الإخبارية"
+   "شبكة تواصل الإخبارية",
+   "PropNewsTime"
   ]
  },
  {
@@ -13393,50 +13444,6 @@
   "stage": "announced",
   "stage_guessed": true,
   "inv": 5000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "28cd625481f6",
-  "title": "RJ Corp Enters Solar Mfg with 1,400-crore Investment",
-  "publisher": "TradingView",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT1NYcUF5a19IWVFuV0lMd2R4UTRnblVLUkdvUEpiMzBNUVprT3lMVUJtaWUzOWlva2pRcHhNSkJRS2JSYVJpTVRXUGFIWXlkdi1ZTTN2UEtEb2t4LVRaT0RqTFVfeXEwWUpFaE5RVWgyVnNmVnNUYXFuQXVqdzBEcFQ3bW0xZEllVE9McnVmenBlSmM3SFk5RDFNT2ktenkxQUtjbHY2MGphbjZVbWc?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-08T01:42:06Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "3401878f8f6b",
-  "title": "Macawber Beekay declared L1-bidder for ash handling package at Telangana STPP",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzAwZ2RsUW9hR3B1dnY5b1JPNG1IWHpDYXpSLU1IRmkyX3ppSkZLSzJWVEp6aGx6RER1Q3RMNkJJa1lpYnY0SDFzTUVRcGxwWDJWNXBSc2V2cVNCYXBsS0ZYZ094blhaT3FXaFA0NXpEN0gtQ0hWcGVmQjEyMGVfS3A3cENKM2VwSFliUTBHcE9PTE5oOGlxLTBMRzFmWi1oQjAwRGx2T0hXY09fSktvaHVQZEJnZw?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-06T13:24:15Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
   "usd": null,
   "sector": "Other",
   "levers": [
