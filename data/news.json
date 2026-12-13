@@ -39,7 +39,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "Mathrubhumi English"
+  ]
  },
  {
   "id": "c135d7711631",
@@ -129,6 +132,27 @@
    "trade"
   ],
   "confidence": 0.8
+ },
+ {
+  "id": "c40960bc7a18",
+  "title": "Hyderabad Police bust interstate cocaine racket, seize 225 grams worth Rs 1.13 crore; 3 arrested",
+  "publisher": "India's News.Net",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbVNwUUV2TFgyNE5pRzh6WlJMVEg5M19BNU9wMXNUUk9aNlF0cG9Sak1wWFJXd1EyM3MxaC05UlpSVmJkVGZmQnNGdlYxRzRBQVRUckRzNUh6cXdXNEx0ckJ1S0FwYjROMENBSGRVb2VXOXM3LUE0bTY4aHlJQ3Uxa1lnamZ4clo2SWNvTkVwMnJGY1dFZWlaNDhNWEV6VHBiZGVELTJXbkM0WFZCNkM5c1NSbFZmWWVPT0tiNDZISVZWOTAzNkdHSVpPYzFOTEJt?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-13T19:35:05Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
  },
  {
   "id": "fb028e43b03e",
@@ -1643,6 +1667,27 @@
    "employees"
   ],
   "confidence": 0.5
+ },
+ {
+  "id": "ae0425f3e3df",
+  "title": "Video : Telangana Global Summit 2026 Attracts Investment Proposals Worth Rs 9.7 Lakh Crore",
+  "publisher": "Telugu360",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNDA2c2xDcUJiQ0I4VlJmal9MdElpYnd1S0h2Qy1PV3dBZXJmWWZaWU5ZTHROcEtMRVBON1BkSzB5ZmNEdkk0Qm93V0ZXanhtdDFmR2lLVlJnXzBTTG1reGtfQ3pIZGE0NUZLRXJ6a2swNlBUVS05VzZJa04zVUFNZE9wM1Z2M0F4QnM5WTJjcldUdHZ4Z2tiTllQb1ZhakdGa0JDbDUwY2tobG45TlM3cjJ0TEZSZw?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-13T19:34:57Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 970000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
  },
  {
   "id": "bcc0f4981571",
@@ -5157,7 +5202,8 @@
   "also": [
    "BW Businessworld",
    "Urban Acres",
-   "GK Today"
+   "GK Today",
+   "PropNewsTime"
   ]
  },
  {
@@ -5180,6 +5226,27 @@
    "employees"
   ],
   "confidence": 0.3
+ },
+ {
+  "id": "2cc4d315c744",
+  "title": "Telangana attracts proposals worth ₹5.75 lakh crore in two days",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTVlxY0U1UVR0Yi10QWdXNUxSd1dQVzEtS0FTblVkOGFaSnFJV3YzR3lrbTZFMW1EckpDaHotOVdwbVFvT0RHZkkyeGV3MFJ4RlRyTlZ6RlU1ckQ3U3djRGppTTBQYVQ4Y0ctSEJpNTVlTnlscDRXYVhJRTVvbV9qejkyMzZveUd1c25mM3BvOHRvRDZYWjFvSDRXMVF5MHQwWXZSc3lsdDZjYXhCY2NpVkZEaHF4VUR0QTBabDZXa2dWWXRQS19XWlZEcm1JNlBtNFRWNkdsWWhTNnplSHUySV9ubkFtTTRTUG9zd0ttdktUOUJYcTJvbTR4dzZ6eVBTb0dRRUpXNFZGZ9IBkAJBVV95cUxOQnhtUHZTN29EODA3b1JSVWtMTDhsVzl2czU4TzBrMGYwYkZlNmZCb2E2X3hJcFNTcnlkRHgwVEFxV0ZlT2dfLTViN3BUdDhBaDRqVzdqVlMzSU5uOEwzV2pPYXdDWV9ER0JhR1dWMVNsY3JWR0VBM2ZoZk4tRE5TVF9IWWMzS0k1MUVuV1hLMkxTNmZjMVRDN25jOUZDNzY4Z1pyYjMzOTVjX195NThxQVdINEU5N3hPUldHZFRQVVlEd0hFbzIycFhmcmJNWWE1U1lKOW9PZnhZSE5YMGxLRm1MX3pwbmZGV1lUYzFvdlNKbi1aZThwbXZzS1RJR3JYS0dqRVlXM1VvbXJvX3pKTw?oc=5",
+  "published": "2026-12-08",
+  "collected": "2026-12-13T19:34:57Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 575000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
  },
  {
   "id": "3a5a9ebb00ba",
@@ -13377,71 +13444,5 @@
    "employees"
   ],
   "confidence": 0.5
- },
- {
-  "id": "12cb731aa1ff",
-  "title": "Dollex Industries plans sugar plant in Madhya Pradesh",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFRMVEVTeFY3V3dhSDZreHZGUVQyUmRTLTVKZ2xtUS1PVkd2MHlpbDBmbGhfcmJUME5kTG9GRHR5eVVTOVVpOG1xa1o1SnhjY2VLTkpqY05YV2hmYlRIcGEzN0g3b2JHeUhrRUZzOThWQURoS1ZSZVhCUXBJQkpycVhmMTBOOGhoUkVaQTJWZWkyQzdMWXc?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-05T19:16:35Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
- },
- {
-  "id": "329f0d8eace4",
-  "title": "Karnataka Cabinet approves BRAINZ project and AI University Act",
-  "publisher": "GK Today",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUNYS2x6QWhXdXRRNzk0ZFlkX1FCakVXck1KSkU3Z0wtdWFfeUhTMUJZZTFlemJtMURxZVFDSnpfclBvRHgtOFZKczVvY2U4ZlZ3SmNVRGJaOWphNi1pd1FQX3dyZTcyWkg5YVBaeUJjcGpVWVJvb1BCT0hfMElTX3N0QW5fTlluU3cxVW56T1g?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-05T07:38:20Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "92d7070312ca",
-  "title": "Saint-Gobain Commits €1 Billion to India Investments Over Five Years",
-  "publisher": "Autocar Professional",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlpqLTZ6dG5OUkxQelE5NnpFNzVMNWpzdEpPeWF6UWhrUVFYcEZ6MDBqVXRWODZRWjFLX2U3QWFoXy05bDJ0bFFqSmp5d0p4aFBaQi1wT0hWR0xHRGhVMGNDR3ktaDlncXJMLVFpZVY5THF4U054ZnA1QnhqTXJaa09FTGhGOXEtVzNUZnpVSDd5Z05QU3UzUXJoUkdXejVqaW9tY2ZTZ1pmUkJ3eUM0dtIBsAFBVV95cUxNdlpqLTZ6dG5OUkxQelE5NnpFNzVMNWpzdEpPeWF6UWhrUVFYcEZ6MDBqVXRWODZRWjFLX2U3QWFoXy05bDJ0bFFqSmp5d0p4aFBaQi1wT0hWR0xHRGhVMGNDR3ktaDlncXJMLVFpZVY5THF4U054ZnA1QnhqTXJaa09FTGhGOXEtVzNUZnpVSDd5Z05QU3UzUXJoUkdXejVqaW9tY2ZTZ1pmUkJ3eUM0dg?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T22:12:06Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Automobiles and components",
-  "levers": [
-   "project",
-   "vendors",
-   "employees",
-   "trade",
-   "ancillary"
-  ],
-  "confidence": 0.45
  }
 ]
