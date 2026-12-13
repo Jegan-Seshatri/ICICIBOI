@@ -1395,7 +1395,10 @@
    "trade",
    "employees"
   ],
-  "confidence": 0.8
+  "confidence": 0.8,
+  "also": [
+   "GK Today"
+  ]
  },
  {
   "id": "245eac80e2e0",
@@ -5317,7 +5320,8 @@
   "confidence": 0.7,
   "also": [
    "Telangana Today",
-   "www.biltraxmedia.com"
+   "www.biltraxmedia.com",
+   "ETV Bharat"
   ]
  },
  {
