@@ -1,5 +1,47 @@
 [
  {
+  "id": "fb028e43b03e",
+  "title": "Vikran Engineering appeals against ₹2,89,21,175 demand order from Tamil Nadu GST authority",
+  "publisher": "Business Upturn",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTG5KSWplNVBQMHJHbEktallRWkxtUDRhUWRrdXVVQ216U0djTHk4WFNZNmFwUU5YWUl1ekE1LTljM1k3SHBkY0Vfd01kRzNwM2NzcHo4VVNyRmhWUTV1TzJzMzIxOTQ4VDBmT1E5dmFXdUdadnVkbWVyY3pCRTJ4d3RaNERDRC1IMDNVYk1VbEFMNi1rLXpmTXlPUVMyZzVfS2p4U2dRb0t0eW1nTG9lOWZTYm54dHVTUDFzRlNGMTJXYjBuTHRF?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-13T02:06:03Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "8ffce4a6b29d",
+  "title": "Assam CM courts Japanese investments at Tokyo roundtable with 120 business leaders",
+  "publisher": "The Assam Tribune",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMHhRcEx3Q29nZkEwcmFmUlItT1pYUVh0LWRoeWRXakdZMHcxUDJSOUM2Q2laUHp1YzFZOVpFVldJNVdGQzZnTUpUaVJHdzA0WDQ5Z01xUm96WnF3R3pPNEZQTDFfeWRKbDZRLWlNcG05SXVwVzVDUGVPQWh1eG9UVWVjX1c3S1hGaXVDblVnWkJiMlgwRExldG9YdWRtNExBaXdnMHhvZGxscVZBamZLaDJmR2pJV0hoVDlQUjRTakd1Z9IBxwFBVV95cUxPblYzZFY3V0RnQjB0c2xENkZuakpFc3hJdkFFaU9nOERha19Fd2hYM2RNWjI2ZWlPUy1ISzNGWFhwUFJmU18yWW1uN0ozZXJGOGZvVUdDczRUT1hPQzJOYkh4MlRXS1VZN2pVWlFNMUlzdW5KRFltbzNzVUFjU3dBS3B2MWx2M0RsX3lWR0JERWlZUXZKMHhkdHRQbHdhT3FkVC15N21RX20wN1I3X3JYcWhydGdCcUczOXNpaVV5dXR3UEtzbVI4?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-13T02:05:56Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.3
+ },
+ {
   "id": "9836d4ca655e",
   "title": "Special operation, SITs to crack down on investment fraud",
   "publisher": "Kerala Kaumudi",
@@ -1419,6 +1461,30 @@
    "employees"
   ],
   "confidence": 0.5
+ },
+ {
+  "id": "c51d16089fa2",
+  "title": "Megha Engineering to Invest Rs 10,000 Crore in Hyderabad EV Hub, Project to Generate 10,000+ Jobs",
+  "publisher": "ProjectsMonitor",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOGdnb25fajNqX3NzNVJVNjlCelZXbXo0OG5MQUJmU2lCckZvbnBiVk1td3pGWkJvVmlCd2ZsUVlvbmFIUEpJME9mcnFWSm02c01hZ2xNdVp6bmsyYks3cHNPZ0VxeWgwU3NsOXR5ZldjMFpUekxHem54SE5vYzhkQXRIZHh1aVVQckdZSlZqQ3FCZ3pQTFdMbm9BbXpSSzBMeEVseC02QXpwWHdhVUxZeFJfc3RrOURVc0JhSkZTM2UwaVJVRUwtakJmaTZnWG5qRHlr?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-13T02:05:45Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 10000,
+  "usd": null,
+  "sector": "Automobiles and components",
+  "levers": [
+   "project",
+   "vendors",
+   "employees",
+   "trade",
+   "ancillary"
+  ],
+  "confidence": 1.0
  },
  {
   "id": "96e22e5f047d",
@@ -3175,6 +3241,27 @@
   "confidence": 0.7
  },
  {
+  "id": "f4b3250ba414",
+  "title": "Telangana Summit Bags ₹9.7 Lakh Cr Investments, 3 Lakh Jobs: Revanth",
+  "publisher": "Deccan Chronicle",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUlSZUFabjAyM0RtWEpmVTV4LWVrMk5CRERHalN4VkpIQW9tZzBOa1hVNDRrd2s3SnVKcjZJLUJsaXBiVVVOTkotZExNcHFvQ1dUNDNKeGZxeUpKc3hRRDVRSnI1QmdLUXl0ckthQmRFT3luWGlJYV9pTm1SSkVOa1dyRnp0blpfS29wMlVEcFRkbi1PZ2hVUTBFZVZYOF8wbXQxYWl0RTR2YXJSdDBWc0ZKYkM1UmtnT05jaXZSZXUwdlBISjVxTUtlR2pTSXpRN2RnRdIB2gFBVV95cUxOZU1LdkhvcGR3UnMxcVlqM2xFeFFuc3lfNXlTRmg0cnBNX0c0cUo0Qk43bFNFQ0RtSFluS2F5dEptSkwyUFhiSFF0VmkxU2g1X3l3cm00YkkyZ2d4UU9LQl9DYzFvWW1sdXBUWkFfUGVfRkVHRjVaODJINnBPTVIyZXBJZlJxOWR2U2lyaXd0MG5ZUDYzSkstRDBUQWx0TzRJZnR4RlFyRklkSHFoYnJFN1k5WlFyek04VkJKSVhHOUFXTzlsTTNSMnNlVVBQUUNaNmdFaHVycHdOQQ?oc=5",
+  "published": "2026-12-09",
+  "collected": "2026-12-13T02:05:45Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "23cd36fc198f",
   "title": "Telangana summit: Rs 5.75 lakh cr investment, 1.31 lakh jobs on offer",
   "publisher": "The Siasat Daily",
@@ -3520,7 +3607,8 @@
    "Press Trust of India",
    "The Tribune",
    "NewsX",
-   "Lokmat Times"
+   "Lokmat Times",
+   "Outlook Business"
   ]
  },
  {
@@ -13338,89 +13426,5 @@
    "employees"
   ],
   "confidence": 0.5
- },
- {
-  "id": "452c075e42f6",
-  "title": "PM Modi launches development projects worth Rs 11,000 crore in Kerala’s Kochi to boost infrastructure and industry",
-  "publisher": "DD News",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT2dKNFJGY2pzeUNZMmF1VzZ1b25MbENIWjAzTUk4UVlIZjJ3ek1nNFN4cjJvcGc2cmN4elVyd2hNNDZzZGNJb0IxeWd4QXpXdldMajdPSFN5b0JNTmdrRHNjMmN5aFdlbHZwTy1xVTFMQWRMMFRLQl9nUXFKTllUWHlGTmYxdHJ1Ql9pREVKcWNPVkFJOUhMZEpRMm5TSGtUd1JjWW04a3V1LUFZV01VNWtxdXZVVDBIb192amhvUld2SER4Z0dURmItbE9ZcmRvQl9NZw?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T20:20:20Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Ernakulam",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 11000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "47bef12a0636",
-  "title": "MSME Technology Centre inaugurated in Bengaluru with Rs 156 crore investment",
-  "publisher": "DD News",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2NIN0FiLU1vc3RsXy1DRzRkLTN5NGc1MGJMQ1JkRjFZb0g1SXFDampGMHpURWl6bkszaXlNekFZcnFlSjdMWk1KQ1FHQUx5enFwOU4tZWRkZmhVTHlvLUJuZ1c1b1doX2I2MWl1VWNNdXh1cWdCWmNRb3RNUXh2UnZHZlhJYjAza2o5dlUwX3ozdWxabGtRb3BTZnB4SjJyTnlLTg?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T20:20:17Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Bengaluru",
-  "stage": "operational",
-  "stage_guessed": false,
-  "inv": 156,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "bed7de21df6c",
-  "title": "HyVision keen to expand Doddaballapura plant, says Karnataka minister",
-  "publisher": "PropNewsTime",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVJIWXJDdjlWVS1SaHNkOWw2VWZQaGpiMkxiX1F0cml3Nm5QbjVyelA4UXpPbkVJZi10TWZUYjc5SEZfV3ROd2daQ2xDWUJRa0JHT3NybHdPd0U4VEFWZDVJazRBVmVzTm51UG1rNFNPVkZnN3MwdkRxN1NhZFlXcWpYclNhenN2eUNzbjI4VTlEV24zZFZZNXhFTDBveFp0NGtfc1M1Mnk4Nkc0MFlxQlFIZXJGTXh5NU01WQ?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T20:20:17Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "1110337a8fe1",
-  "title": "PM Modi To Visit Karnataka, Gujarat; Unveil Projects Worth Over Rs 15,600 Crore In Bengaluru",
-  "publisher": "DD News",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnRHcEN1U0JYZ3YzdzdKYVlFV1laUmRtTWpPdmNZNXVIeFJ4Q0t3QzNaVzBaUXNvU0pqcmozZk9NRFVJeW85akZvbEh2azM3YW9UdHpKdDQtSmFhNUhwandjRC1TeWRISEJjeXM1YWpuZG1fcEZsQjl1blV6U2JBb1VOVGJrWmtweGFnUlduS2tsOE9OM0lnUE40WDhTS19CN3pJbHFtOE9JV05BTFl1T011eEZwNlFSTUNBZFRB?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-03T17:24:24Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Bengaluru",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 15600,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
  }
 ]
