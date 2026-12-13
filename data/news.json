@@ -1,5 +1,52 @@
 [
  {
+  "id": "1d19007e38a1",
+  "title": "PepsiCo plans ₹5,700 crore investment in India by 2030",
+  "publisher": "NewsBytes",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcklsZDd5eE9qNTZTUVlWbkMzemNRS3lGWWNTbGxmaF9DMWpRMEltZ3BCOEl4WEs1b2FUeU0wdWNSa3Fnc3diaHQwcXVkMEpna3VPbXJaTWxNdFA1UFlJYk9jdnVmME5WOVVTb1JfS0JzYTdHWEQzMEhoZ0wtclktNzBBSUVqUThiaktMQVladHYwRmZ0RF9RT2t4RTFtaGk1N1ZMRA?oc=5",
+  "published": "2026-12-13",
+  "collected": "2026-12-13T08:23:33Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 5700,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5,
+  "also": [
+   "Mathrubhumi English"
+  ]
+ },
+ {
+  "id": "28f34d7b0118",
+  "title": "MEIL Group signs investment agreements with Telangana across energy, mobility",
+  "publisher": "PropNewsTime",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONUNrTUZ0S1RENE9fVzJaTzNabGtOLWxLYnRPdlhOdU5ua3BXM3dFazdKWnR1ZVhXWFBPYWY5OEpvN3JYLVo2cU5BZjJQcjgtNkJvSFpvdThHY1dTbTlLdzRaamd0bndUTUYzOFhmMjlncy1MWUNxb2UxZjlkejE3MmRacjlKV2xZS19NRHBBdEJqd2p1WXFkRldMeUVueUpab0RJZXU4bkh3eDR3czBLcnFWdGl3cm9wRl8xUTR4aVZsUWhuM0NV?oc=5",
+  "published": "2026-12-13",
+  "collected": "2026-12-13T08:23:29Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.8
+ },
+ {
   "id": "fb028e43b03e",
   "title": "Vikran Engineering appeals against ₹2,89,21,175 demand order from Tamil Nadu GST authority",
   "publisher": "Business Upturn",
@@ -331,7 +378,8 @@
   "confidence": 0.8,
   "also": [
    "Dailyhunt",
-   "ANI News"
+   "ANI News",
+   "Lokmat Times"
   ]
  },
  {
@@ -598,6 +646,50 @@
    "trade"
   ],
   "confidence": 0.6
+ },
+ {
+  "id": "7ff049a4678f",
+  "title": "Tanfac Industries gets NSE approval for listing of 2.16 crore shares",
+  "publisher": "scanx.trade",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVHFtcFh6Z2J1WFF4eHh2WXR5UEo5OGhqV0FLR0lCRVZONDVwdmg5UzcwYk41TEpnOXkzSjRjY1FzblJNOFRrTmZaTW54YllDTmpfTGQ4VG52T3ZCZDRzSnJ2QTNuc3IycDc4c1o1RDE1MEZqTnFCUmhZQmlDb1hJSEF1cGpvYUhubG8zWktWTllzbzN6SlUyM3pGRFJfQWZnS1hBc0lPNUtydy12Z1h1QjlMMkktUFFldXc?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-13T08:23:33Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.45
+ },
+ {
+  "id": "ac43bcb65ca8",
+  "title": "Rs 200 crore defence project fraud: How a fake US diplomat duped investors across India",
+  "publisher": "شبكة تواصل الإخبارية",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HelF6a0ozSERGQkpxa3hLMmI1SlZYaTBmdmxzOGdjZmRpSm9ZVzR5bWlDY3dkeFVfVm52TlFLRE91QU9Da0N3WmlZN2NaRXJUM0s0?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-13T08:23:33Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 200,
+  "usd": null,
+  "sector": "Aerospace and defence",
+  "levers": [
+   "project",
+   "trade",
+   "employees",
+   "vendors"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "f2675a3c58fb",
@@ -4133,7 +4225,8 @@
   ],
   "confidence": 0.65,
   "also": [
-   "Udayavani"
+   "Udayavani",
+   "EdexLive"
   ]
  },
  {
@@ -10141,7 +10234,8 @@
   "also": [
    "Sarkaritel.com",
    "The Indian EYE",
-   "Ommcom News"
+   "Ommcom News",
+   "Social News XYZ"
   ]
  },
  {
@@ -13346,89 +13440,5 @@
    "vendors"
   ],
   "confidence": 0.8
- },
- {
-  "id": "2872a79a4b09",
-  "title": "R-Power achieves closure for Phase II Rosa plant",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ29ZZVhxbmVEQVVkQjFXb2ZzeU5kSnB6b1Qtcm16azRQNXctN0NIaC1hVDU3c2tLWkJGS3drVzVENUl1d0d4YlZxbnpfZXhDQWpEOFNRZ0FvMHJoQ0pMRjdBeGZjall0dURuRGpLeUVsbWtaXzdUM3AxNzMxNE1heXpyTzJMUW9oenUtajl1WQ?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T02:42:42Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
- },
- {
-  "id": "e865460c0246",
-  "title": "IOCL gets approval from Haryana govt",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NZHlKazVhaGhLeURmT1ZSMDl1a2hwenl0NTVLRWlZUEtOTHJCTExEa0htMXZJQzVLZ3pfSEVzTUpxLU9uLWpPYjJDV3pDSS01TUhxekFsSkNuS210YXdzTnNOVVZaYkticEhmLXlfaXh3NGp0X1p1Y0tPRjhTSEk?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T02:42:42Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "3d3f8f87b80d",
-  "title": "Karnataka Cabinet approves Rs 997.5-crore Bengaluru Robotics and AI Innovation Zone",
-  "publisher": "News Karnataka",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX0I5OEx6SkUwUm5TRldpejlfVjVyS0JJU05tVlJnM3gtaURiNTdlc1ctTS1qSFRqTnRKeERrLW1MTC1NeXA2Nm9TeHBNRnZaODdfd3BkYU9KSlgtVnpScjZLeUNIR2phclNtQTlJVkVSN0NTQXZoNlVVRXlwLWxzeEp5c0dVVlI2QWU2QmNZajBnTTZieFF6TF96UXppRkZhX3BoeE5rZ1R5Z3NIN21Oc0NOTGRoVm40ckVUZklKQVBPNTlqZ0xfcQ?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T02:42:42Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Bengaluru",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "305114dbf3db",
-  "title": "NCL to undertake Rs.213 crore expansion",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjdScVVYeF85b2FNNjY3RVE2VUNFaTdDYkZlRFhLY2l2a29leE9iUlFSMXVZT0xIMmJ4clQ0cTQ2eWRYcUxhb1NqZERaNHluM1FGUGdnOGVUd0ppS1JxaXh6Rmx1aTZFcHdiLWp0ZlpnMEVJSm9Sak1taTctM2otbEdR?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-04T02:42:32Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 213,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
  }
 ]
