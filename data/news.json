@@ -803,6 +803,27 @@
   ]
  },
  {
+  "id": "dd3ca54387b2",
+  "title": "Tamil Nadu overhauls project clearances, introduces 21-day deadline for approvals",
+  "publisher": "Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRThNODY4cEI1aG1OMVdTc1NSY3Jsb0tpY2xtajRSR3JUejF2bExoZnYxeFRpZ09jSFFmeXdUakJPTnp2X3pPbkhERDVaQmJPS1RVdzFLM3hGQlo4TFpPOW96MF9QTVVGdVRWRUpyNUNIZUJqc3VTR0tBcGNuRmFDdU85U3lFR2xkOUF6TE1vdTlId2pFNGs2cm5HTVYwRHZMenRldG5jSklWWmMtS2hOeXZtekU1LXpDTUNCQXVLbndBb25vRWtiNWVDZGU3RDTSAdQBQVVfeXFMTzZDNm54OXVUZEJZSmF5Z2xOTTRHRDRCemlLRnpHVlhmVW9vZEtPWlBBczlYY3dtd1B2THloQ3hyUGRKTDU1ZFRteG5feTdVVkt0Qmx1UWh2X1hybW1LdUxpSmRUVXVyVzNXME5BY2w2aVhLMGprZUdXbEM2dmhuOFNkZ0J0Y1NEMHJKWlRxTGRaSmVfRVBncUpibVpjN19FVWQwMUJzWFMxSV9BQjBCcTYyQjFmNWp6eHpkaWhUeG5sWkk1eXgzdmVaSEpxczZxaHM4Nlo?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-14T02:07:20Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "7ff049a4678f",
   "title": "Tanfac Industries gets NSE approval for listing of 2.16 crore shares",
   "publisher": "scanx.trade",
@@ -13430,26 +13451,5 @@
    "vendors"
   ],
   "confidence": 0.65
- },
- {
-  "id": "41ec667f81fa",
-  "title": "Hines and Conscient launch Rs 5,000crore residential project in Gurugram",
-  "publisher": "ProjectsMonitor",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHAzM18yWWZvX0EwQTgyQUFEeExCWVRub3M3Q3haRTJHUE9VZ0JQQ0UtVGctWG5HbWtvZ0lRa1dqbFRIZV9MZ2JTWmVLNjh0cUxxZ1RNRzdBQTR0UzZhOGZCUkJRZDNYTnFtVVJwNmVyX1JhdGt4aDRFSzQ4RjN2V3o3T0dpbml4cVlrRGhDVWJFWlBPcEM1SHhQa1NDZWI5QmZoWmtvRHVud2tMTnJMdzgxcVhfQQ?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-08T10:28:15Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 5000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
  }
 ]
