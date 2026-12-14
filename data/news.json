@@ -1,5 +1,49 @@
 [
  {
+  "id": "47bef12a0636",
+  "title": "MSME Technology Centre inaugurated in Bengaluru with Rs 156 crore investment",
+  "publisher": "DD News",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2NIN0FiLU1vc3RsXy1DRzRkLTN5NGc1MGJMQ1JkRjFZb0g1SXFDampGMHpURWl6bkszaXlNekFZcnFlSjdMWk1KQ1FHQUx5enFwOU4tZWRkZmhVTHlvLUJuZ1c1b1doX2I2MWl1VWNNdXh1cWdCWmNRb3RNUXh2UnZHZlhJYjAza2o5dlUwX3ozdWxabGtRb3BTZnB4SjJyTnlLTg?oc=5",
+  "published": "2026-12-14",
+  "collected": "2026-12-14T22:34:38Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Bengaluru",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": 156,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "20acbac43e5c",
+  "title": "Andhra Pradesh Eyes Global Maritime Hub Status with Major Push for Ports and Shipbuilding",
+  "publisher": "Press Information Bureau",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TOTN4OTE0ZEVuVHBoNmVhQmpjT0k4SmxaV2xPXzRoeXNPeEQxaFNjSXFJSWY1dU5YRTJhd2ZjSGFEYUpCVWZfeE5zN0N1cDNpbUZ2UXkyM180eTVGS1E2LWJwQmlxWWN3aGtUQTNSRXlTc0hqaldWYkRyTQ?oc=5",
+  "published": "2026-12-14",
+  "collected": "2026-12-14T22:34:27Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Ports and logistics",
+  "levers": [
+   "project",
+   "trade",
+   "vendors",
+   "msme"
+  ],
+  "confidence": 0.8
+ },
+ {
   "id": "0b7a71c0bd66",
   "title": "“₹350 Crore Extra Burden”: BJP Alleges Irregularities in Bengaluru’s Garbage Tenders",
   "publisher": "The Bengaluru Live",
@@ -690,7 +734,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "Kotak Neo"
+  ]
  },
  {
   "id": "dc9a09a40b63",
@@ -808,6 +855,28 @@
    "trade"
   ],
   "confidence": 0.8
+ },
+ {
+  "id": "a61b515a4887",
+  "title": "Hyderabad To Get Rs 2,700 Crore Research University And Super-Specialty Hospital As Telangana Inks MoU",
+  "publisher": "Swarajya",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcUVJZXM2Tkc1dndHb1lReTZUZEpyODI4WEozeXN0YVM5aU1wOEFNTnJxSTBUVnVhWXJzQ1B2T19IOGhNaTJCd2NMZ2UwN1o5QnV1S1B3Yk9MdUJhVWU2WEQ0NDdFb09JdGMyV2tLaDMyVkhxRFJfWEZyUHF3X1VaTlVialI2TzdvcXVRT3dWbG5EbUxJaWxsQ2twUUd5NnExdENOcWVMb1psb3U5a3NIeHhWOVNhVmNqYUNQU3BfZUZpbTh0TWdTcTFwOURTdTJucFHSAeIBQVVfeXFMTWZjcmVES1ZQVUYxNGtseURKYWRpUU0xNm40dmE3V29PZkVIRkEwemcwMERDY29iRHo2NmVJc2d5cGVmUFR4OHFHenZtaUpkbUtUM2FMVkhjMm9zYVZTbzFEbG1sTDdidGV4TVZ0UmQ5RXVtUXlCeW4yTU5fT0NKWE44RF9laDJPYXl3ZG14cDlwTXVKS09ycGRGWjV6aTNXRW9ZazZ6am13MXBPR1JnaV84c2prdUQtQVA2LUQxMjhRXzBYcWo0VXlGZ2RoSmNLVUx4bWEtYjN4MzBObS1zMGhsdw?oc=5",
+  "published": "2026-12-12",
+  "collected": "2026-12-14T22:34:31Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 2700,
+  "usd": null,
+  "sector": "Healthcare",
+  "levers": [
+   "employees",
+   "vendors",
+   "project"
+  ],
+  "confidence": 1.0
  },
  {
   "id": "e629a4fa2d7c",
@@ -2553,7 +2622,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 1.0
+  "confidence": 1.0,
+  "also": [
+   "Indian Masterminds"
+  ]
  },
  {
   "id": "4c4c7cbaf3a9",
@@ -4540,6 +4612,27 @@
   "confidence": 0.7
  },
  {
+  "id": "b543e8bbf8f0",
+  "title": "MEIL to invest Rs 10,000 crore in electric mobility hub in Hyderabad",
+  "publisher": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSENKNnFlZEZzcjRWaDVKb0ZSS09OdllhbzNzdXQxR1MxZ1VuX01vRFFGNFNPYkJMbGFTWkx5a09CREZxV0RFeDdzNWxZWHU1TTZsYUFUV21Ja18wc3NJN3lQQTl0TS1WV2NWalkyd1NSb0d6TjhXUGttekdRbVlkQnd1T0J4M1EwYzh2dkNseVdvZHZaVlN5SXV4eElMdlF6dGJBT3NqRjV3dFMzNUktMTg3aUNBekNVc2dHUXdjNGZhdVFDdi1sdEhMbWxPRF9xQmV3WEhtUWV1TV9GWDV6WnFwdHZ3Q3UwZ29sMkU3U0FBMHfSAfgBQVVfeXFMTWF4NktPY1BwNkZpaHhUQlhyZ3VzQ3VQbDVZMk5kazVILWRUdkpFamMzb3dxbWhtN0J6MnU0TEZ3T0dZLWh1V3VFREJvRDZ6YmI2dXN1N0JBanRWYVFzNFR6dmp4dFdCNGlXVE9fNzByS19sUEVzVGFHQmtoUjZQVUs2T3IwNmNuMVN2c3FoQzlTMUYyYW14bEcwY0RvaHh2MlVKUDE5Qkg4aVczbnItaDExektiTXFtZXNuQ3BXdExrZzBBMGtHTnBwSHBLMkdSQS1FZS00Ull3T2stZXhMU09sVEZBQ05QM3ZxM0ZZeWZ5bkFFOTlqNVE?oc=5",
+  "published": "2026-12-09",
+  "collected": "2026-12-14T22:34:31Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 10000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "501fb86c4ec1",
   "title": "Hyundai Motor Breaks Ground For Rs 8,500 Crore Global R&D Centre In Telangana",
   "publisher": "NDTV Profit",
@@ -4973,7 +5066,8 @@
    "The Tribune",
    "NewsX",
    "Lokmat Times",
-   "Outlook Business"
+   "Outlook Business",
+   "Telangana Today"
   ]
  },
  {
@@ -13373,94 +13467,6 @@
   "confidence": 0.65,
   "also": [
    "Energetica India Magazine"
-  ]
- },
- {
-  "id": "425d9cb4a84e",
-  "title": "IAI–DCX radar plant in Tamil Nadu set for 2027 production",
-  "publisher": "urbanacres.in",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zYUR0Z1RUalVJTllwM19adndoOWEyV195NnpsSWxJcTBDQmxBSUdCR2Y5T283OHVTY1YtX0NPNXVwMjJKWWdUdHcyeTg5RDg3MHJtd2QzcVZWazUyTERpaElFMTEzUm1vWm4zSFVBcEtDcC1UT3lDUzJ3?oc=5",
-  "published": "2026-12-05",
-  "collected": "2026-12-05T13:28:35Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "512412207ae7",
-  "title": "Telangana tourism sector looking up with increase in investment proposals, budgetary allocations",
-  "publisher": "The Hindu",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPT2JRZFEyNWxlamJEZGFrdWpPZHB5T2w3RVk5YzlXWWxJRnkxZ1N6MzVMV1ZtTGNKeXhnSjFXczVsTDF0MUJET2dETlhqRUx1U0NrQ0trYlVZaDNWdG5lNEk4MmNBR3B6NHR2LTlwcGoxQi1DR2ZlZEhudkxFakdWWXRFSkVPSHJYb0xLa1dqYUl4SEk4MnVscExtQVJielFhdEhTSm1xRVBsYXJtX3A4VVRtMl9JdjNHQjJIVUp6MXNJNUhYYnBZQjE4RjA1aDRhaVlIVlBMcTZ2aXlxMkRZZHhobU80dFBRTjdZZEE5LTMxbHdqc0pF0gH-AUFVX3lxTE54V1V1UHJQdExvU0g0VWR5LTBvUG1hZE45RVFvVGloVWlNRGt6ZXJDaF9lN1hFMS1pNkpvbnFzbFFTbHRQLWJ0U2xLWUI5RVRWdTVjMUVTTjJVd1dOYkJJcTJqc1NPLVJjMWpMZnFKZExPdmxlSU9KUmMzT1FvMzhkNU5iSXlkOXBidVdRLVhtSkprZWNQeGlzTE96THBPRjlocmc0anlEc2pjRTZYNVV0bERFWUN1YzhYVjNTd1VPVElFZV85R3YwRy1abUwwNENmUUxJTnBUZXgtam5iN1d5UklEaFNNZGVzdm1DZzFvbTRraVdsWkp3WUg3WjZB?oc=5",
-  "published": "2026-12-05",
-  "collected": "2026-12-05T13:28:32Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Hospitality and tourism",
-  "levers": [
-   "msme",
-   "employees",
-   "project"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "7dd0bb26ecd4",
-  "title": "Rs 750 crore Neyyar project, new treatment plants planned",
-  "publisher": "The New Indian Express",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHRodGx0WC1kRl90NU5pam5DX2tQUE13dHRiQmJ0MU9tbXBWb2ZZUWNneXNFT0I5QkpKNk5GMlk2cXJCRVpubEd1OHRMQ3dWUklQVUh1ZUlWX2o4R0FaajZ6YUNiSEpYSXBQSW5TeGZOS3RSX2xMM1otVUM2TkR1VjZOeFk4RC1UM3Bwb2l2clJ4WG1uZ3JhQUpPTnZ5bkpIakxnM2pxenY1WF9KMFlKNEVNYWc4OVpVRGFnRlNiX3RCeEFXRXfSAdMBQVVfeXFMTnVGdVNrM0w5Y093eEVfVnhuU214VW1URzBUTjFfSnhXaFNveWFaMTdRcFliUFlwcHdoYWI5MlNOWVo0V25FYWRfNWtrV21mY1B6ZGFFclg3RGRoYUtsLWxyOXEzOEsxUmlkeVQ1ZjlpMWNFSFpndHBaQWFWVGlxX1F1MHRad0NfSloyTnJsZld4TEF4akt6RXYyUmhvcVJBcWVxQVpSS3d3UFhqMWEwaGJIejIyZjc0OVBYRVBaMGhsQzRxRFVrVWpKQW5rd0pTTjZvaw?oc=5",
-  "published": "2026-12-05",
-  "collected": "2026-12-05T07:38:23Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 750,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "90db44cf6564",
-  "title": "FSSAI finds expired flavouring ingredients at Campa bottling plant in Karnataka; firm responds",
-  "publisher": "ET Manufacturing",
-  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeGM3TE1ITEJoRW8xdDFUWEY4bzhTTG1sYnp1QXZSZFpQTlZLUXczSkxxaDA5bTc1UlJOLXQwRU9faUx6VXhlMVlVdWNWZWptUXBvR0wtbHd0RGMtbEJrUC1LZFNYZ3FOV09sNkJtWEtfLTZjY05Uc3B4azg5a0p2MnlyM2stdEJGdHIzNmplVzFTWXJXZFVaS1pCMzMwUjZIRWdTVk9ZQ0c5d0lOZXE2SmRiOVdFVE5tQm51bi16XzY3ZExCSUxKb25QWEp3LVJjdW5PeWZ5cDdkWlUxNEo3d1NVeGo3OF9IVENHSEI1QV82NlY2SmNRWklkb3N1R0xHV2hoLdIBigJBVV95cUxPOTk4SVpPOVd6SDlRSjJyX1UtUWQ0WTNnMUJ6VDlxY0xFcmk0M3djLVFQMUdQQjlEZXRBa1l2YTlVS0xLNXVqck94MHhBUnQtRWd2SlNOSmlPa2djZ1FwMUVvY0NMYWVybkFpZXJHN2NJa09LcG1SR3ZhU3RWVjJFUGV1YnlIM1g1Yk9QMmMwb2kwOEpsMmlWZS0xS2lQQ1ZhcHJPT29FNDB4VmJabUpOOERxZlN4dGJ5WWZoaFptZnhhYmtuT1hjZ0hfaU53X3FDY2M0aXZMbUg1Mzg5YUxybWoxRTh1Y1dvcUpHMWpuZWJxR21XV0xreVJ5SlVzbzZMWjZ4b2ptTzUtdw?oc=5",
-  "published": "2026-12-05",
-  "collected": "2026-12-05T07:38:20Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5,
-  "also": [
-   "The Week"
   ]
  }
 ]
