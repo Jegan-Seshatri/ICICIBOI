@@ -1,5 +1,72 @@
 [
  {
+  "id": "c79983a95725",
+  "title": "Doubts over data security, transparency cloud Andhra’s Rs 415-crore Sanjeevani push",
+  "publisher": "The South First",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWxLUk1jSi1vTjZPY3N2MUpYQUhmNHlLQVVKUHduTGNOTnlBZU5iRnlTZkZPNkMwcGdtdTd4Q1Rwb2hSTUtiUDQxbFdFQS1xZlNNSzZDZE52ZDFfTE1vYlMzSUdmaE9oYWNiejZ3OHVEM1kyYVB2LTRQaVMzekRJQlJsNGlDMXVKVzBTMDUydWd4WnZSeHQ1UFFvaUlIamU5b1pNQjVrSmNnMGZtZE5veTBCMEthLVkyQmpvcnVPVQ?oc=5",
+  "published": "2026-12-14",
+  "collected": "2026-12-14T11:18:38Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Data centres and IT",
+  "levers": [
+   "employees",
+   "project",
+   "contractors",
+   "vendors"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "73b0f28cecee",
+  "title": "Crompton Greaves Secures INR 53.17 Crore Order For 5,000 Rooftop Solar Installations Of 10 MW In Andhra Pradesh",
+  "publisher": "SolarQuarter",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONWFDVTk4TVZaUFRSbXRGRFpXZjBoYlh4NmFOTllmWGgzdm9vOVdvcWtmdzdsUDg5aEpHTHQ4VEhVVEpOM1FUTU4tRFJfcjFocWZoQTIzQ3RIdHZZYi1pWllXem9CR2lXNnA5aEwzUTJXelpmMFdmMnBQcFhiNG1MN3NFS3lHby1FaDhBSjM5Y0Zsb2FONW1uNUQycEE2VXpveWZyNkJuOXV3NVNPcWsxQThGbHRCb2cwaWV5a2xVN3RqTGR5a2UyTmlYcm93Q0xHM3VsVXMtRUxpTWx3NDNtMw?oc=5",
+  "published": "2026-12-14",
+  "collected": "2026-12-14T11:18:38Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 53,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "06489e1e5c84",
+  "title": "Allegations of Major Irregularities in Rs 100-Crore Ventilator Procurement Tenders in Telangana",
+  "publisher": "Munsif News 24x7",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnFsTVBRZkw4N1BDYWMwNE1xUkhYaGNPYWN3T3R1Q21hY3NSZGtTdnFWR0ZmWXo4MmdvaWpZdFFMdG1KSWdsT25JelNlczlGNUNlRktuVl80ZTN0VjJHblo2dmxicUg5TEJVQl9tcjhpUTZ6bTQ2MmFsVzZSMFNEY085RkRPWTRFSDBXNU9YU2pWVDFZcG96aDVtSTdhRklK?oc=5",
+  "published": "2026-12-14",
+  "collected": "2026-12-14T11:18:38Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "tendering",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "d2edf59715a8",
   "title": "Karnataka Seeks ₹22,400 Crore Drought Relief",
   "publisher": "The Bengaluru Live",
@@ -13388,73 +13455,5 @@
    "employees"
   ],
   "confidence": 1.0
- },
- {
-  "id": "d87373032c71",
-  "title": "Telangana economy hits ₹17.82L crore, exports surge 68% in 3 years",
-  "publisher": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRWNEMllNREl2aWVYdlJvOVhoRXpUcXI2WkN2d21fLXR5QTZPWG1VZi1CN1RLTnpZV0xReTNxNkoxNEhIYWxtSnpXVHFoclAwR0s3a21tZ3dSYjJPNEIyLWZDYTViNVNSdngtNWhaN1g3dWVEVjYzZjJqemtCVkw0TzJqd0dvdkFjbl9iT0ZGa2Rpcmxzb0VMRU9WOXRSMjdxMkQyMVJtWHY0dENCNFp6c20wSGg5RzBPOHExQkxhNHRCWENod2VXT1U0MFlsXzVWWGIwSkpDb9IB3AFBVV95cUxQR0cwTEc5OEdGejFsY013WUJzbnZNS0R6TVc1aVdNa1NEUzlvWkd6VTN5MjU0dEFkd1pPLUswV3EtOUJvbTJIOGdOU2liQng4QkhJM3Z0VS03ZGtRc2ZKUkVEbUkwN2pYMW1NTG84LVI0SVlhNklIQWw3VzNDMk1DdEY1MzZ4MnlOUjU2Zjh5aXFKNk9VVXVxR1ZFT0pFa09DVGFkYjlkTGpjZ3FYMUlGcTIydFd3THRPNkdTaUlyY2E4d3RkRDdTUVo5NzNBZ2E3bkg4eHZwbUtwTlJL?oc=5",
-  "published": "2026-12-04",
-  "collected": "2026-12-04T16:23:28Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "28b0d1022b95",
-  "title": "Tamara Leisure invests ₹120–130 crore in Kerala’s first battery-powered luxury boat villa resort at Alleppey",
-  "publisher": "Trav Talk",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYk5kbTYwcW40UGdGUlotNUxZeVVXREtrN0NrM0NXQ1J0ZVBSWm01al9iaHR3d0h3YXR0VHpLdENKZnMycDVYWFN2ZWNXbFRHdER2eVkxWXFYRmZDbmdacFJWdFYtZ09iODFhTVYyUGJGNDk2TExUTk1iRWR2X3FPNzJfemNrQmt5MDN5Q0JVQUpfdnBXNVpJLXJ3YTJpZnk4R2NIMmdTcWVMZHowazRPODhTUEFCUjhuV25aMlRmSmVKeEtwLVRUTkZqNEhwcmFIWnQ4aTRyaTZTZw?oc=5",
-  "published": "2026-12-04",
-  "collected": "2026-12-04T13:43:03Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Energy and green hydrogen",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade"
-  ],
-  "confidence": 0.65,
-  "also": [
-   "ET TravelWorld"
-  ]
- },
- {
-  "id": "92f80460d38c",
-  "title": "Minamida, THS Springs commit ₹120 crore to Karnataka manufacturing",
-  "publisher": "Manufacturing Today India",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZlhYQURuUDFsRDZqMURJdVZRYzJXQUFZSkRLNE5LWmd4SkdKTkpZQ3czTTZEN204NjZnUTBTZkJfWkwzV0hLN0g5b29CQ3VKUVdTYUM5dTd4RVJQcms4d0Z6bHJFY1Rhdy16U3VGbENsMTJISUhYLThzNDdOV1QwWElwbXZHeGZBMWZvanMtM3pDN2V0NmppcFRQa29fM2ZwenlfODNzcWhTV2tpNHIySmRmTQ?oc=5",
-  "published": "2026-12-04",
-  "collected": "2026-12-04T13:43:00Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 120,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
  }
 ]
