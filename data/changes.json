@@ -1,5 +1,25 @@
 [
  {
+  "source": "kotak-neo",
+  "bank": "Kotak",
+  "name": "Current account fees (all variants)",
+  "url": "https://www.kotak.bank.in/en/business/accounts/current-accounts/fees-and-charges/neo-current-account.html",
+  "detected": "2026-12-14T19:45:05Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [],
+  "removed": [
+   "All our branches remain open and operational during regular banking hours from 28 – 30 Sep 2026."
+  ],
+  "fig_new": [],
+  "fig_old": [
+   "2026",
+   "28",
+   "30"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "axis-ca",
   "bank": "Axis",
   "name": "Current account variants",
