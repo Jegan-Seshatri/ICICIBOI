@@ -1,5 +1,26 @@
 [
  {
+  "id": "973da5bb7e62",
+  "title": "Karnataka High Court Directs Official Liquidator To Disburse ₹26 Crore Towards Kingfisher Airlines...",
+  "publisher": "Live Law",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOR2dVTk0zOERJR1V0X1JnQk0zSWpiT01ReDdKVHlYZS1sZ19kMFVaOEpOdXFzeXdlQmJDaURLZ3RBbnhtdnhubU5pY2hVMEdWQVFtMUkxbmlEdGZtaUtoaWlUTHl4b1dUSVE1d1ZwczdvUDZ3Ml9OSFdlSUpfOGhjNENxTVE5ZC1RUjVfRzBqYjJTNGplQ2Q4X25VR2RJNHJ0b3A5TkNUaFpCN1RUZVVnLWhEM3NDVm41amtQb0FBZjM0SXZoQ1VoVDNTNFlIN00zZ1d5MERjRHFNLWZvLVlYY01sdzlVTnRYbWZOSnJIZjlGazJMUmdjTmk5Sm5adUXSAf8BQVVfeXFMTkdnVU5NMzhESUdVdF9SZ0JNM0lqYk9NUXg3SlR5WGUtbGdfZDBVWjhKTnVxc3l3ZUJiQ2lES2d0QW54bXZ4bm1OaWNoVTBHVkFRbTFJMW5pRHRmbWlLaGlpVEx5eG9XVElRNXdWcHM3b1A2dzJfTkhXZUlKXzhoYzRDcU1ROWQtUVI1X0cwamIyUzRqZUNkOF9uVUdkSTRydG9wOU5DVGhaQjdUVGVVZy1oRDNzQ1ZuNWprUG9BQWYzNEl2aENVaFQzUzRZSDdNM2dXeTBEY0RxTS1mby1ZWGNNbHc5VU50WG1mTkpySGY5RmsyTFJnY05pOUpuWnVF?oc=5",
+  "published": "2026-12-14",
+  "collected": "2026-12-14T05:09:17Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 26,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
   "id": "d70e256f7967",
   "title": "TN to organise special sports competitions for transgender persons at Rs 2.50 crore",
   "publisher": "The Hawk",
@@ -801,6 +822,27 @@
   "also": [
    "Metro Vaartha"
   ]
+ },
+ {
+  "id": "398fab5f8e3d",
+  "title": "Harish seeks white paper on Telangana’s investment commitment claims",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcjU3Rm9KdzF0ZDlvNzBqQXdNTTRDM1dwcklJdnhPNXcwcnpZMHVvRlZvQ0R4MGpfckVBTjUwTGIwUXd1VjZqV0NldjAtMFczc25jRkcwMDY2TWtYOG1ZNU1UamZYZTJyR0pQSzJuaVNGVXRVVkVBUGZCSURCeDJtaDNtOHNIVVQ1ZDFIRmZnQ183MUJOVzUzN1RQeXdGSTIxY25CajdMalpJQU9RRDFkWWVvenI4YlYxUmJ1dnBCMl85MHVWUTUzck0wMW53QzgyYlZKVFFIOTM4Q1pj0gHiAUFVX3lxTE9qMVRlT1d0ZmM0V1daRHhrYU81NnBuLXNzdTg1YWlySElqZk5weTdkcDVWTllGUWhMX2g2bHEwYjNfTzg0dmhYdXQ5LUxBR3EtMFVvYmJIWVZocjd3ay14M002Z2kxZHJrVF9yakx6blE4TEc5TGFPZWRkd09fbUZGYmxBR29XaDkyeXJGNmdPNU5md1VPRFRxZS01cFJjRkRBU3pzYkNpYk9panEwQUNmd2ZCODhub3hRODZLWF80N0FjaUZ0Z1J0UlNsRkV1azF5dGZGbmxFUEE2Qk5GSGFrZWc?oc=5",
+  "published": "2026-12-11",
+  "collected": "2026-12-14T05:09:21Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
  },
  {
   "id": "dd3ca54387b2",
@@ -4384,7 +4426,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "Sahi"
+  ]
  },
  {
   "id": "bf600d0311e0",
@@ -13408,48 +13453,5 @@
    "employees"
   ],
   "confidence": 0.7
- },
- {
-  "id": "7bf9e2baf8cc",
-  "title": "KFDC rejects corruption allegations in Karwar fish plant dues settlement, calls report one-sided",
-  "publisher": "Vartha Bharati",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOXRvcDNyZFZBZVNGUFowX0haelpPZGlvaWRSczRHbXZQbUpac2JvSFh2N2pUR29lTzVNTmJZN251UXJHMXhwR0tram95R3h1SF9mLU4xcnNUXzk0VGpZVWw2Z3dvcXNmWm5KMnNGVDBjd1JReVRJaEdLOWpZZGpBMVlVNkV0MXN2c3FqMkZvcndWZmRhRFlMNTdiS2JyLVZYTG9OWmd3NXpQZ3c4QkhZUFVzdXAzaGd3MHRTTVlZN1VRTFBZYVN2Q0s3RUJTdGpMcVRsV2NFVDFmU0tiMmfSAeMBQVVfeXFMTVZqeU5tbHp2bThyeFBiSVBqdzBxSUQ5YUVMXzhaZF9aS2R1V05sckgyV0UwcGhCckJmT2VNTmM2cXE0LWJaOFBtRjlxUkd5ZHFidDZiME1VXzNSMnlHMlVEcmZjenpFTTdwMlNYcHYwMDBiYXZySHlOTm51WThZOC1YWG90UGZmTjBGNFU5RkdNNTljeVB5ZUxWOVBlaFdVeDI0NGlKWlZKRGQxOW4wWFZmQnY4TGJLUUFZNUljakl2UG5DTmJfaDB0ZUxDaXF5TldWYW5lRzRHajVJU2Jod25qaTA?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-09T04:54:01Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
- },
- {
-  "id": "4a435fe728ee",
-  "title": "Rs 19k-crore Green Line extension to Tumakuru may become Bengaluru Metro’s first PPP model",
-  "publisher": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaUxoR0FqVWRwb29uRXkzanZWdTV5YUJDZHVqSjZMOHIxNk93VFRNN0hKbHNncW1JcnhWOExEcW1VMTJTU1BEd0tOMFU5T2FYSFlIc1VaXzk2WmRZa21kSEhwSTh1NVpnODdXTkNUMUFOX1VjNGE4UEJncktjNXlMWEZidkdOYkQ3LUhjOE91MElRR0tIOGt6bFlYSUdXVktONDZWT0wwbTlxOGdNY205N2dxMG02LUxwZXNHbnY0Q3d4ZS1BQlNKMFMwS05BdG5IX2JGanlfTDVpQ1ZBcE1LMmhxQWNMMXlFaDVBRkI1dXU2WmVtVVJnekFn0gH_AUFVX3lxTE5OSEpxS3g3LTRscmF0QVVPaHNZdmhiYUhOWWJkTjFEckhyd0NCd09xTFJwdzZLeERUWkdjc2pNWXV3VWFCbVo5a2FUXzhycnRaTWZmVm5lZm1TVkM1ckluWFh2Nm9ReG1JVGpIc2dTaFBjYXBzYUF4Z2RYZXMzTFNKTHpvdTg4WktYTHViU2U2WkdzWUpaVVdkNC05ZWFhSTB2SEdDTEVvX2NZaUFUSVJXcU5WZjkxcVoyYk53R2pEdTFVcmVvUThheFVWYXJ0NFlRd2RrcE5jTURsbXVVWk5SNmlCQzZFa3lDWjB3SzA0TnZ1LTJCaXZyNDhnQU12aw?oc=5",
-  "published": "2026-12-03",
-  "collected": "2026-12-08T13:40:54Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Bengaluru",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 0.65
  }
 ]
