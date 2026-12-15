@@ -1,5 +1,132 @@
 [
  {
+  "id": "8249204fb115",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T14:05:51Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "bd685399c7b6",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T14:05:51Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "f0d87dddb4b1",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T14:05:51Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "bd4b616778ed",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T14:05:51Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "f524a1ff92c9",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T14:05:51Z",
+  "summary": "",
+  "tags": [
+   "NBFCs and competitors",
+   "Payments and digital"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "426a796929a5",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T14:05:51Z",
+  "summary": "",
+  "tags": [
+   "NBFCs and competitors"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "13ffa9333a0d",
+  "feed": "Notifications and circulars",
+  "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T14:05:51Z",
+  "summary": "",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "d47c62e462a1",
+  "feed": "Notifications and circulars",
+  "title": "Swap Facility for FCNR (B) Deposits",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T14:05:51Z",
+  "summary": "RBI/2026-27/331 FMOD.MAOG.No.S292/01.06.016/2026-27 December 15, 2026 All Authorised Dealer Category-I Banks Madam / Sir, Swap Facility for FCNR (B) Deposits Please refer to the Reserve Bank notification FMOD.MAOG.NO.S-56/01.06016/2026-27 dated June 8, 2026 on the captioned subject. 2. With reference to paragraph 3(j) ",
+  "tags": [
+   "Deposits and accounts"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
+  "id": "471d865ddafb",
+  "feed": "Press releases",
+  "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T14:05:48Z",
+  "summary": "The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026 , for seeking feedback from stakeholders. 2. Feedback received on the above draft Directions has been examined and the consequent modi",
+  "tags": [
+   "Other"
+  ],
+  "draft": false,
+  "source_tier": 1
+ },
+ {
   "id": "c2c7433eb5f0",
   "feed": "Press releases",
   "title": "Scheduled Banks’ Statement of Position in India as on November 30, 2026",
