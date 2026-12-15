@@ -1,5 +1,138 @@
 [
  {
+  "id": "ad0ccf63318b",
+  "title": "SWELECT Energy Systems Approves Additional Investment In Group Captive Solar Projects",
+  "publisher": "Sahi",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTlZZGRjdlRwazN6TXQ4Tk1nYzR6WUtpcGpWVmlobE80SnoycUdWdEROb1FPbWZFQ2VCR3NoTXk0anFoYXVnQS0tOHdEcF9FSWE0YWhDNUlvUi1xWXNpT0xzZFljaUVNem9RUHB0ZHB5elcySWJmdkJzYUI5UElzRnVYUFVRVHAtMEZMLWl0S3VVcUlIQm0tNF9NUm1leG1ZZ0hpUlVlRzNORkk0b2Z6dA?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T16:54:55Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.6
+ },
+ {
+  "id": "94a2a15f5783",
+  "title": "VBJ Opens Tamil Nadu’s Largest Jewellery Showroom in Coimbatore with ₹900 Crore Investment",
+  "publisher": "LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YdHdMV2lMeWxidERPZk82NHZuNm81TjJ6RzRmenRiX0tZOC16eEwwd3BNODBzMjhEZ21YSkQ2dVhKazZiaGFoZnR3QkRwTWtvUXc0NHRWOVZ3NGw4a1lkRkM3V0lhYjF1aUZuYkl6VGUwQQ?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T16:54:55Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Coimbatore",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": 900,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "3f36ffee0864",
+  "title": "Tamil Nadu Sanctions Rs 6,513 Crore for 2,221 Road Projects in 2026-27; Chennai, Madurai and Other Districts to Benefit,Tamil Nadu Sanctions Rs 6,513 Crore for 2,221 Road Projects in 2026-27; Chennai, Madurai and Other Districts to Benefit, Tamil Nadu r",
+  "publisher": "LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pa0FmOVpEU3p5RFNaLTlSdWR5cmJIVm53ZUhEYWNySFlDS1NlR1JMMUFkbk5nUk9WZ0JKVGkwSnJYb3M4bjFHTUtRRTRPQkVpOVpGRGM5bHlzMzM0clpfbUNrN05DcnFWYmhhWUV5WHFxdw?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T16:54:55Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chennai",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 6513,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "9fea370d4c65",
+  "title": "TVS Motor enters sports business with Rs 500-crore investment linked to RCB",
+  "publisher": "Telangana Today",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2JvUER6NEcyZjUzM2FiZkYyaTlXc3ZnM3FRbnVVTVBxZWw0Z1dnQVMxQVBHV3JFRjJkNGlGdUlTWXlOdHJJOTYxandpNGE3SUVhLUxCLXNvdWdtYUhFQVpaLVpRYTRvRmdLZTl4R2ZLQzFCQ3lnM2FSVkJBTzQ0bFlmOTNxZ0I2bFFHSUlITnRKOHlPQjdkV1ZhZGZtS1dtZHpOTw?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T16:54:52Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "6fba5cacfbe0",
+  "title": "N.A.N. Silox GreenMet commits additional INR 1,800 crore to critical mineral recovery and battery material manufacturing in Andhra Pradesh",
+  "publisher": "pv magazine India",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRmFwamJhM3luMVp6S1hQTFU0Mm5kczFuZjhydnlhbDJMaks3RVlObmNuUC1tc0RwLXpQOXpNekM1MUpYQXRXX2NvU0QtdkItRkJaWlhJTzNOSHFHZEhQWnA5UjJNYVU0cUpIZUhubndUczQ1dVhmdEtIRThwa0VzT3g5Um90SXZETExaN0F3NzNtM1RPd3JNWHJJV1NVVUZ3aXFHcDFaMEFpRjR2V04zZjJ1T2EzWlhGNTctcklmSkxoV0l3UEw2Z0FZRmdZeWczU0FGcld0VjVsM3VkaFRwc2NKUnlRVTZRN3Q4TE9uaFhZWGRkd2o0Mm84eFRXbnpiWWRWdnhyYnZSaWFsTzJJ?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T16:54:48Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1800,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "493e5002511d",
+  "title": "Naidupeta battery recycling facility gets ₹1,800 crore plan",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByZ3haMFJmMkdzRk04LThrYVVjS21FXzBHSFNrbFZoUlAyX3h1Ny01NVdSZFJFR3k5Y2R2Z19Ual9FNU1RTkZyWGRKY1dBNFVWTlRmWHA1dVgwaTFldzFxR043eGFYejBnVWRKMkw0cEdmbnZHaGxqMDRR?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T16:54:48Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1800,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "71890010e513",
   "title": "Tamil Nadu govt. sanctions ₹200 crore for road projects in 125 town panchayats",
   "publisher": "The Hindu",
@@ -190,7 +323,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.85
+  "confidence": 0.85,
+  "also": [
+   "ET Manufacturing"
+  ]
  },
  {
   "id": "37e96b9d84ee",
@@ -319,7 +455,10 @@
    "project",
    "vendors"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "The News Mill"
+  ]
  },
  {
   "id": "81b3a7bd7432",
@@ -341,7 +480,10 @@
    "project",
    "vendors"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "Dailyhunt"
+  ]
  },
  {
   "id": "c7250f2c58f0",
@@ -826,6 +968,30 @@
   "confidence": 0.5
  },
  {
+  "id": "bf4380794162",
+  "title": "Hyderabad gets Rs 250-crore rare earth magnet plant: Why it matters for India’s EV industry",
+  "publisher": "NewsMeter",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbHVvd1Bhck1wNUtMYnJTQ3ZZVEM1Ul9qUXJHckEwLTZkWDIydFN1dnlVejFiTUZWdFVlYXZGcTNNMXlZVVJsaEIyUy1QMnpQaGhPb0tmOGpMNTJTSkJCUEhxd1hLX0hIRC03S1ozejBnSG5fSHd0N1hpTm9zdDVMdE5tTFFBamFqbHhubzBVMXp1VTBsSEpvek5oMklITFVDa1JxWE1PT01ZVHp4akRINXdXRHRRa0tuWEs2eUpsZUVNU1Y1?oc=5",
+  "published": "2026-12-14",
+  "collected": "2026-12-15T16:54:52Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Automobiles and components",
+  "levers": [
+   "project",
+   "vendors",
+   "employees",
+   "trade",
+   "ancillary"
+  ],
+  "confidence": 0.65
+ },
+ {
   "id": "e63f2595c60f",
   "title": "Tamil Nadu to Build Rs 78.10 Crore Disaster Management Campus at Guindy in Chennai",
   "publisher": "LiveChennai",
@@ -889,7 +1055,10 @@
    "vendors",
    "trade"
   ],
-  "confidence": 1.0
+  "confidence": 1.0,
+  "also": [
+   "Machine Maker"
+  ]
  },
  {
   "id": "51d5889cd9ba",
@@ -1502,7 +1671,9 @@
   ],
   "confidence": 0.85,
   "also": [
-   "Press Trust of India"
+   "Press Trust of India",
+   "Deccan Chronicle",
+   "TheWire.in"
   ]
  },
  {
@@ -5943,6 +6114,27 @@
   "confidence": 0.7
  },
  {
+  "id": "f2ebca5de699",
+  "title": "Hyundai to Invest ₹8,528 Crore in Zaheerabad R&D Facility",
+  "publisher": "Hyderabad Mail",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHJGZHRXY3BiNzRqTHJ3RnhJUFd1UEVqNkF4WGhSQTVFT1EwT3FZVGM5VlFHblJlTWFLekVHMWVoZGd2TG9Pdm1GeW5hOEdLSzhyRUN3LWU3SGJEQ0V0akJZRmo1TW1PYjZNaFVhZE8ta1paMDFnV184OUhicFZnSWtRaHFnaGRHOWRwVnZFbzYtNlE?oc=5",
+  "published": "2026-12-09",
+  "collected": "2026-12-15T16:54:52Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 8528,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "b3c7cfc65f07",
   "title": "Tamil Nadu remains India’s most established integrated textile manufacturing hub – SIMA",
   "publisher": "Apparel Views",
@@ -6219,7 +6411,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "https://www.indiagazette.com/"
+  ]
  },
  {
   "id": "71d6e3b367ed",
@@ -13261,180 +13456,5 @@
    "employees"
   ],
   "confidence": 0.65
- },
- {
-  "id": "a2e6b3b62303",
-  "title": "Despite drop in cases, investment scams bleed Karnataka of Rs 2,623 crore in past two years; 5 cases in B",
-  "publisher": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNMHJyazl2dERFUzNnNHhjQU9Qd0Q5ZVN4bXcwVWs4bVliZGkxZ21OV2N0alE3cDFjRWVpWllpM3VpaV9FMWpWdGdpeWhkS3JYb1RqTkR6V0tCLWNCc3ZvNEhCY3dzTENnSHlBNmpMRjVQNk1rNktNblpzNThUdnVwWGxBNkJmZXM3QjdSWUpGalRDRkszbThpSktnWElvX0YtNTUzRmJNa2EwSFNuTGtXMmR6UXVVUXRHZkRxMXBHU0Z1X0dtTkJQTE96SjV3VGR4b2ZISFRYdlhQUUE2djhjLURtYkNLS3JvOFM2Y0RCX0RMNTBtTGdENnVzeFpoMlZzNGNSemZLV0NybmFSOGl0dlZsU3d4WlZIRmhQWU13Uzc0TUxxSXJKcG5LRm5aeXVwZWZLdkRwQ1dwSDItb1diZmQ0ak85NGpJRUtkV2FDdzBheDkwU0lrMS1ZZ2VjR1VCTXZ5T2VSWdIB7AJBVV95cUxOOTZsUWtnR0tvVDNoSFVzQ21DRXBsOWw5UFhlYnNzQ3NFeC1PY1FSdjdLNGVwWGRlYTh0aEFZWjR0SFpoUTJCdDRJTVJmN2RaQ2sxSjRTenN2TEotdm5FWmRFN2pIUkpFVUFIak1oN3VjVzJfQjdjamp0RXQ1czd3SmVPRXpyWHh4YWpLcXJpS3NRb19fV2N3SXB1cklZZlpzWDdEV1pyblR4c0JLeFlqenVCQ0FvQWZMYWVRVmV2NkVsRmtXTkdpbU9tOFp1UUNHUEwtMkZmRmVVZWREeFU4dC11NzhFU293Q2RMeGh6by00N2RMY1Uya3BlLXg2UVY4czlBakpVYjJUZ3J2RnFuQVdDSlp6QXlBZUwwZjBqN1J0S25INWtiT2ZfWVVydkc0bURXemNUTzRhdWZTQzV5ZFl1UWVlYVltNmRyZlVObmc4M0UtVTVnOGgtM3B3S2JDR3RoNU03cVRkWklW?oc=5",
-  "published": "2026-12-06",
-  "collected": "2026-12-06T19:17:42Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 2623,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7
- },
- {
-  "id": "660af2ffab2d",
-  "title": "Nagapattinam green ammonia plant gets Indian Oil approval",
-  "publisher": "Urban Acres",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWEhGRlB0dzZHUnhseU15TzAtRVRuWXJXZnRHV1JkR1hDbzA2S0k4ejVZb3BQWnVCTmZENF9pTnp5ZHhKdlAxQlhmRkl3MVh4cW9nTk5ZbVRhaFhkejYtSnZfT2FORGJCR3d1T01IVDh3ZDFsV1VPbTdXQ3Y4SnptYjQ3dHk?oc=5",
-  "published": "2026-12-06",
-  "collected": "2026-12-06T19:17:39Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "869cddd25a12",
-  "title": "Indian Oil in talks with foreign customers to sell green ammonia, opproves 500,000 tn/annum plant",
-  "publisher": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSUJnYWJibWNQUjlMd25aT1BLeVFlOVJWNVRzUkx6cEF2N3FORVFnbmNqTGo4ZGxUbFBqSEVhS1kxOWZzQmROd0RVM1NCb0ZNQXFKYlpCYTZyMFluMWNTWTBUVnZ1bFVsUlpJWGVIdFZJUzdDOS02bjZZeXZwRHVrMlpUTWJtNHNLazR6TjN6dDZPN0F3TEFSbGlibFJWOGpEekE3Tk1XRWYwOU5aaDhPYnI4OW53QXNPTldrWFVVRGVtUS1aQnpoSndjSlBaZzJRYl9BNWRRYVhkUElzY18tQkhxU0VMaXpOQ3VQc3Z4UVY5VllaNU9NclNtQTVGRFJWRHk1WmNpSFRLbnJYNDZoMTU0WjFNbUp60gGeAkFVX3lxTE1KWkRyVUNGa1hYZk4xeVFDLU9wWFhUaTB3NWhOejJGN0FqQ0EtLUFGMkxXZWd2cFhpWXRqSXRoR1g2d3JHMTlYYVA2aGdEcko1MjFSLVpGeXNLZHhaSlhoUy1Va2l4SG5SaDB2R1FYOVFabnlzRjR1S1VPdTlzV0poOUR3Q3Z4X3pyYS1GcWxRNGkzZVJLdHBKTE5FdEQ5MXc5R01IdjJ6TGM3bXd4YmkxM1JHRGNSa3hXeVhZWkFMUHZFOGZnWi1IdFpoMFBxb1RHUW15UjRIZjhCWXdPdlQzck56Qzl1YnlJVUcxVkt5MXZ1dURCVXZWVnlZQ01yc093X3Z5RUZyMGhaRkJMd1dkZl9oX2ROeS1tbkJ0Unc?oc=5",
-  "published": "2026-12-06",
-  "collected": "2026-12-06T19:17:39Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
- },
- {
-  "id": "86920b482295",
-  "title": "Telangana tourism attracts Rs 22,324 crore",
-  "publisher": "www.metroindia.net",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeVY5bVV2Vjdxcm5EWFBtWEJjQXYycC0tMkFGUnA5VGE5bktsSEZQczRUT251aXNBLWJsOV9WMkNHY05uWDZJY2VqYTVUQWNXSXZqVHcwTTRnQ2V6MTdyREE4YzhLd2hxc3Y1SUZJMlQ0QWVCcGxELXBVVFkzX2p5dGV3?oc=5",
-  "published": "2026-12-06",
-  "collected": "2026-12-06T19:17:35Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 22324,
-  "usd": null,
-  "sector": "Hospitality and tourism",
-  "levers": [
-   "msme",
-   "employees",
-   "project"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "42b9cdb3de63",
-  "title": "98.25-Crore Tender Case: Two Tamil Nadu IAS Officers Challenge Prosecution Process in Madras HC",
-  "publisher": "Indian Masterminds",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVNZSk80OVV6aTRYd251blhsZDJEYndoTjhsQnY1VVE3M2dMdlpvZlM5Ml9mcWNWNGRMRXJxdm55VG9PRHZWVzBqblEzakNmRENlQzR1WWpNdXNnNzF2bnhpb1R3c1N0RUhhaXNiN09XMmVMaXhYaGh0TkVySDl0eFFfQ1h3aGtudVBDSnBCTHZjVHhrU0F3VHlkeThBR3Zt?oc=5",
-  "published": "2026-12-06",
-  "collected": "2026-12-06T16:06:33Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "tendering",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "02f33b37164e",
-  "title": "iPC, K’taka govt sign MoU for Rs 91,000 cr investments",
-  "publisher": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZUFxZHRGQlJOckNYelpIRGpVX0RJaVhxcHo3ZnFsQ1JFNnFEak05V3hSNDUxa1FSbU4tdlAtSndFRFYzM29kV3g4dnNNR2stemFzMXpYZ1hCdUZGcmp2NzBxWXR3aGZiV1JoWUwxbU1wZ0k5LTU3alM3dVV0RmF6LVZ2QVJ6MG1BNmJjZjI4ZGhYaTFwaml3c0ZUNHNieVN4ZVdEMW9kMFE1S2ZmRldhalNSMDlpYURDVDRiNWIzWmJYNWVWS3FhMDUtOFJpU19PRTU00gHYAUFVX3lxTE5zb0o3cTJER3NmOXdyOWtSNWpEZl9JV1RkRDdQdEV2T2RUQ1BZZGRvWVo3bVY5Szl0dXUzUG12WjJkQ193bVhmLWs3V1c4WVc2ZVdBRHcxQ05sZEwyWmtvRGFlSXZWUUo3SzlPa3FERkhPdzFkTkZ5UkdidWtRVEdBV091ZG45TXlHN2plS01QMEZfanNpMU03V0RGZlFSMEZiWFZXZi1SRlhuckFKdkVVanFtbzNaX0wxRi11Tkc3MmRtS2xXbHhtM3MtcTJBdWFMWEVXYmRhRA?oc=5",
-  "published": "2026-12-06",
-  "collected": "2026-12-06T16:06:22Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 91000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "eac348032d3c",
-  "title": "Karnataka Forest Department to develop 10 mini forests across 3,271 acres in Bengaluru at Rs 315.55 crore",
-  "publisher": "ANI News",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSndtcEo0aVlYWndkcEJVVDZSTzFSc3JZdGpIS29BT3cyT2xwTUpTVlZEX1NEaUN6S3NzRW5kQTNEcjVRSmNmX0RGSGpST0tTbnV3Wmc2VzJjaG0wSmpxN1ZjUm9DbkcyTHdzX1phSzhEaDhSTVEwU25LVUw1WlFVWWhUb1dZMmlnMFpTZDU3U2NpamF4T2JvV1A2c1pod2NyYWxIbEdjcVVfelFJVjRvQ0Q3MnZSN2RiZG1MeXVJanBPSDBiT2lqdm5CQnN3TF9qRXBzVHVKTzY4RzU5bjB6bGt0VmI5Ynk5eXpLcHRTeVpPeTBlX0llNFBoNA?oc=5",
-  "published": "2026-12-06",
-  "collected": "2026-12-06T16:06:22Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Bengaluru",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 316,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7,
-  "also": [
-   "Big News Network.com"
-  ]
- },
- {
-  "id": "0f7c8b7933c5",
-  "title": "Indian Oil to invest Rs 10,071 crore in Tamil Nadu green ammonia plant, eyes export market",
-  "publisher": "Mathrubhumi English",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWtwQml2VWQ2ZWlia0pNNXBIQWRxa1BTc3MwWjR0SnlYbDBEeExhYlZONFFvUjR3MjBRc05IVXAzd0M2dC0wSV9SV0U1d2lNbjYzelJraFJSU3JjRzFOVmhscGFRYmIwVlRjOEtCU1VuQ1BiV0gwdk9vejdxN29Za2NZQklLVEVKbmZHUVA4UHBXdV9GWWZPT2RLcmowQTR1WmZrcWZDTdIBpwFBVV95cUxPdWtwQml2VWQ2ZWlia0pNNXBIQWRxa1BTc3MwWjR0SnlYbDBEeExhYlZONFFvUjR3MjBRc05IVXAzd0M2dC0wSV9SV0U1d2lNbjYzelJraFJSU3JjRzFOVmhscGFRYmIwVlRjOEtCU1VuQ1BiV0gwdk9vejdxN29Za2NZQklLVEVKbmZHUVA4UHBXdV9GWWZPT2RLcmowQTR1WmZrcWZDTQ?oc=5",
-  "published": "2026-12-06",
-  "collected": "2026-12-06T16:06:19Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 10071,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85,
-  "also": [
-   "Inshorts"
-  ]
  }
 ]
