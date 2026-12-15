@@ -1,5 +1,89 @@
 [
  {
+  "source": "kotak-fyn",
+  "bank": "Kotak",
+  "name": "fyn corporate platform",
+  "url": "https://www.kotak.bank.in/en/corporate/solutions/fyn.html",
+  "detected": "2026-12-15T11:01:41Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [],
+  "removed": [
+   "All our branches remain open and operational during regular banking hours from 28 – 30 Sep 2026."
+  ],
+  "fig_new": [],
+  "fig_old": [
+   "2026",
+   "28",
+   "30"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "kotak-astra5",
+  "bank": "Kotak",
+  "name": "Astra 05 current account fees",
+  "url": "https://www.kotak.bank.in/en/business/accounts/current-accounts/fees-and-charges/astra-5-current-account.html",
+  "detected": "2026-12-15T11:01:39Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [],
+  "removed": [
+   "All our branches remain open and operational during regular banking hours from 28 – 30 Sep 2026."
+  ],
+  "fig_new": [],
+  "fig_old": [
+   "2026",
+   "28",
+   "30"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "sbi-yono",
+  "bank": "SBI",
+  "name": "YONO Business (CMP, SCF, eTrade, eForex)",
+  "url": "https://sbi.co.in/web/business/corporate-banking/technology-offering-yono-business",
+  "detected": "2026-12-15T11:01:38Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "8.00%*"
+  ],
+  "removed": [
+   "7.50%*"
+  ],
+  "fig_new": [
+   "8.00%"
+  ],
+  "fig_old": [
+   "7.50%"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "sbi-iet",
+  "bank": "SBI",
+  "name": "Import Export Traders current account",
+  "url": "https://sbi.co.in/web/business/current-accounts/import-export-traders-current-account",
+  "detected": "2026-12-15T11:01:33Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "8.00%*"
+  ],
+  "removed": [
+   "7.50%*"
+  ],
+  "fig_new": [
+   "8.00%"
+  ],
+  "fig_old": [
+   "7.50%"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "hdfc-elite",
   "bank": "HDFC",
   "name": "Biz Elite+ account",
