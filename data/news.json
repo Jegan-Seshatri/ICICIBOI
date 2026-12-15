@@ -1,5 +1,28 @@
 [
  {
+  "id": "707c4f4396fd",
+  "title": "Tamil Nadu Ports to Get ₹1,100 Crore Infrastructure Boost",
+  "publisher": "LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mdjk0RnNxZ3BhZVd0RWJ0eUNYeUV2ZFhHVnFfRmFieUIxWkRFbE1xSmpGR3czR1N0MldVdVpwR1A5LVlNSWFNQUMxM24zTUpaZ3FHLTNaWVJLVzlmMWM2VUZMM3A2ZXZhVGl4ODhfYXNKLWhBdVhHdWc3Yw?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-15T22:38:36Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1100,
+  "usd": null,
+  "sector": "Ports and logistics",
+  "levers": [
+   "project",
+   "trade",
+   "vendors",
+   "msme"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "beb271a0240a",
   "title": "Southern Railway Invites Rs 273.25 Crore Tender for Guduvanchery - Chengalpattu Fourth Railway Line",
   "publisher": "LiveChennai",
@@ -13429,32 +13452,5 @@
    "trade"
   ],
   "confidence": 0.45
- },
- {
-  "id": "d82b70b0db07",
-  "title": "Indian Oil okays Rs 16,649 crore investment for 4 projects - India Tribune",
-  "publisher": "India Tribune - Chicago",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOVZrMlVPb184ZVZqeE1MZ2JhRW5DSUlESjZ6cXNHek1ySTNFVWRRR0dpV0JGU2VtZWlNNWZhUzh3cXlzMjU1N3lBSS1wbGxneEZIWnRadXBqRTZvd1V3enIxdEVmTXBRcVZyYWMxSDlSY1hQZ0d5aE0tZGgtQW45RkRSZ19VZzR6dzFETHJCVQ?oc=5",
-  "published": "2026-12-06",
-  "collected": "2026-12-08T22:15:57Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 16649,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5,
-  "also": [
-   "Sarkaritel.com",
-   "The Indian EYE",
-   "Ommcom News",
-   "Social News XYZ"
-  ]
  }
 ]
