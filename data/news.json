@@ -1,5 +1,68 @@
 [
  {
+  "id": "ea518f1e9f36",
+  "title": "Tamil Nadu Plans Elevated Sea Link Between Mamallapuram and Puducherry; Rs 1.91 Crore Sanctioned for Study",
+  "publisher": "LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5cy03bW5FU1JkVnNaa2o1ZmIyXzNheGZzZlJPcGJLcERqS3hCSHFTQS1meEFtX2FkODl6bDR4c3plMm56YmFzSzBXcHY2dW5tQXBLXzV2RFphM3NSbWlxdHJGS0tXRUZvZ3B0ZmRzcw?oc=5",
+  "published": "2026-12-16",
+  "collected": "2026-12-16T07:23:48Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 2,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "25f80302c306",
+  "title": "Deep Industries shines on bagging LoA worth Rs 208 crore from ONGC",
+  "publisher": "Udaipur Kiran",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWRNSDFDZkJEcU9tcVRtOGUzeWp6cUhXSmlWNEFSVXRPcHBJYWhmUHFBZzhyQVhYNEN0aFNhWUZXVG9pMHdtbHdlU1BaRlhYNWI0cVVsQ0pQN2NqUS1yQlZRQXl1QkJCRERBV180d09ZdEJ1anhHR2F4dDc3VzNmcHBuREluVU1iRGVjaXNud3RZVnJndjQ0?oc=5",
+  "published": "2026-12-16",
+  "collected": "2026-12-16T07:23:48Z",
+  "verification": "unverified",
+  "state": "Puducherry",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 208,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "3869cf309020",
+  "title": "Bihar Company Gifts Cars To 35 Employees After Rs 20 Lakh Investment Grows To Rs 80 Crore In A Year | WATCH",
+  "publisher": "Asianet Newsable",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUUZXejVnaDRzcDE1dDJCR2lFQmFiUFpVdUpuMUZwQmhKY2l2WmYxTVNIX0hCYzF1TlhQblFaMHRGRl90Njdhb3hSUThGb1hhSEZwUDk1RDh0OTlFMlhKRGNsRmFFc1kzYnZacmZmWVdRWk5PdlB1ZGhsdW41ZmVmbWRLb3VEZ1lVZTk5STB5OXg5aXJzNE1RNktPeFFjbTRrV0ttQmg0QVRncHBabldZTGswdHE1SzZFTnVsQ2w2aFVncnY4dU1RU3l6X0s2dFZMbU9aV3lPRGdWSGlNckdUMjFXYjdrXzlWVjZrMTlxRGxienN5dEtJ0gH8AUFVX3lxTE5oemFwT2U1RC1jYmVxUmptUmRVMURuMHVXejBKN2RQWW1oZzhnUWZrdUdvek4yYVhjbXlCRHo4Y1MzM255UGNudXBGYkVHNHZoU0dUa0FiV2lqSXp5RkRpQXhZbVFrNFBHNC1RN3JVYWZYY1dTTlJxMk16bEp1aTducjl5WGJpd2xKT0UyNzZIMkVseExYZ1VUVDNxRjlyUUFONHZ4NVFWMjZYQTk3WWdfazZybDMtWDlfLU5yMHUwd0ZqaHdaSzBMbHMxR2JTbnlyZGg5ZEtLV0VEdklzNkt3TjByYzZxSHBRTDZEM01iZVpIVmt5TWVDX2ZQVA?oc=5",
+  "published": "2026-12-16",
+  "collected": "2026-12-16T07:23:44Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 80,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "f13671291ec0",
   "title": "Deep Industries Secures ₹208 Crore ONGC Contract For Gas Services Over 3 Years",
   "publisher": "Sahi",
@@ -35,6 +98,48 @@
   "stage": "operational",
   "stage_guessed": false,
   "inv": 400,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "e6fb9bc06044",
+  "title": "ADIA, Vitruvian Partners in talks to lead Rs 2,300 crore round for Licious at flat valuation: sources",
+  "publisher": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQUctU0RSNXpxUG9ORXFGaUdpZ3RMX1dQUmhycGl2dnFKQU9uOGhIdFJPYUtwY1FoY3BBdVpya3ZXNHd1Y3NNelRYODREMHkzTDBkRkJoWjlkSnBIT1kwYXZHa3F5Z09sUVdzcl9OVDZmNmprdGR0dE1DSnVxY2FraFJLUFk0OXQ1NWNCVjBkN0xXSlpOVUxWQWNCLWI4ZHZEOWtfdGlGeGYxNDNPWW5MUmVBQWlIMU1ULV9oeFU5SVYzQnNicWNtVmUtMl9pYlNpa1JNRVdUcV9KVU5aOE1CMWZoVEhIOFV6WWlsMEt6LWlBcXJBNm5EbFNR0gH_AUFVX3lxTE5RZUVrd1ZRZFh3cXh3ZTdhd2tJNXU4b0F6cmhkYkdkSXlUNGlUSXdqdUw5bFpGd3NRR3NHU05QWl9Pa3VNMVhvSXJNcWdQNVVVNTJ6YW1QMWpzd0NiaGlwSFNGaUl3bDFYdEpNZVBqWFNYM1Etbk1hQzAtYTRDb2prVXlhVkdkTTRibFNPX2JvX3ZHSFZ4VEdIUExsZ1loWkxWam1QYmNxVUNucW1rREJlcjlPaU9nclFVWXc4QVBpVHdTUkxDOVRlREQxaHlYaUVxbUVwYUR4WjVaZnhxeUw3MmF0NU9TTmg5MGpJLXg5MmFxc0toUThpWW03MUl4dw?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-16T07:23:41Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 2300,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "24a83885699d",
+  "title": "Chennai ₹3,108 Crore Water Project: CM Vijay to Lay Foundation Stone Today",
+  "publisher": "LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ka0dlc0V6RnBNRjNRRVhKQWwzY3Flck1JeHVpdnJZTzNTZ1k1TGY2VDFSSzVzWk95My1ZVnk0WmhFZ0t2UTZTQlpCdUpnVXFEUGljX2RzdkNMd1ZIclRHeWh1OWk2cElWZWtYQXBmWVhfSXpQZzFwY0pBcw?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-16T07:23:37Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Chennai",
+  "stage": "construction",
+  "stage_guessed": false,
+  "inv": 3108,
   "usd": null,
   "sector": "Other",
   "levers": [
@@ -834,7 +939,10 @@
    "project",
    "vendors"
   ],
-  "confidence": 0.45
+  "confidence": 0.45,
+  "also": [
+   "The Financial Express"
+  ]
  },
  {
   "id": "113d9d49c30f",
@@ -1279,6 +1387,27 @@
   "also": [
    "CNBC TV18"
   ]
+ },
+ {
+  "id": "182ac01ef7d0",
+  "title": "​CAG Report Exposes Rs 168 Crore Paddy Shortage Across 14 Rice Mills in Kerala",
+  "publisher": "The 420.in",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2N6WERaYlFNYUVXYThrb3Q3TDRGS2ZCSzBKSHVpRC1JdFo4ZGRqT1ozM3pGcDFpMlc1WVViMzRtSFo1MHJ2MEVPTExUbEZmYi1LVEprN0RkeGx6MklmbEtnREhuRllsSzZZUkppU2hNNHVUb1U1cHNlUlV4U1NnRjZicVJ1b1BlX3lBbVBMeWxGS0tXYXZPR25EVDU?oc=5",
+  "published": "2026-12-14",
+  "collected": "2026-12-16T07:23:44Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 168,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
  },
  {
   "id": "9eb0388ea66b",
@@ -4428,6 +4557,27 @@
   "confidence": 0.5
  },
  {
+  "id": "67e8c06098d9",
+  "title": "Kerala Hawala Case: Car के गुप्त चैंबर में छिपे मिले 7 Crore रुपये, 3 गिरफ्तार",
+  "publisher": "Prabhat Khabar",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV3Rodnk2cDg4YU1zM05WZkxfMHJ0SXBxVHVPS3NSUG9KQ2tYYnU1WkRmTmRLTHpZaGE1NXhMWU5DX0FuSDVZRTRNbHRVS0J3YnRUQ1Q4aW03UGp0YUNIZTVIOVVfYUplZ3R4cTdhY1MycWl1NVJTaTF3Nm5aSFAzTVBNVTczTXc?oc=5",
+  "published": "2026-12-10",
+  "collected": "2026-12-16T07:23:44Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "b2b6ab70645f",
   "title": "Megha to invest ₹ 10,000 crore in Telangana EV hub",
   "publisher": "Hyderabad Mail",
@@ -6565,6 +6715,27 @@
   "confidence": 0.7
  },
  {
+  "id": "87289df179bd",
+  "title": "Kerala raises Rs 48 crore for treatment of triplets, sets example of humanity",
+  "publisher": "Daijiworld",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFdUR5OEFVUmU5aEZvTGstYVZEWk53LVhzeEpybi15OFdaalFEcW91aUJEWWlHS1d0X3d3TGtveUNUS1lPV2ZELUpsQktQREhacTZwMVhsR05HWmlwU2xkNHlWOTBTOWpYc3c?oc=5",
+  "published": "2026-12-09",
+  "collected": "2026-12-16T07:23:44Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 48,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
   "id": "06b4b49e300f",
   "title": "Telangana summit locks in Rs 5.75 lakh cr investments in 2 days",
   "publisher": "The Siasat Daily",
@@ -8225,7 +8396,8 @@
   "confidence": 0.5,
   "also": [
    "Gujarat Samachar",
-   "Social News XYZ"
+   "Social News XYZ",
+   "Perspectify"
   ]
  },
  {
@@ -13289,185 +13461,5 @@
    "employees"
   ],
   "confidence": 0.65
- },
- {
-  "id": "2a6304a32ae4",
-  "title": "IOC Approves Four Projects, Including Green Ammonia Plant",
-  "publisher": "GK Today",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGlEY2hjSXhnZlljWS1JSkhEdWxLYkhKRXNXa3VieUlCQjl6NEJkTmZxOTRidEtabW1BTVZhQ2tYeF9qZVVIemlnODdfRHZwVllfX19UeW9TRVV6VzNvaGhJUENlN2xxcWlPQkE3QUd0UUdoYXluNG9tOGtJODlBd1M1aUQ5Unc?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T07:59:19Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "4cf1f1050e4b",
-  "title": "Telangana's Rs 10 Lakh Crore Investment Aim As Global Summit 2026 Opens",
-  "publisher": "NDTV",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWFJwMVB1ejI4WkFKUENfQldxWmhNa0ltaWR1Tk9jVmNHaGdwU1c0R2QyVFdiSGlwcFVlRUVfN0VKV25PUFFJSXhqaFFPTEk1MXNhdmRQaVRoTDJvZi1RNUlWTldzbWtyRUZqSzFBdWVRTDhWMWZxM0QyVFVvWTZITFpzRlpMWWdYbjAyNFIyMEpISG42dUk0V3FYVTdtOGZUSlptd0JXSGR5NmdDdjUtcUtTRnJtQWNvMkRaSkRraTcxeXA5OUI5Q2c1VzhnQdIB1gFBVV95cUxQcmVlTzM3UFA0TXVtMThNbWZxTFZrTFFmY1J2dlhDTGMzTVIzdklYZWJqUnBhOGRGcEdodVo4VjM0T3FVZ1I0aXBIOWhzSUc2ek8wVENwWHUxZFlPVXdzV0hEY3RyMjB4bTBETkRlSGp3UmxiVDBBc2t1c203ZjVvbXA2Z0VnajVrYnNfeHlpZDFkSDhxRjFZbUtoY1RvTzY4eGkxZDB3RFd5MW5ZRF90Qy1FanZaUGtxY19ZQXNrWF9Ld0phVW1kdW1vV0xTZlpsVmdKSWln?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T07:59:15Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "operational",
-  "stage_guessed": false,
-  "inv": 1000000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "45a986f7406c",
-  "title": "Revanth Reddy announces six-month infrastructure expansion drive in Telangana",
-  "publisher": "The News Minute",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVQ5Tk1MZThwV2dGSmlrNUY1WHh4TmNEWmxrU01LZVpGS25iOEdHQ0lhSXN6SFhTZkJWUHpPVjh5M0EyOGh0ajktRUJDSUJHemhhT2ZkU0xLTW0ydFVSck9kb0FUUVhaelV3UHVDNVlHM1Z1X1c0amJPS3gwTTFwVVg3cVhvNXpXRVA5ZDlEbW9ndzZnWmZPMHR6Uk1UZVd5TENha3ZfNGZDbmlfRUxJZjdodVlsZlRX?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T07:59:15Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "f2d3e6c78c6b",
-  "title": "Rs 7 Lakh Cr Investment, 1 Lakh Jobs Anticipated: Vivek Venkatswamy",
-  "publisher": "Deccan Chronicle",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObXV0WFNvVlA0VHJRZDdod3JiTWR0LXhwTV9zMS1DZVk4WHVNR1lYQldKOFpLVkNHRW1odlpVS295eE1FeGRpb21kM1NNekpLWlNucHdBU2dSbS1xS0Joc21LX1FhbHJ2bXg5dlJYaW5oMkxUMkpzbVQ0Sjg5SUFYWklhV29TVl9VNE5ac3BZMmNRS2dCeFJka2U0QXJnU1NEdTU3YkFWazVYcmhKMkFSOWtWbGVZRUNob1JQcGRYUllwNkdCRTlNdGFHNGpnd1Zpc2ZCNHBrdjduMEg1Z3Q0cVhJVzdTVUFXNUthZHdn0gHzAUFVX3lxTE5KQ2FiSkgwV180YkZPOVVIVW1vQXFwRHFiMV9ZYmtDSC1acG5CaXVSV3liSnluS3RIa2ZORGpNUDNVVlFkYTF4SFlRZlJhaVYzdC1jNExsTjFXZUtGTk9LUkIyVllDNnlsSElDeFhlNEIzNzFpSmhuMjVmbTQwWV9vN1lpUlEwT01FVWtHdHA2V3hDY2psXzRjS1BaYldNV3oweEZOWFBjSmZPM2JFR2hMandIZy1mUEpQQTVQX1QwSXJSejhPQVc1eVY2M2s1RVhkdmp6NjdvQ0RDQWZrRDgyUms2RWFKUDJQblZocWozUG51RQ?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T07:59:15Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
- },
- {
-  "id": "26a7bb6f0b0f",
-  "title": "Telangana Seeks Rs 10 Lakh Crore Investment Potential As Global Summit Opens In Hyderabad",
-  "publisher": "NDTV Profit",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZDdycGNqRklIa2Vzb2VMc0VvSE02WmJQcXRueFFOM3EyTGpGb2hwM1FZX1pBNEpLeVpHQURZWlFmXzlraElhVTlkejNwWlZyUHpTbmNHb3piWVhpd3d5cHo0aU9aN3hCaXdQZFAtdm9pU3BXRnZ1a2ZtUVBiSUJUQTdmSlNFM2R4ZzlrT2xiN3Y3Y29raFFBemt0RmNkVHJMY3pQaWxVSTB2cEI2aUo1dTVpUlpleHhTeEtGb1MxM3FxZHhaYm9HbS1PUzQ4bXfSAdcBQVVfeXFMTTRpLUNwVEs3ZlhFcXl2RUVIZDV0b3pueW5BaDNQYXZGR1NJUy1ITDN4ZGJiM1hKX1JZRXFyUXhGVHFlOE0tTzEtYUpkN2lDOVI5bnRCdlNVbWJaLVJzQWxPVFV1aVNxcVNhVU9OS1BQY3hUdkhIZGZRVjNwbEFXeDE4WC1Lb2JlY2stQ25aYTdqeEY1YUwtbkd4cFBvUWxoQkk0YTlkUnpKcUpIWExCMENjSzVSNHNCejlKQmxlQ0hvN19BMlFEYlh5dW9wOFZtY08zM3JUbG8?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T07:59:15Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Hyderabad",
-  "stage": "operational",
-  "stage_guessed": false,
-  "inv": 1000000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.85,
-  "also": [
-   "NYOOOZ"
-  ]
- },
- {
-  "id": "c1b645b174f7",
-  "title": "Telangana expects Rs 7 lakh crore investment at global summit",
-  "publisher": "The News Mill",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWNRWmtGdUNpSGQxSjZxUjBMZU1Oa1BtN180MnlTM005VlUtNTMtUDFpcF9XejAzWmpVVi01NVRxX2ZZcURWWnN1VHdkbXlaRGcyc3o5b2tLWHpEUWJfd2JXT2F2dFVXR012eklLTnNLaHcwMHQ5b0xXRGczWk9PdjQ3dDlrYXFoSzVYaE10OGl3SjU2RGFRQURB?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T07:59:15Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 700000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7,
-  "also": [
-   "NDTV",
-   "شبكة تواصل الإخبارية",
-   "The Pioneer"
-  ]
- },
- {
-  "id": "0e0b03464d96",
-  "title": "Invest Telangana Global Summit 2026 gets underway, anticipates Rs 7 lakh crore investment, 1 lakh jobs",
-  "publisher": "Big News Network.com",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ3prb0hiS1dFQ2xTTS1RZlNUZ1l0bzJ4dVRRM05VTXp1QjVNVkpTYWNsdGlWYWppTXg4dG5DUy12VWlCVlZUcHZyRkxSMjZMTHZCUlVNRWJGYjREaXZrY0JuTnhDYWVOQVlOUzdOa0E0cVRLRDktbVhvdzgyRUt4ZF9jbXFOMS00NUpFRGthcDByZVlnYmhkQW1ER1NzdG04dFcxQ1hYbVNVY29ZajJBTFlSM0FOVlFIaVRSNVQzV3FRQzF3RC1mV3NSUTFnNVNDYzFQRXdQY2V5ZTlFNGJR?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T07:59:15Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 700000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.7,
-  "also": [
-   "ANI News",
-   "Moneycontrol.com"
-  ]
- },
- {
-  "id": "b4e5036f0b04",
-  "title": "Telangana aims for $3 trillion economy at global investment summit",
-  "publisher": "The News Mill",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONEtiMHRBMFRPWl9MN052X3A2d2JQS0NwMUVTNkJPMzl0RmFBckYzWk1ITnMxeTVlU0VNRnpkMlQzX0JENkllOE92LWo2VWhYaXlwYThHZ2gxYzhoVHcwUklVZ0wxZnN1LXNFdS1xcktWWm05LVkyWmdYRUlxTldWeW1zc0ktS1ROaUxhVTVJSVZMa1JDcno1QkZ5YXNaalk?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T07:59:15Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
  }
 ]

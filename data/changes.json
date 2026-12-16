@@ -4,6 +4,25 @@
   "bank": "SBI",
   "name": "Compare current accounts",
   "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
+  "detected": "2026-12-16T07:23:27Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "removed": [
+   "Limited Time Offers - Unlimited Joy",
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "sbi-ca",
+  "bank": "SBI",
+  "name": "Compare current accounts",
+  "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
   "detected": "2026-12-16T01:30:12Z",
   "kind": "changed",
   "severity": "pricing or limits",
