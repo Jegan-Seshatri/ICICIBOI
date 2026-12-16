@@ -1,5 +1,68 @@
 [
  {
+  "id": "02e7a80e1949",
+  "title": "Delhi Capitals sign England's Sonny Baker for Rs 24 crore; pacer becomes IPL's costliest English player",
+  "publisher": "Kerala Kaumudi",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFFiTnFNa2RJT1ZXcWoxR2otWkdiNDFMM0hsUXVlbzFYOHI0OTVUaEkwaE10b2JfdW5pVHZER3BwSjRKbTdCWU84QXVQVDVsMm5LRTVxU1BXN0VNX05feGpLTVZrWHJxbXNfWEV0eFlBLWJJUl9UVkE0NlQ2NUl4bVV5dG9GQ1dRR3BtXzF3Y3VfOUVJS0xDUEtzb0RPb09INjlwdFZOSW1qa2NaWEpzcXhn?oc=5",
+  "published": "2026-12-16",
+  "collected": "2026-12-16T21:56:41Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 24,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "984538b6123a",
+  "title": "Uncapped player sold for 19.75 Crores! Siddharth Joon creates history in IPL - SPORTS - GENERAL",
+  "publisher": "Kerala Kaumudi",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFFUZWFLUm0zWm1WS2dIY2VkaVpHMy01SkdPazJIQ3VGNWsxUVhTR0tXbUd3S2xKOTVBYm5pU3RfTHE4bmcyenFoeFhrR0R3YlptckczWW1Kb25LSWdDU09qb2F2dGtvMnBXUlhhUEpzcUhFU251TjlodXNqdlhTNEJzUTk5UHdkaFVQX19WMzZKUTJRR2c?oc=5",
+  "published": "2026-12-16",
+  "collected": "2026-12-16T21:56:41Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "4b484be3eaf2",
+  "title": "SIPCOT Industrial Estate Near Parandur in Kanchipuram: ₹2,000 Crore Investment and 5,000 Jobs",
+  "publisher": "LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00X2FwcDlFcUdHZkhzdFBKaTRrazdXN0tiSFFiUllnb1N1QjJNVEVwaGFGYkpCc25NNU1kYi1CNVFObDVmaGlzQ1RPejdra1VaVGV1VFF3UmNyRTBpd1N1WU1idjJmYV9hNnBmRnJtRGU2Qjg?oc=5",
+  "published": "2026-12-16",
+  "collected": "2026-12-16T21:56:34Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Kancheepuram",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 2000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
   "id": "ad543388a210",
   "title": "Bengaluru - Chennai Expressway: Fresh ₹633 Crore Tender for Stalled Arakkonam - Kancheepuram Stretch",
   "publisher": "LiveChennai",
@@ -559,7 +622,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "Zee Business"
+  ]
  },
  {
   "id": "9c5c46b87400",
@@ -796,7 +862,10 @@
    "project",
    "employees"
   ],
-  "confidence": 0.5
+  "confidence": 0.5,
+  "also": [
+   "Utkarsh Classes"
+  ]
  },
  {
   "id": "0bfc6834514c",
@@ -2265,6 +2334,30 @@
   "also": [
    "CNBC TV18"
   ]
+ },
+ {
+  "id": "ab3008bd51b2",
+  "title": "Steel Exchange India announces Rs 5,194 crore green steel plant expansion",
+  "publisher": "Manufacturing Today India",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4UWFLSW9teGljaTZjMzZ1UXUyOS1Za0FFVExra2lMM3FDeEJhS1pZWDNlaHgwblJwdFFtLWJ5MHJfcUV1VGc0RXNKSXAxMEk4YkRqN29RUm1MdFRZY3NLYWtSUm1oSmQ2dWNSTXhGVk9qeGstdEoyajhqVQ?oc=5",
+  "published": "2026-12-14",
+  "collected": "2026-12-16T21:56:06Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 5194,
+  "usd": null,
+  "sector": "Steel and metals",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade",
+   "employees"
+  ],
+  "confidence": 0.8
  },
  {
   "id": "4637101e011b",
@@ -13272,92 +13365,5 @@
   "also": [
    "Maritime Gateway"
   ]
- },
- {
-  "id": "c17daebe1688",
-  "title": "HSL eyes Rs 32,000-crore expansion in Andhra Pradesh, talks with Italy’s Fincantieri",
-  "publisher": "PSU Watch",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZlN2YTdLMFAyTHZvb280NHhZWjU5ZXJjYmR5UmVSN0g3eXZ2aTVHU0hXY1lDWHFrTDhDQlBidlRsWTYzXzJzNDRDVmNfZG94MFVOcnVqbkhHeTdmQmtBYzNuUEJlSldDbEp3Q2hDVmFWVzVna21VdXkyeTN4b2NRaWdlUTJlZVFEUXFEWC1FTVA4eTJfT0V2WEVqX1U3S2pXRy1VQkVSRmJMbjlnZHp4Q2w1UFTSAcIBQVVfeXFMTU9ENm91NHhGRHR6MC02clVYN3MzdnB0UXdVcElLRjVtNUVxT19ha0VOWFZfZ2VnYlNvcDR3TU1EaW5renhBN1o5LWxZdllJaXd0NWJLV01PekVMY0gtUDJpZkxucDNYakFUX24xZnBQN3k3MzZFSzFIMG04YU5ISzNkTWFzb0x4c1FqYngtUWJNUXNzcWZ5WmsyazMtd3ZfNkdNcnFLdldKdVBzb2F1ak9QVmZENk1uMEVLSG1LNjNyalE?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T16:31:15Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "4183c99ee1bd",
-  "title": "Interarch Building Solutions Raises ₹175 Crore Via 58.33 Lakh Shares At ₹300 Each",
-  "publisher": "Sahi",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdkgxOGQtdEV5am1WbVJ0TE1XZXY5OUlmRUtQQTlDbktLNTVZNU5qWGxFMGowS0ZFYzYya2ZTb2tJU0c2OUJNWl9JVVhwMHRsR1BhOHBoaWxfcmd4WVV1eWZGV280MGFvZ19DbExlTFNTV2dTY3pQcjBSeUV1WWFHa2xUb3RXakRSYTFkZHl2cG1jYTF2amRiSjQ5aDl4czNud2NSNTBqU2VsR3c?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T16:31:15Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 175,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "fff3bfe09d3d",
-  "title": "CSL Signs MoU with Kerala Government to Become Anchor Industry Partner Under PM-SETU Scheme",
-  "publisher": "Indian Masterminds",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnc1dGYwQzlDdTF2OUZRUTRNR29XSHIxMk9SSDhQdGY0LWc5ZVRrM004RllaS0NJdVllTS1GWlJ6Q0xRdWNRY3ZwWEZqMGhLOWd0bmxyR1hka2VBSVI0Z2VGaWI4R0RLZjNseVM0SV9CTElhUjlGVW5WUnFuN1U2THZHSGhjSllGQlNmR0RMcTM4T0NFbnpqYmNVYmNDbmV4Z2ZZeE41czdWN3c?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T13:45:44Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65,
-  "also": [
-   "PSU Connect"
-  ]
- },
- {
-  "id": "323978718c61",
-  "title": "Lalithaa Jewellery Mart inaugurates 69th showroom in Hubballi, Karnataka & 70th showroom in Belagavi, Karnataka",
-  "publisher": "Howl.Link",
-  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4yVllBdzJzcTM0Wll1RFpPcGt3Qk1nWExNMkdMMDNZRXlYNndiNkdoOG5zTUJ6LWdmNzhV?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-07T13:45:41Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Dharwad",
-  "stage": "operational",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.65
  }
 ]
