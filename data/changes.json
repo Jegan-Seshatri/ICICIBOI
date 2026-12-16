@@ -1,5 +1,23 @@
 [
  {
+  "source": "sbi-ca",
+  "bank": "SBI",
+  "name": "Compare current accounts",
+  "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
+  "detected": "2026-12-16T01:30:12Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [],
+  "removed": [
+   "7.50%*"
+  ],
+  "fig_new": [],
+  "fig_old": [
+   "7.50%"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "hdfc-ultra",
   "bank": "HDFC",
   "name": "Biz Ultra+ account",
