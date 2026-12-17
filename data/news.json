@@ -1,5 +1,68 @@
 [
  {
+  "id": "cc3f340283d0",
+  "title": "Railtel wins Rs 35 crore work order from Kerala State Information Technology Mission",
+  "publisher": "scanx.trade",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVUdNeEM3OXg0TGtHbExyd3FkV2F6MHVrZnBhRTNOV0F6cVNyNGFKMWFBVW5kTG5DdGc4MHJOcmhpQWg5R0pOZURzOHRvcXRWQ1JaNm11aHpHRGlreXktbGlmQW9UektUZXFWZFNoM0hlSXE0ckEzMi02bnBXUjJkRzFVdTg3NnhnWUFtX2M3M1RZYWZJZ0dGczdWNmJwRlF5QVpYX3Jvai16aWdzTFRXNVNRLUpQRDIx?oc=5",
+  "published": "2026-12-17",
+  "collected": "2026-12-17T21:54:43Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 35,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
+  "id": "d8a000342f41",
+  "title": "Karnataka Dy CM lays foundation for Rs 5 crore minority college",
+  "publisher": "The News Mill",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemhMVzloMldMSGZDSi1ldjlhQlRnRGdPWmp5U2tRVEJKRG00bm9JRENtLWlWNEFvR3NqN3o1VkhDR3FYbVYxWnhGUllxYnhYRWhiRTAySFRQYkZHbmUzbDVibTFmemVpM3FEWS1RdDh1Z1J4N3pjWHMxRF9USlFaNzMxbEFlc0NsTzBMeVFsUFp1NFZ3aGxMRks2UDY?oc=5",
+  "published": "2026-12-17",
+  "collected": "2026-12-17T21:54:39Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "construction",
+  "stage_guessed": false,
+  "inv": 5,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "107fbc56e0a7",
+  "title": "Visakhapatnam Economic Region targets ₹8.5 lakh crore",
+  "publisher": "Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSHBQR0ZDOTBibWdmNkRJUzBycmIzQ1ppeVFpWkpOUzROcEctY0Q1UElCRnllSS1YU1J6X0JNdXBleXA2UHZVZ24zaEFDTm82UUJzelpubWx3bVdWaDN3Vzd1RjA4Yk9RT3V5NjFJNGR2Y1VGVm5hMWNMd3ZEMERseHlUQzc?oc=5",
+  "published": "2026-12-17",
+  "collected": "2026-12-17T21:54:29Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Visakhapatnam",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 850000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.7
+ },
+ {
   "id": "b51a083c94a8",
   "title": "SEIAA grants environmental, CRZ clearance for ₹8,707 crore Thiruvananthapuram airport expansion",
   "publisher": "ET Realty",
@@ -82,7 +145,11 @@
    "project",
    "employees"
   ],
-  "confidence": 0.65
+  "confidence": 0.65,
+  "also": [
+   "ANI News",
+   "Public TV English"
+  ]
  },
  {
   "id": "9c3969ee504d",
@@ -2438,7 +2505,8 @@
   "confidence": 0.65,
   "also": [
    "Dailyhunt",
-   "The South First"
+   "The South First",
+   "ANI News"
   ]
  },
  {
@@ -2485,7 +2553,8 @@
   ],
   "confidence": 0.45,
   "also": [
-   "The Financial Express"
+   "The Financial Express",
+   "DT Next"
   ]
  },
  {
@@ -13295,73 +13364,5 @@
    "employees"
   ],
   "confidence": 0.5
- },
- {
-  "id": "35a46b30cd29",
-  "title": "Ultraviolette Invests ₹779 Crore in Hosur EV Plant, Targets 5 Lakh-Unit Annual Capacity",
-  "publisher": "Convergence Now",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNEV1QmZ0cGg3TnFPc29NT1k1NmNLc2loWG51U0NONkt5OFdOVy1HdHUyQjRLWkJSdmpLcU9CT1NhRHpLSnlSTlZUampOcERkVzh1MmRwU3dHTVZhb1laYnNnTTZGN3MyVV9TYjB1em45b3hRY25BT2FTdWpHOHd3UlJYZ1ZuLUlZRzFjTHJpM25LajEwLTktd0ZtWEk5b3FYbDhZTGFmX3ZwRFJmbHFWaDVDLV8yXzdRbmt1TkhISG9fOVlkeVV4YnJiN1BjTkt6aGc?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T04:29:08Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Krishnagiri",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 779,
-  "usd": null,
-  "sector": "Automobiles and components",
-  "levers": [
-   "project",
-   "vendors",
-   "employees",
-   "trade",
-   "ancillary"
-  ],
-  "confidence": 0.85
- },
- {
-  "id": "90d4094be0d0",
-  "title": "Apex Data Centers plans to invest Rs 85,000 crore for 1.2 GW data centre campus in Telangana",
-  "publisher": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPejBoSGRrTDlhcVhQVHlYNkIyUGxxeWptMDM4ZzRBWDVCMHhBQl9fVnQyak9iNUFCTnZOM1lnZm5JQ1ZVekZLWUI0OUZsWHVpQWdCeEVqM1RHZVozYnhCeHkySE5wQU9BY2ZoVi1YaW1ONnRPbmZ3dVpoc19GOHh2UG9JZnBueWFYWHVBWGRyejJsLWYwMU5DOUw0VFB5WmQwTDE4UThMWFB5N3ZFcmNIZXZxZE1XblNqcWl0LWFJSkpSSXRNOTFsQXpMTVJxUXhiR1haRGNXbkxDSVhRb1JQSWNwTDQwUGI2Y1hkemYzbVI3UlnSAfgBQVVfeXFMT0J2Qlo4Z21lV2lRZDJQcGF5MVF4Qm5KeDBZZXhhWmJxbUNqWnVaNjUxZ1cyaV9tUmJYTk9pS0J2SkZMcWZWVmV3YXlxRHFRWFVkM3lJOC1Dek8xdkd5UGltYTk4TWZHYWpJWFc4bXNXR3NmcGxhd3A5cTBvTk4yYVF5QzdoVHVlYzdNSmdZYnJuSHNwbzlDa2RQTVJ5QjdBT0IzQk9Yejl2Yk96LTZXTHNac1h1c2ZDRGxSbTI0N1J6dnJvZjhnNjctSzMwemRuVndGOWp0VXM5ZUtWdFdiMDd4WURwZUhReEdURE9qZ1AyUTJhMmVuMW4?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T04:29:05Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 85000,
-  "usd": null,
-  "sector": "Data centres and IT",
-  "levers": [
-   "employees",
-   "project",
-   "contractors",
-   "vendors"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "01e8c3bf08e3",
-  "title": "₹10k crore open-market borrowing for KIIFB loan rejig: Keralam CM V D Satheesan",
-  "publisher": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMlVZTUh4cUtxY0ZUZi12N1NkeEhRaVNtZHpCNTNkMkpJeTJMcTJPdmtlOHBISUM5aTdKZUNPU1dPVmE5UGtOZ2NKbHlMeTRsRmo0WFlCdlB5V2lvcENYRXR6dFE0N2JYc05waVkxbzN4S1VZREd4WTRqX3FfM282NFA4a0hNNjBUWEVtRkZYYmRHSjZQOXBBdGtCZGwyTC1RZ2R5ektMZ0RrOTlIMnJ4WndYNE1GRElpcEd5aGc3MTBiUVp3RzZhZTdTbkZLZUpJd25PX3hXdGoydjdmYmJFQjJ4S1k1STZxdUJjTTRiQ0ltelVvUVHSAfsBQVVfeXFMTWFYZDVBemowT05pZUZpWmtVWjk0R0FkQzJDbWlySFdvYzNkWXZjNU9EOG1yeWJ6SVdmSTZreVdFRWxzWERNZW00aGQtMlM3SlU5NTZFSDlzQVYyTWJ3cUpYMm1iZHNIR1BhYmhSYWxzZG80emhfQU1GaDVpbWVqQUIyNF9rVkhrbXdsSW1TWTkxY2N2dDZOUzQ3S1BWS3B1Ujdob0UyUVViRXBqSGlFcEtfdFBFZC1nem5wV095c0FVb2Q1VV9FdUNDVktkUnBSOGtRYm1MQlZWaFpCMV9lZkhLYmd5Sm5lb2VBVzUwcHRQNjdENWZ5LWs1Q0U?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T01:42:21Z",
-  "verification": "unverified",
-  "state": "Kerala",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
  }
 ]
