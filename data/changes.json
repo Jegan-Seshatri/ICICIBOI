@@ -1,5 +1,23 @@
 [
  {
+  "source": "idfc-compare",
+  "bank": "IDFC FIRST",
+  "name": "Business account compare card",
+  "url": "https://www.idfcfirst.bank.in/business-banking/Business-Account-Compare-Card",
+  "detected": "2026-12-17T13:20:52Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [
+   "Current Account Customised for your needs"
+  ],
+  "removed": [
+   "Customised for your needs"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
   "source": "sbi-ca",
   "bank": "SBI",
   "name": "Compare current accounts",
