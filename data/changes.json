@@ -1,5 +1,46 @@
 [
  {
+  "source": "sbi-ca",
+  "bank": "SBI",
+  "name": "Compare current accounts",
+  "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
+  "detected": "2026-12-17T01:23:51Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "removed": [
+   "Limited Time Offers - Unlimited Joy",
+   "COMPARE OTHER ACCOUNTS"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-17T01:23:48Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "926 Views"
+  ],
+  "removed": [
+   "901 Views"
+  ],
+  "fig_new": [
+   "926"
+  ],
+  "fig_old": [
+   "901"
+  ],
+  "verification": "needs review"
+ },
+ {
   "source": "axis-ca",
   "bank": "Axis",
   "name": "Current account variants",
