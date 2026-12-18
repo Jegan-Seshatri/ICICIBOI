@@ -103,7 +103,8 @@ w.e.f. 15.06.2025
 for loan amount up to Rs. 2 lacs
 8.15% p.a.
 for loan amount > Rs. 2 lacs up to Rs. 6 lacs
-9.95%
+10.20%
+One Year MCLR is 8.95% + Spread is 1.25 BPS = 10.20%
 w.e.f 15.12.2025
 Varies for different
 Agri Products
