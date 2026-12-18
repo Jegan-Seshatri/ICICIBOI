@@ -1,5 +1,112 @@
 [
  {
+  "id": "5c45ff65b267",
+  "title": "Thiruvananthapuram airport’s Rs 8,707-cr expansion gets environment, CRZ nod",
+  "publisher": "The New Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVWVtMV9WNE96aThtc05XVlg0WFNiTDNXV04tdnFFd29FRDFHQTh2TUVTZjUwYWd1X2xOdS04c0lWNHYtcDZHWkxDVkgxV1ZqX2Z1SUIwdWFCMXRZQXJCR3Z6YS1HVU14bTl1YU40ZG1BTGhDcUFXSUp4bjhoS2RNUTRMOVFBVmFFM3VuRUxnZGJvZGpwQzlNczFqa1RFdXhINzFFeno2NWROSmIxN3VTZHBYcmdxaWtCOFRmWnBmd3IxdlVWcVdDS0JHVWHSAdoBQVVfeXFMTVNyeUludHRNMk9XWFVqYjEyanU0dEUxanpGdUJIa2dVZllLWTJWNjg4aGpnVHM0eGRqZkJrUTZBdDhmNTN2aTZqSXk2OGRvX0l1NmJnY09pU1JoZ2pKY1BPNWJvLUdKdG9IUkQyQzZJU1Y3c2pWX1JyUTNtdl9nQzhPOVVhREpiV0p4bzRFTlJNUnZ5b29sUmdua0RGQWxleC1NTG5GRno1UURlaGdnQWR4QUpZWmZmdVIxdHRXTkZiWkd4S0lsLUJsbC1EZW9zcU8wZXhwT2UzZnc?oc=5",
+  "published": "2026-12-18",
+  "collected": "2026-12-18T04:03:42Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Thiruvananthapuram",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Infrastructure",
+  "levers": [
+   "contractors",
+   "project",
+   "vendors"
+  ],
+  "confidence": 0.8
+ },
+ {
+  "id": "e54117e53ae1",
+  "title": "Cow Group proposes ₹30,143-crore SpiceJet revival plan",
+  "publisher": "News Karnataka",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkNvU1dNUTdWOTFBdFJvLTVLZURVVnM3X0NHMDY3VHBmN0ZNaE1RTzUtRERTOWNCelA3RXZFNU5oY2hmdVJUWmQwR2J5NHRrY2U0ZG94VHgteFNZelVna05NNl9jZUJVWDVxYXI2NndyNWRBQkE2a04yM3hNSmU3dTNsZHdnN3RpekJBeUdPMnJRa1lNSm8wU3dLa3lyLUtMc2tXdGpoWm8zUQ?oc=5",
+  "published": "2026-12-18",
+  "collected": "2026-12-18T04:03:39Z",
+  "verification": "unverified",
+  "state": "Karnataka",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "5c93d11c80ad",
+  "title": "Krishna GVK signs MoU with Telangana for ₹400 crore five-star hotel project in Shamshabad",
+  "publisher": "Hotelier India",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaGpmNGlUM1FRdmJ5QzhoWDNHOWZGcV9HcXBudUNyU19ndTdhbWRpaE5GZnRGczdKaXl5VzJpbjV1Q0FoeTIxTGo3ckVWSmRiY2ZOSTlleGYxUHBkQjJDd29TbTcwT01oUER6WG5yN083SDgzX0tCWlJVRmwyQkVrbTZSRk5ROHNpRzJqcl9BNm1kWWNfLUtjbHNhSGI0Z28yM0xsa1FhSGtfWkZJbUN0S1hJSmVnd1VuN2FhVHJ2YjFtS1NZNlRNTDR5MmtlOFJ4UHFQdw?oc=5",
+  "published": "2026-12-18",
+  "collected": "2026-12-18T04:03:32Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": false,
+  "inv": 400,
+  "usd": null,
+  "sector": "Hospitality and tourism",
+  "levers": [
+   "msme",
+   "employees",
+   "project"
+  ],
+  "confidence": 1.0
+ },
+ {
+  "id": "ad6b1b8a3304",
+  "title": "Minister Lokesh sets Rs 8.5 lakh crore investment target for VER",
+  "publisher": "The New Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa2tyZUtxeUhDZHJJMVRBdDZ4dnM0VFQwaHJFeTJjMWtIZ3JTWkVIZ0FfNk1TLVJnRENGZHczSHVCbWxiVTZfMEFjOUtrUU1sdFF2SFhyV01GNnRuUzAxSXJ1ODMwZTFZU3dRNk1mcE16aWNEWXRYY1N2RG9Bc1lsaUowYkxPN3NrbUExd3B5cklnYU1ZRlBxSFphWHJibTYzcGlBb1ZoZ1M0QUlXN3QwNlp1ZGJLTGNOT0ppOUZjVVlwN3FSZUNFS3B30gHXAUFVX3lxTE9mNGlkQlF4blNhNksyVTc4d2VtMTZxMkt0cGdmYkRoY005aFZ5NHFEMm9KSER2UFlHUVAyR3hkMXlodm8zOWZBMmN4enFZUmdMSDFBR1U0b1M1U2JtZjlVV3FoTXVySlpXRllRYmdWcFhiZE9HWkgzcndscHZseEJKT0VYdWU3VzhuS3c1SUxCeUZ3bGF0dGwyWjlCQlhVdGxDY0tydDkyaEpNbnVNbUtLbklzdEg2YnVXbEF5VkkxTHhLXzVsRXhkVmZ6X3I5TVJrVnoweUhV?oc=5",
+  "published": "2026-12-18",
+  "collected": "2026-12-18T04:03:28Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 850000,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
+  "id": "5962575634e6",
+  "title": "₹1,270 Crore Investment, 7,000 Jobs in AP: Nara Lokesh",
+  "publisher": "TeluguBulletin.com",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUEtcThJV19iNXZEQXFLTHVkdVlMeE91c09pVWRFZGFRTXlqQ2xXV29sLXhhWFkzXzZuNkMtYjRUQldyQ1lOVjNtMkRLWDVPZDdkb3BFcVV0M2dRcVRxdHB6NWZiUWE1cWtwenNvbUxDV3h5MnFtZGNhVEFqZmZMbml4ZnJNdGJqZWhVUzIyRzk4T0dfb0dSVjZ4eW7SAaIBQVVfeXFMTzAtd1FYSlVFOGQxYm5EUTZXU3pDRTczeE5sclI4eHpZMVZFVlZNeGZ3dFhJQXpNWWV0ZWZMTV9NR0dTcHY3Q1l0ODR4ZWhMdDdXNW9vbXNwLVByeC1BQVJ6OE92OU8tZ1VhWEhDdnlYTmt5ZnEwQjlNNFlIT3ZZX0RkRm5DbFoxbGFhOWI1Z1VPUGZRNkhYRGRsbGVzTXRCZHlR?oc=5",
+  "published": "2026-12-18",
+  "collected": "2026-12-18T04:03:28Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 1270,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "c065de97c6ea",
   "title": "Domestic investment left untapped — 600 tonnes of gold in 700 locations across 12 states - INDIA - GENERAL",
   "publisher": "Kerala Kaumudi",
@@ -13253,116 +13360,5 @@
    "msme"
   ],
   "confidence": 0.45
- },
- {
-  "id": "1fa183759c80",
-  "title": "Steel Exchange India Secures INR 1,715.50 Crore Incentives for INR 5,194 Crore Green Steel Plant",
-  "publisher": "Tube & Pipe India",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13azhsM3NTZmNYV1RGVjBrMjVLdS1oZlE3bHEtUG8zaUdUdkdvYUc0aElTOEZpQWE2bVdIZGRoMVdyMDhkYlRFbFNiOWNobGVCckJ4UldoZzBJRDFnSVFyV2NqNV9jTzUz?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T13:40:43Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 5194,
-  "usd": null,
-  "sector": "Steel and metals",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade",
-   "employees"
-  ],
-  "confidence": 0.65
- },
- {
-  "id": "9215194209ee",
-  "title": "RBI's account aggregator expansion could boost small biz lending, improve loan approval rates",
-  "publisher": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb2xPbENuVVhmR1lzVkphVTAza00zSzB5MUZsenhIdGdMREVocjAzQ05ZZ1NtOG03OWp3Zko2dGF2UGdHT0hRX2hnM3N6eWxubG1hTWpHYnhlT29MMzNXQlVuLVpqdzZwTG1QWTlla0czdFZ3V2tjemZLNFlsTFVtaVA4a0M3UUd1cEtpVV9kdnBuRFpOTWRSZ2VQYlNnVUdPMUtmeFlDWlBjTjVLRi00U1RuZGZRODJtck5WdGlRdGgxeF9wUXNWV3RUZFUxN1NiMFdkakQwYzAtX2lNMW90REZ5YmtsOGlpdmJGOTE3UjDSAfYBQVVfeXFMTVNQRkFXT3V2TkF6ckhLay1jcVhKOWtyWEZFVTFFQlY2VnpJVE5teVkxbDI0dUpWUEpkT3RORUVhNjFPR005Y0tNVVJQWFNMQjhYTEZhVEVqVUxUUmZmQW1SelM4QV9ZT1lic24zSURLNmd1MUU5amk5Zk5zTkNtUkN2TU1fSlZKWDhTR2lMWWs4bURVNXcxcGswTUREMEw4RXBicnpIOXdOMGhxWmhwbE9faG85ZEk4OThWR2tvcTEwQUsxbXoyQWc5T2hlSk9veDRLRWZ2Q0NWNVVwclFrT1Nnd0RSRmpOclA1RVV3Tzl2VUlucjl3?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T10:28:15Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "approved",
-  "stage_guessed": false,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "6bfdd530df6f",
-  "title": "HealthQuad leads ₹105 crore investment in cancer diagnostics firm PathnSitu",
-  "publisher": "Business Standard",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYWtYUzZZQWJHVDFScV9LSWEwdXVVc2FXRmRLdFFNV2JERGl2YmQxa1M3aGRpcmhKSTlJcjhMRmRUN2FZa0xVbjhJVWtrRFdJQVlwZlFSZXFHbklmcHktZmR1MGc2aFVNTkZyQXRUMjZ1enpEamNHQUFlQWI5LVdmeU1EWExCSWNBclI4VEdkRm42OWl1ZWlUMWpMbmNTTFdJTzdGN055RmdjMHgza0pyQzd3WkFqeXZfQzRGQUJWTnNPTF9ZVFlpeW9WYXphaGRYQTRnT184RVE2LU51a2FhREhR0gHnAUFVX3lxTE4tT09PRkNiTkJiSHc2cjFNQ25teE1MYllRYjItVDBRWllManRHTEp3ZUVtMHlUdFV6MV9fRkNreUxmTlp4b2pyQmJTMU1NWTU1WTJTWi1jWHdXcHFTbWRTdzA3Zlc0eS1kZE9DbkZMc2k1by1SQkZCaENDX0ZiV3Vtam5IWHRDX0RLRnI4NG5QQXJYZFRybGVIRHFtakxkQ2Zld3JqVTRGX2g5bmlHdE9FamI1MHdTWXR2eEJ1dlVLZC1kY2s4UlBlbmt4M19KdkhtLTNVd2ZiamJJcjRIQ3JCcmpQUERxWQ?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T07:44:04Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 105,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "10582fee3b05",
-  "title": "Steel Exchange India Limited targets 1.5 MTPA capacity by 2031",
-  "publisher": "Multibagg AI",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcFJOYXExTkZMYVROYTJfbDNBbWd2NUMtSWt5V05XQzh6WjNMUzdxNU9qekpwUVFSc1JyeUZ5RGlFV2R5d0VudlFZOXNqMGxWR1JpWEFZV2dNcGpmNUEzanRtcDhfTG1DYU44LVU3cHdmRzEzanZtZGdQNm5Rd1k3bTlVY2J6Z3NFTDg0Nkx6d2dPUjFFNC1qcmFqZWlTT1FxaWsyY3FnczNKWUlsV1RzczZ2WDBRMVVfUkVYY1djb092d3dLaENPMUdoMUZRUQ?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T07:43:53Z",
-  "verification": "unverified",
-  "state": "Andhra Pradesh",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Steel and metals",
-  "levers": [
-   "project",
-   "contractors",
-   "vendors",
-   "trade",
-   "employees"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "955087caa88f",
-  "title": "Karnataka Seeks Centre’s Help for Kalasa-Banduri Project",
-  "publisher": "urbanacres.in",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMNFhHc0RESUVvcGhFRlpUTk5lcjBzTmhmdkRNQ21Sb25sM2FSdDZIQjNtNUhsLTRhYlBIWDVnMHM2cmh3OHZoaHBVZ0F3ZnI1UWdQUmF4QUZhZFZMM0kxVFA0eHJueGQteV9SMm5HTWxTaXp5cW9iTVl3?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T04:29:23Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
  }
 ]
