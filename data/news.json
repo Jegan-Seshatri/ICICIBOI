@@ -1,5 +1,26 @@
 [
  {
+  "id": "c065de97c6ea",
+  "title": "Domestic investment left untapped — 600 tonnes of gold in 700 locations across 12 states - INDIA - GENERAL",
+  "publisher": "Kerala Kaumudi",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb1QyTS03X3hXd3BzeFMyZVI4MXBFblJYN2hVZnRQWHRJOGt4RzYzZ1VweUNIRkVaUkZjY3M2by1SbldremVmN2VzaWlnaGdFM0YxSnRBdkZidS1WX05jS29TS1JlWDhXOXh0U19QUEpBaVBQc2tBLTVvMFRuOHpFS0pab0JsRkI3SDl6ZGVQMlYwSURD?oc=5",
+  "published": "2026-12-17",
+  "collected": "2026-12-18T01:21:20Z",
+  "verification": "unverified",
+  "state": "Kerala",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.5
+ },
+ {
   "id": "cc3f340283d0",
   "title": "Railtel wins Rs 35 crore work order from Kerala State Information Technology Mission",
   "publisher": "scanx.trade",
@@ -13336,27 +13357,6 @@
   "stage": "announced",
   "stage_guessed": true,
   "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "153d5d7248b8",
-  "title": "Bajaj Hindusthan outlines Rs.750 crore capex plan",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0o0Rzl4M2taWWxSNzBLVHpsd3l5M1dma2NWRzlXV01WTmFsQVo2M0lBVkY0SENtYTJRTFFTX3I0bGdTYlp6N1dYcXFlMkk4eWtVSkRZbzBlSjh0Qmtfd3N4TlROLUxlemVqY1Z3NWgwMUxSSV9aZmpwR2RQVzhqc3YzYThYbDlFa1hVTFNkdw?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T04:29:12Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 750,
   "usd": null,
   "sector": "Other",
   "levers": [
