@@ -4,6 +4,44 @@
   "bank": "SBI",
   "name": "Compare current accounts",
   "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
+  "detected": "2026-12-18T07:26:41Z",
+  "kind": "changed",
+  "severity": "wording",
+  "added": [],
+  "removed": [
+   "Shubharambh Premium Current Account"
+  ],
+  "fig_new": [],
+  "fig_old": [],
+  "verification": "needs review"
+ },
+ {
+  "source": "axis-ca",
+  "bank": "Axis",
+  "name": "Current account variants",
+  "url": "https://www.axis.bank.in/business-banking/current-account",
+  "detected": "2026-12-18T07:26:39Z",
+  "kind": "changed",
+  "severity": "pricing or limits",
+  "added": [
+   "928 Views"
+  ],
+  "removed": [
+   "904 Views"
+  ],
+  "fig_new": [
+   "928"
+  ],
+  "fig_old": [
+   "904"
+  ],
+  "verification": "needs review"
+ },
+ {
+  "source": "sbi-ca",
+  "bank": "SBI",
+  "name": "Compare current accounts",
+  "url": "https://sbi.bank.in/web/business/sme/current-accounts/compare-current-accounts",
   "detected": "2026-12-18T01:21:03Z",
   "kind": "changed",
   "severity": "pricing or limits",

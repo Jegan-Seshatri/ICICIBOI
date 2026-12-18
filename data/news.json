@@ -1,5 +1,72 @@
 [
  {
+  "id": "f901676be909",
+  "title": "Tamil Nadu Approves 136 Urban Infrastructure Projects Worth Rs 259.67 Crore for 2026 - 27",
+  "publisher": "LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBib0JtRmp0ckx2dnpYaEQyS05pR3VUendrLWQ2T2RzRlUyZ3hlYVdVay0zT2dVTkFXejdHbzY5M2FCYlRrYWVKRmpwY2l2djJPaVQ1ZktmZ3FwQ28yOU9yVjFudDFjZw?oc=5",
+  "published": "2026-12-18",
+  "collected": "2026-12-18T07:26:51Z",
+  "verification": "unverified",
+  "state": "Tamil Nadu",
+  "district": "Statewide",
+  "stage": "approved",
+  "stage_guessed": false,
+  "inv": 260,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.85
+ },
+ {
+  "id": "87f30bba5350",
+  "title": "Rs 3,200-crore battery project in Andhra Pradesh to create 2,500 jobs",
+  "publisher": "HR Katha",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3dTNDMxMDljX01wTnFoVUxJbEtEZ2ZxeHlwZnlNRS0yODlXaF9YQkpqa3cyeWdaZ0Joc2Q3aW9ER2t4WUE1SGRjaFkzMWQxcWlwcEx2S1VPd3dwRFJ6YnV0WUV2clF1MFlhdmtQVDBlOHUzZkJuQU1EZEUxa3YwaGZQakpObWJDcW1xaTVma3pmUEktRHBjd2hDNUhTdjgzZUZBMWNaMA?oc=5",
+  "published": "2026-12-18",
+  "collected": "2026-12-18T07:26:44Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": null,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.65
+ },
+ {
+  "id": "86da49dd92b8",
+  "title": "BPCL Outlines ₹1.7 Lakh Crore Investment Plan, With Andhra Refinery Separate",
+  "publisher": "Goa Chronicle",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNai1yUFdrbWRrWWZUa2phM2ZpdWZpbmRFdjlEQm5iOUZZZU0xVlpLNUhmNlJrVEg2RFNJdXlwNWo3ZEJzWGxNSFozQ0o3VmVvTGpVVHNPU0lHUFFWNTdhYmZjV3FwcEctbmVYYWoxSDFjNlplOFR2empBR3dqRzR2OEt2eVN5Y0I2QUJXeEU3dUZYeXBiUzRoVFI2cUdUWnR3MzJOR1FMQ1dibmJleVE?oc=5",
+  "published": "2026-12-18",
+  "collected": "2026-12-18T07:26:44Z",
+  "verification": "unverified",
+  "state": "Andhra Pradesh",
+  "district": "Statewide",
+  "stage": "announced",
+  "stage_guessed": true,
+  "inv": 170000,
+  "usd": null,
+  "sector": "Energy and green hydrogen",
+  "levers": [
+   "project",
+   "contractors",
+   "vendors",
+   "trade"
+  ],
+  "confidence": 0.85
+ },
+ {
   "id": "5c45ff65b267",
   "title": "Thiruvananthapuram airport’s Rs 8,707-cr expansion gets environment, CRZ nod",
   "publisher": "The New Indian Express",
@@ -672,6 +739,27 @@
    "employees"
   ],
   "confidence": 0.7
+ },
+ {
+  "id": "1a1435a6a0f5",
+  "title": "India Opens First Sintered NdFeB Magnet Plant, Advancing Rare Earth Self-Reliance",
+  "publisher": "ChemAnalyst",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2R3cDJIUm1EWU96Vmd1a2E3RzUzR3ljdGVOVzgtLWYyeFpBaWF2YW93MEd0S1hwTHBHSEN3ZlVzbV9IdkY0T2ZVVEJnRDJPMl9BS3ZQbUpsOG5LcGdVYkRSaUN5Y2ZPUmFVdkhZWVB2Mnp6ZDRxeEhuVG41c3AtMGcwMVdyMVVBN0ltVEVHbFdyX0JJd1BPV1BLektnbkwwMEhiTVVkMDloQ0d3d2VzMmFGV1I?oc=5",
+  "published": "2026-12-16",
+  "collected": "2026-12-18T07:26:48Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Statewide",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.45
  },
  {
   "id": "b62ec1c77f14",
@@ -1565,6 +1653,27 @@
    "employees"
   ],
   "confidence": 0.85
+ },
+ {
+  "id": "5451d78a87fa",
+  "title": "India inaugurates 1st rare earth magnet plant in Hyderabad to reduce import dependence",
+  "publisher": "IANS LIVE",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRmZqOVVhUzE3SVV2bGRFTUk0NWF2aGc2MTRVRTNyMENMeVZjY3RLd2UzTlZNY0xRN2NGUXZUa1BJaTFWUk9hcVBCNnV0ckN6U29LZjNCNmNBUHd1Z043alVUUkVabjJTNUxQaEdjMEhNc0szX002ckY2SkFCX19MTlBzNHNBckRyLWNBMWRfS2c1MEN2RXdTbkZmTWtZYjVLMXduLVJpaDkwVmV2R3U5ZEwwRW1ZWDFjOG4xS3p1Tm1WQQ?oc=5",
+  "published": "2026-12-15",
+  "collected": "2026-12-18T07:26:48Z",
+  "verification": "unverified",
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "stage": "operational",
+  "stage_guessed": false,
+  "inv": null,
+  "usd": null,
+  "sector": "Other",
+  "levers": [
+   "project",
+   "employees"
+  ],
+  "confidence": 0.65
  },
  {
   "id": "453c4f6a4951",
@@ -6020,7 +6129,8 @@
   "confidence": 0.5,
   "also": [
    "Lokmat Times",
-   "Public TV English"
+   "Public TV English",
+   "Big News Network.com"
   ]
  },
  {
@@ -13251,114 +13361,5 @@
    "employees"
   ],
   "confidence": 0.65
- },
- {
-  "id": "8d68d8900cdf",
-  "title": "Investors Global Summit: Rs 1.35 lakh crore in investments on the very first day",
-  "publisher": "Telugu Times",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRlowT2JHVjI1bFExYXAyYTVjRzZKU1hvaktuWVVGMUF4aXdCemUwVC0zOHZ2V3E0TmFWYUVGSVk2eGEwRGFlRmdlT1k5bW9reGRXSEVFQ2xTMkg4d3NlMDZkanJZd3VPaXBSUDgzaTBmcE1CbUhCTHpIa2R3akpMVUdWSE4yLVdONkJJV19TOGxhbHNPdEFrNUloUXVRaGFDTzR1Q0FWd0lvWXFoRld3Tl9MTFA1RFYzOFl3TXJ2eDhkNEN4eDNxRmFQWHlFT2RGM3dvS2xoY1Y?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T22:15:53Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": 135000,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.5
- },
- {
-  "id": "066c0fc1a4e2",
-  "title": "Investment summit T'gana govt attracts Rs 1.35 lakh cr on day one",
-  "publisher": "The Week",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSlpEb1Y5NVVyLWpYb1VhLWRKLVlzQ2hSM05MODVaQjFHa0VIUHdUZEE5aDEzVXp2V2pOVnQwZ3pSQ3VUb3lSQWd3STBnR3hwSFJhay05SGJPUWtIOHZQNXVwVUk4VUhYVTNJR0c4SC1PWFhyTnFGNzZKYlRwMHI3aWtJQ1RjM19xWnRGeW5RcnVIQy11dGJBU0Y2a0tWYUlkVWJYWU5OVXNnUGstbkZ3b21qOFFRblZYMVU5azhEbVcwZGdZZDVjMVF5c9IBywFBVV95cUxQSlpEb1Y5NVVyLWpYb1VhLWRKLVlzQ2hSM05MODVaQjFHa0VIUHdUZEE5aDEzVXp2V2pOVnQwZ3pSQ3VUb3lSQWd3STBnR3hwSFJhay05SGJPUWtIOHZQNXVwVUk4VUhYVTNJR0c4SC1PWFhyTnFGNzZKYlRwMHI3aWtJQ1RjM19xWnRGeW5RcnVIQy11dGJBU0Y2a0tWYUlkVWJYWU5OVXNnUGstbkZ3b21qOFFRblZYMVU5azhEbVcwZGdZZDVjMVF5cw?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T19:26:42Z",
-  "verification": "unverified",
-  "state": "Telangana",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Other",
-  "levers": [
-   "project",
-   "employees"
-  ],
-  "confidence": 0.3
- },
- {
-  "id": "afd829ff8d23",
-  "title": "PepsiCo India to Invest ₹868 Crore in Tamil Nadu Food Manufacturing Plant",
-  "publisher": "NUFFOODS Spectrum",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdzBSVUhBNTRaZTBOVkJDX1YwcWNzM2tVenBlSFFqUjM5YUJPb2oxUGFFd00tVUUyMk9oMk9wVjFlbnpTWWNjbVl2R0tyNWJZZ2pBTjFOYW1nQ3RYS2V6ZVdYMmxPXzhhYVVCS0wyZFV2MDduYWR2ZWhVUVhSMzZZV0JQOWp2bEtjM0d3RUhRVkRQQ256WmxEZFAwMjNMMTZyc3VXS2wwTVItMG5HMnk3Rko4SVJqYkFqbmZn?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T16:29:00Z",
-  "verification": "unverified",
-  "state": "Tamil Nadu",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": false,
-  "inv": 868,
-  "usd": null,
-  "sector": "Food processing",
-  "levers": [
-   "msme",
-   "trade",
-   "employees"
-  ],
-  "confidence": 1.0
- },
- {
-  "id": "7a01894c72b4",
-  "title": "Goregaon Mulund Link Road to be realigned",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMzcwanVKaVU5dGxYWERieHBlSmgtbTBsaHhNekhSUlJoeDlaUnVQM1hYbmdPX2tJU1pMNHBmMkZHSks4dFNZUGhOTTZSeXhZM0tWMnplRU1SRDV0Y1JDLTRFZTFDVDRqa3ZreVdBNzA1dHZOZ0xxQUprbnhrbnZoTlZWN1dHQQ?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T13:40:54Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Infrastructure",
-  "levers": [
-   "contractors",
-   "project",
-   "vendors"
-  ],
-  "confidence": 0.45
- },
- {
-  "id": "d688120092aa",
-  "title": "Kandla container terminal projects: Bids to be opened soon",
-  "publisher": "Projects Today",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnY5dXlqSVBla1VUSW9iOXcwbXkwTllEeVdjLXBacVBFbGVYby1rVi1jNHB0V2cyM3d4MDEtbWtueHhYRTR0enlVQW5tSnROR1Bqa3I3Z05PLXUyQ29MRnFTWjZ3S3ZwOWVlMGk5LVluOHdZa2xkR2pLYjUwM1BNdnFrQzJHQVhRdjRaT05JSlVpRjNVcjJfWHJKWQ?oc=5",
-  "published": "2026-12-07",
-  "collected": "2026-12-08T13:40:54Z",
-  "verification": "unverified",
-  "state": "Karnataka",
-  "district": "Statewide",
-  "stage": "announced",
-  "stage_guessed": true,
-  "inv": null,
-  "usd": null,
-  "sector": "Ports and logistics",
-  "levers": [
-   "project",
-   "trade",
-   "vendors",
-   "msme"
-  ],
-  "confidence": 0.45
  }
 ]
